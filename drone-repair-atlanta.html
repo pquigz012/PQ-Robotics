@@ -554,6 +554,14 @@ td:last-child{font-family:var(--display);font-weight:600}
 @media (max-width:820px){
   .gstrip{padding:14px 16px;font-size:.92rem}
 }
+/* drones we repair, grouped by series (Dec 14) */
+.models{margin-top:2.2rem;display:grid;gap:.85rem;border-top:1px solid var(--rule);padding-top:1.6rem}
+.mrow{display:grid;grid-template-columns:130px minmax(0,1fr);gap:14px;align-items:center}
+.mlabel{margin:0;font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.06em;color:var(--text)}
+.models .chips{margin:0}
+.models .chips li{color:var(--text)}
+@media (max-width:820px){.mrow{grid-template-columns:1fr;gap:8px}.models .chips li{font-size:12.5px;padding:5px 12px}}
+
 @media (max-width:1000px){
   .nav-links a{padding:0 .7rem}
 }
@@ -710,9 +718,13 @@ td:last-child{font-family:var(--display);font-weight:600}
       <li><b>Custom builds &amp; upgrades</b><span>Bespoke airframes built to payload, range or endurance spec, plus performance upgrades to what you already fly.</span></li>
     </ul>
 
-    <ul class="chips" aria-label="Platforms we service">
-      <li>DJI</li><li>Mavic</li><li>Mini</li><li>Air</li><li>Phantom</li><li>Avata</li><li>Betaflight</li><li>BetaFPV</li><li>FPV freestyle</li><li>Cinewhoop</li><li>Hexacopter</li><li>Custom builds</li><li>PX4</li><li>ROS 2</li>
-    </ul>
+    <div class="models" role="group" aria-label="Drones we repair">
+      <div class="mrow"><p class="mlabel">DJI Mini</p><ul class="chips"><li>Mini 5 Pro</li><li>Mini 4 Pro</li><li>Mini 4K</li><li>Mini 3 Pro</li><li>Mini 3</li><li>Mini 2</li><li>Mini SE</li></ul></div>
+      <div class="mrow"><p class="mlabel">DJI Air</p><ul class="chips"><li>Air 3S</li><li>Air 3</li><li>Air 2S</li><li>Mavic Air 2</li></ul></div>
+      <div class="mrow"><p class="mlabel">DJI Mavic</p><ul class="chips"><li>Mavic 4 Pro</li><li>Mavic 3 Pro</li><li>Mavic 3 Classic</li><li>Mavic 3</li><li>Mavic 2 Pro</li></ul></div>
+      <div class="mrow"><p class="mlabel">More DJI</p><ul class="chips"><li>Avata 2</li><li>Avata 360</li><li>Neo 2</li><li>Neo</li><li>Flip</li><li>Lito</li><li>Phantom 4</li><li>Inspire</li></ul></div>
+      <div class="mrow"><p class="mlabel">FPV &amp; custom</p><ul class="chips"><li>Betaflight</li><li>BetaFPV</li><li>FPV freestyle</li><li>Cinewhoop</li><li>Hexacopter</li><li>Custom builds</li><li>PX4</li><li>ROS 2</li></ul></div>
+    </div>
   </div>
 </section>
 
