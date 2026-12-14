@@ -433,24 +433,166 @@ html[data-theme="light"] .hero-route .hosp{--ink: #0d1627; --bg: #f4f6fa;}
   .hero{--cam-h:clamp(150px,40vw,300px);padding-bottom:calc(var(--cam-h) + 3.4rem) !important;background:#0a1324}
   .hero .glass{position:relative;z-index:2}
 }
+
+/* ===== Site skin (Dec 13, 2026): same palette, nav, type, cards and footer as the home,
+   Education and Shop pages. Styling only: no text, headings, meta tags or JSON-LD changed. ===== */
+:root{
+  --bg:#0a1324;--bg-2:#0c172b;--panel:#0f1b31;--card:#13213a;
+  --rule:rgba(255,255,255,.07);--rule-mid:rgba(255,255,255,.12);
+  --text:#e8eaf0;--muted:#8a9ab5;--faint:#4a5a70;
+  --red:#d63c35;--red-hi:#e53935;--blue:#e53935;
+  --sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  --display:"Exo 2",Inter,-apple-system,"Segoe UI",sans-serif;
+}
+body{font-size:16px;line-height:1.7;background:var(--bg)}
+.wrap{max-width:1100px;padding:0 2.5rem}
+h1,h2,h3{letter-spacing:-.02em}
+h2{font-weight:600;font-size:clamp(1.6rem,3.5vw,2.4rem);line-height:1.2;margin-bottom:.75rem}
+h3{font-weight:600}
+.tag{font-family:var(--display);font-size:11px;font-weight:500;letter-spacing:.2em;color:var(--red-hi);margin-bottom:.75rem}
+section{padding:5.5rem 0;border-top:1px solid var(--rule)}
+section.band{background:var(--panel)}
+.intro{font-size:.98rem;color:var(--muted);max-width:640px}
+.intro strong{font-weight:500}
+
+/* nav (same as the other pages) */
+.site-nav{position:sticky;top:0;z-index:100;background:rgba(7,9,15,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;padding:0 2.5rem;height:60px}
+.nav-logo{font-family:var(--display);font-size:13px;font-weight:600;letter-spacing:.22em;color:var(--text);text-decoration:none}
+.nav-logo span{color:var(--red-hi)}
+.nav-links{display:flex;align-items:center;list-style:none;margin:0;padding:0}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.03em;padding:0 1.1rem;height:60px;
+  display:flex;align-items:center;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav-links a:hover{color:var(--text);border-bottom-color:var(--rule-mid)}
+.nav-links a.here{color:var(--text);border-bottom-color:rgba(214,60,53,.8)}
+.nav-x{color:#e53e3e;margin-right:5px;font-size:15px}
+.nav-dhd-icon{width:15px;height:15px;color:#e53e3e;margin-right:6px;flex:none}
+.nav-cta{background:var(--red);color:#fff;text-decoration:none;border-radius:6px;padding:0 1.1rem;height:34px;font-size:12px;font-weight:500;
+  letter-spacing:.08em;display:inline-flex;align-items:center;gap:7px;white-space:nowrap;transition:opacity .2s}
+.nav-cta:hover{opacity:.88;color:#fff}
+.nav-cta svg{width:14px;height:14px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:6px;font-weight:500;letter-spacing:.06em;font-size:13px;border-width:1px}
+.btn-a{background:var(--red);border-color:var(--red)}
+.btn-a:hover{background:var(--red);opacity:.88}
+.btn-b{color:var(--muted);border-color:var(--rule-mid)}
+.btn-b:hover{color:var(--text);border-color:rgba(255,255,255,.25);background:transparent}
+
+/* hero card */
+.hero .glass{background:rgba(10,19,36,.62);border-color:rgba(255,255,255,.09);border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.hero-mark{color:var(--red-hi);font-family:var(--display);font-weight:600;letter-spacing:.22em}
+.hero-loc{font-family:var(--display);font-weight:500;color:var(--muted);border-top-color:rgba(229,57,53,.5)}
+.hero h1{font-weight:600}
+.hero p.lede{color:var(--muted)}
+
+/* info plate (styled like the stats bar) */
+.plate{background:var(--bg-2);border-color:var(--rule);margin:0}
+.plate div{border-right-color:var(--rule);text-align:center;padding:1.5rem 1.25rem}
+.plate dt{font-family:var(--sans);font-size:11px;letter-spacing:.14em;color:var(--faint);margin:4px 0 0}
+.plate dd{font-family:var(--display);font-weight:600;font-size:1.12rem;letter-spacing:-.01em}
+.plate div{display:flex;flex-direction:column-reverse;justify-content:center}
+
+/* what we fix: cards like the Education programs */
+.faults{gap:1.1rem;border:0;margin-top:2.4rem}
+.faults li{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:1.4rem 1.5rem;transition:border-color .2s}
+.faults li:hover{border-color:var(--rule-mid)}
+.faults li b{font-family:var(--display);font-weight:600;font-size:1.08rem;margin-bottom:.45rem}
+.faults li span{font-size:14px;line-height:1.7}
+.faults li.hot{position:relative;border-color:rgba(229,57,53,.6);background:linear-gradient(160deg,rgba(229,57,53,.12),var(--card) 60%)}
+.faults li.hot::before{content:"Most common";position:absolute;top:-10px;right:1.2rem;background:var(--red-hi);color:#fff;
+  font:600 10px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
+.faults li b a{border-bottom-color:rgba(229,57,53,.7)}
+.chips li{font-family:var(--sans);font-size:13px;border-radius:999px;background:var(--card);border-color:var(--rule);padding:6px 14px}
+
+/* steps, faq, contact */
+.steps li{border-top-color:var(--rule-mid)}
+.steps li::before{font-family:var(--display);font-weight:600;color:var(--red-hi)}
+.steps h3{font-size:1.15rem}
+.steps p{font-size:15px}
+#faq .wrap > details{max-width:820px}
+details{border-bottom-color:var(--rule-mid);padding:1.1rem 0}
+#faq h2 + details{border-top:1px solid var(--rule-mid);margin-top:1.6rem}
+summary{font-family:var(--display);font-weight:500;font-size:1.04rem}
+summary::after{color:var(--red-hi)}
+details p{font-size:14.5px;line-height:1.75;max-width:70ch}
+#contact .glass{background:rgba(10,19,36,.72);border-color:rgba(255,255,255,.09);border-radius:14px}
+th,td{border-bottom-color:var(--rule-mid)}
+td:last-child{font-family:var(--display);font-weight:600}
+.back{background:var(--bg-2)}
+.back .rlink{font-family:var(--display);font-weight:600;letter-spacing:.22em;font-size:.95rem}
+
+/* footer (same as the other pages) */
+.site-foot{background:var(--bg);border-top:1px solid var(--rule);padding:1.75rem 2.5rem;display:flex;flex-wrap:wrap;align-items:center;
+  justify-content:space-between;gap:1rem 2rem;font-size:12px;color:var(--faint)}
+.footer-logo{font-family:var(--display);font-size:12px;font-weight:600;letter-spacing:.2em;color:var(--faint)}
+.footer-logo span{color:var(--red-hi)}
+.footer-links{display:flex;gap:.5rem 2rem;list-style:none;flex-wrap:wrap;margin:0;padding:0}
+.footer-links a{font-size:12px;color:var(--faint);text-decoration:none;transition:color .2s;display:inline-flex;align-items:center}
+.footer-links a:hover{color:var(--muted)}
+.footer-copy{font-size:12px;color:var(--faint)}
+.footer-copy a{color:inherit;text-decoration:none}
+.footer-copy a:hover{color:var(--muted);text-decoration:underline}
+.site-nap{flex-basis:100%;display:flex;flex-wrap:wrap;gap:8px 26px;font-size:13px;color:var(--muted);padding-top:1rem;border-top:1px solid var(--rule)}
+.site-nap b{color:var(--text)}
+.site-nap a{color:inherit;text-decoration:none}
+.site-nap a:hover{color:var(--red-hi)}
+
+/* ===== Gimbal repair strip: one line, with color and a border ===== */
+.gstrip{margin:0;position:relative;gap:10px 16px;padding:17px 24px;font-size:1rem;font-weight:500;color:var(--text);transition:background .2s,border-color .2s}
+.gstrip span{transition:transform .2s;display:inline-block}
+.gstrip:hover span{transform:translateX(4px)}
+.gstrip b{font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.16em}
+
+/* Red band: red-tinted strip with red lines above and below (owner picked option A, Dec 14) */
+.gstrip.ga{background:linear-gradient(90deg,rgba(229,57,53,.06),rgba(229,57,53,.2) 50%,rgba(229,57,53,.06));
+  border-top:1px solid rgba(229,57,53,.65);border-bottom:1px solid rgba(229,57,53,.65)}
+.gstrip.ga:hover{background:linear-gradient(90deg,rgba(229,57,53,.1),rgba(229,57,53,.28) 50%,rgba(229,57,53,.1))}
+.gstrip.ga b{color:#fff;background:var(--red-hi);border:0;padding:5px 11px}
+.gstrip.ga span{color:#ff6b62}
+
+@media (max-width:820px){
+  .gstrip{padding:14px 16px;font-size:.92rem}
+}
+@media (max-width:1000px){
+  .nav-links a{padding:0 .7rem}
+}
+@media (max-width:860px){
+  .nav-links{display:none}
+}
+@media (max-width:820px){
+  .wrap,.hero .wrap,#contact > .wrap{padding:0 1.25rem}
+  .site-nav{padding:0 1.25rem}
+  section{padding:3.5rem 0}
+  h2{font-size:1.55rem}
+  .plate div{padding:1rem .75rem;border-bottom:1px solid var(--rule)}
+  .plate dd{font-size:.98rem}
+  .faults li{padding:1.1rem 1.2rem;border:1px solid var(--rule)}
+  .faults li.hot{border-color:rgba(229,57,53,.6)}
+  .site-foot{flex-direction:column;gap:1rem;text-align:center;padding:1.75rem 1.25rem}
+  .footer-links{justify-content:center;gap:.5rem 1.25rem}
+  .site-nap{flex-direction:column;gap:4px;align-items:center}
+}
+@media (max-width:480px){
+  .nav-cta{padding:0 .8rem;font-size:11px;letter-spacing:.04em}
+}
 </style>
 </head>
 <body>
 
-<header class="bar">
-  <div class="wrap">
-    <a class="brand" href="https://pq-robotics.com/">PQ <em>ROBOTICS</em></a>
-    <nav>
-      <a href="https://pq-robotics.com/">Home</a>
-      <a class="here" href="/drone-repair-atlanta.html"><span class="x">&#10010;</span>Drone Hospital</a>
-      <a href="/drone-classes-atlanta.html">Education</a>
-      <a href="/drone-shop-atlanta.html">Shop</a>
-      <a href="https://pq-robotics.com/footage.html">Footage</a>
-      <a href="https://pq-robotics.com/#about">About Us</a>
-    </nav>
-    <a class="tel" href="tel:+14044089063">(404) 408-9063</a>
-  </div>
-</header>
+<nav class="site-nav">
+  <a href="/" class="nav-logo">PQ <span>ROBOTICS</span></a>
+  <ul class="nav-links">
+    <li><a href="/">Home</a></li>
+    <li><a class="here" href="/drone-repair-atlanta.html" aria-current="page"><span class="nav-x">✚</span>Drone Hospital</a></li>
+    <li><a href="/drone-classes-atlanta.html">Education</a></li>
+    <li><a href="/drone-shop-atlanta.html">Shop</a></li>
+    <li><a href="/drone-news.html" title="Drone Hospital Daily" aria-label="DHD, Drone Hospital Daily"><svg class="nav-dhd-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18h-5"/><path d="M18 14h-8"/><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><rect width="8" height="4" x="10" y="6" rx="1"/></svg>DHD</a></li>
+    <li><a href="/footage.html">Footage</a></li>
+    <li><a href="/#about">About Us</a></li>
+  </ul>
+  <a class="nav-cta" href="tel:+14044089063"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(404) 408-9063</a>
+</nav>
 
 <main>
 
@@ -549,7 +691,7 @@ html[data-theme="light"] .hero-route .hosp{--ink: #0d1627; --bg: #f4f6fa;}
   <div><dt>Certification</dt><dd>FAA Part 107</dd></div>
 </dl>
 
-<a class="gstrip" href="/dji-gimbal-repair-atlanta.html"><b>Gimbal repair</b>DJI gimbal calibration errors, IMU errors and broken gimbals fixed <span>&rarr;</span></a>
+<a class="gstrip ga" href="/dji-gimbal-repair-atlanta.html"><b>Gimbal repair</b>DJI gimbal calibration errors, IMU errors and broken gimbals fixed <span>&rarr;</span></a>
 
 <section id="faults">
   <div class="wrap">
@@ -558,7 +700,7 @@ html[data-theme="light"] .hero-route .hosp{--ink: #0d1627; --bg: #f4f6fa;}
 
     <ul class="faults">
       <li><b>Crash damage</b><span>Cracked arms and shells, bent or snapped booms, sheared gimbal mounts, damaged landing gear.</span></li>
-      <li><b><a href="/dji-gimbal-repair-atlanta.html">Gimbal &amp; camera faults</a></b><span>Drifting or stuck axes, gimbal motor overload errors, torn ribbon cables, blurred or cracked lenses, failed calibration.</span></li>
+      <li class="hot"><b><a href="/dji-gimbal-repair-atlanta.html">Gimbal &amp; camera faults</a></b><span>Drifting or stuck axes, gimbal motor overload errors, torn ribbon cables, blurred or cracked lenses, failed calibration.</span></li>
       <li><b>Water damage</b><span>Pond, pool and rain recoveries. Bring it in without powering it on. That's the difference between a repair and a write-off.</span></li>
       <li><b>Motors &amp; ESCs</b><span>Grinding or seized motors, burnt ESCs, uneven thrust, drones that drift or flip on takeoff.</span></li>
       <li><b>Flight controllers</b><span>Board-level diagnosis and repair, IMU and compass faults, sensor calibration failures, boot loops.</span></li>
@@ -593,7 +735,7 @@ html[data-theme="light"] .hero-route .hosp{--ink: #0d1627; --bg: #f4f6fa;}
   </div>
 </section>
 
-<section>
+<section class="band">
   <div class="wrap">
     <p class="tag">Work order</p>
     <h2>How a repair runs</h2>
@@ -682,20 +824,23 @@ html[data-theme="light"] .hero-route .hosp{--ink: #0d1627; --bg: #f4f6fa;}
 
 
 
-<footer>
-  <div class="wrap">
-    <div class="fnap">
-      <span><b>PQ Robotics</b> · Drone Hospital</span>
-      <span>6059 Boylston Dr NE, Suite 010, Atlanta, GA 30328</span>
-      <span><a href="tel:+14044089063">(404) 408-9063</a></span>
-    </div>
-    <p style="margin:0">&copy; 2026 PQ Technologies LLC. FAA Part 107 certified. &nbsp;·&nbsp;
-      <a href="https://pq-robotics.com/">Home</a> ·
-      <a href="/drone-classes-atlanta.html">Drone lessons</a> ·
-      <a href="https://pq-robotics.com/footage.html">Footage</a> ·
-      <a href="https://pq-robotics.com/drone-news.html">Drone Hospital Daily</a> &nbsp;·&nbsp;
-      <a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a>
-    </p>
+<footer class="site-foot">
+  <div class="footer-logo">PQ <span>ROBOTICS</span></div>
+  <ul class="footer-links">
+    <li><a href="/drone-repair-atlanta.html"><span class="nav-x">✚</span>Drone Hospital</a></li>
+    <li><a href="/dji-gimbal-repair-atlanta.html">Gimbal Repair</a></li>
+    <li><a href="/drone-classes-atlanta.html">Drone lessons</a></li>
+    <li><a href="/part-107-drone-license-georgia.html">Part 107 Classes</a></li>
+    <li><a href="/drone-shop-atlanta.html">Shop</a></li>
+    <li><a href="/drone-news.html">Drone Hospital Daily</a></li>
+    <li><a href="/footage.html">Footage</a></li>
+    <li><a href="/">Home</a></li>
+  </ul>
+  <div class="footer-copy">&copy; 2026 PQ Technologies LLC. FAA Part 107 certified. &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a></div>
+  <div class="site-nap">
+    <span><b>PQ Robotics</b> · Drone Hospital</span>
+    <span>6059 Boylston Dr NE, Suite 010, Atlanta, GA 30328</span>
+    <span><a href="tel:+14044089063">(404) 408-9063</a></span>
   </div>
 </footer>
 
