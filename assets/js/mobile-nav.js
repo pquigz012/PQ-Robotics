@@ -9,7 +9,8 @@
   var host = list.tagName === 'UL' ? list.parentElement : list.closest('.wrap') || list.parentElement;
   var extras = [
     ['/part-107-drone-license-georgia.html', 'Part 107 Classes'],
-    ['/drone-gift-certificates.html', 'Gift Certificates']
+    ['/drone-gift-certificates.html', 'Gift Certificates'],
+    ['/drone-hospital-blog.html', 'Drone Hospital Blog']
   ];
 
   var css = document.createElement('style');
