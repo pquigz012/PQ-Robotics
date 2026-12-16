@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Mail-In Drone Repair from Anywhere in the US | Drone Hospital</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="description" content="Mail your drone to Drone Hospital from anywhere in the US. Gimbal calibration, crash damage and more on DJI, FPV and custom drones. Diagnosis from $75, written quote before any work.">
+<link rel="canonical" href="https://pq-robotics.com/mail-in-drone-repair.html">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mail-In Drone Repair from Anywhere in the US | Drone Hospital">
+<meta property="og:description" content="Ship your drone to our Atlanta bench from anywhere in the US. Written quote before any work; every repair calibrated, test flown and shipped back with tracking.">
+<meta property="og:url" content="https://pq-robotics.com/mail-in-drone-repair.html">
+<meta property="og:image" content="https://pq-robotics.com/assets/images/gimbal/mini-3-pro-broken-gimbal.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<style>
+:root{
+  --bg:#0a1324;
+  --panel:#0f1b31;
+  --card:#13213a;
+  --line:rgba(255,255,255,.14);
+  --text:#ffffff;
+  --soft:#d3dbe8;
+  --red:#d63c35;
+  --red-hi:#e53935;
+  --cyan:#3fd6e6;
+  --green:#4ade80;
+  --sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  --display:"Exo 2",Inter,-apple-system,"Segoe UI",sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;color:var(--text);font-family:var(--sans);font-size:18px;line-height:1.6;
+  background-color:var(--bg);
+  background-image:linear-gradient(rgba(130,175,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(130,175,255,.06) 1px,transparent 1px);
+  background-size:48px 48px;
+  -webkit-font-smoothing:antialiased;overflow-x:clip;
+}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+a{color:var(--red-hi)}
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.02em;line-height:1.1;margin:0}
+h2{font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:.5rem}
+p{margin:0 0 1rem}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.eyebrow .x{color:var(--red-hi);font-size:1rem}
+section{padding:72px 0}
+
+/* header: mirrors the main site nav */
+.bar{border-bottom:1px solid rgba(255,255,255,.08);position:sticky;top:0;background:rgba(7,11,20,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);z-index:20}
+.bar .wrap{display:flex;align-items:center;gap:26px;min-height:66px;flex-wrap:wrap}
+.brand{font-family:var(--display);font-weight:600;letter-spacing:.22em;font-size:.92rem;text-decoration:none;color:#fff}
+.brand em{font-style:normal;color:var(--red-hi)}
+.bar nav{display:flex;gap:26px;align-items:center;font-size:.97rem;margin-left:8px}
+.bar nav a{color:var(--soft);text-decoration:none}
+.bar nav a:hover{color:#fff}
+.bar nav a.here{color:#fff;font-weight:600}
+.bar nav a .x{color:var(--red-hi);font-weight:700;margin-right:5px}
+.tel{margin-left:auto;font-weight:700;color:#fff;text-decoration:none;white-space:nowrap;border:2px solid var(--line);padding:8px 15px;border-radius:8px}
+.tel:hover{border-color:var(--red-hi)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.02rem;border:2px solid transparent;transition:background .15s,border-color .15s}
+.btn-a{background:var(--red);color:#fff;box-shadow:0 12px 30px rgba(214,60,53,.3)}
+.btn-a:hover{background:var(--red-hi)}
+.btn-b{color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-b:hover{border-color:#fff}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:2rem}
+
+/* ---------- 1. hero: Drone Hospital header (from home page) + gimbal service ---------- */
+.hero{padding:40px 0 64px;border-bottom:1px solid rgba(255,255,255,.08)}
+.dh-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.5rem 2rem}
+.dh-row{display:flex;align-items:center;gap:24px}
+.dh-logo{height:200px;width:auto;display:block}
+.dh-divider{width:1px;height:100px;background:rgba(255,255,255,.15);flex-shrink:0}
+.dh-word{font-family:var(--display);font-weight:600;font-size:28px;letter-spacing:.22em;text-transform:uppercase;color:var(--red-hi);border-bottom:2px solid rgba(229,62,62,.55);padding-bottom:10px;line-height:1.2}
+.dh-cue{display:block;margin-top:12px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.dh-stats{flex:1 1 240px;max-width:340px;margin:0 0 0 auto;border-top:1px solid var(--line)}
+.dh-stats>div{display:flex;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.dh-stats dt{display:flex;flex:1;align-items:baseline;gap:12px;white-space:nowrap;font-family:var(--display);font-weight:500;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.dh-stats dt::after{content:"";flex:1;min-width:10px;border-bottom:2px dotted var(--line)}
+.dh-stats dd{margin:0;font-family:var(--display);font-weight:600;font-size:24px;line-height:1.1;letter-spacing:-.02em}
+
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;margin-top:34px}
+.new{display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border-radius:999px;background:rgba(74,222,128,.1);border:1.5px solid rgba(74,222,128,.55);color:var(--green);font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.new i{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green)}
+.hero h1{margin-top:18px}
+.hero h1 .kicker{display:block;font-family:var(--sans);font-size:1.05rem;font-weight:600;letter-spacing:.02em;color:var(--soft);margin-bottom:14px}
+.hero h1 .big{display:block;font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.05}
+.hero h1 .big b{font-weight:600;color:var(--red-hi)}
+.hero .lede{font-size:1.15rem;color:var(--soft);max-width:40ch;margin-top:1.2rem}
+.models{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:20px 0 0;padding:0}
+.models li{padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:.95rem}
+.models li.any{border-color:rgba(229,57,53,.6);color:#fff;background:rgba(214,60,53,.16)}
+
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0}
+.shots figure{margin:0;position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--panel);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.shots figure:first-child{grid-column:1/-1}
+.shots img{display:block;width:100%;height:100%;object-fit:cover}
+.shots figure:first-child img{aspect-ratio:16/9}
+.shots figure:not(:first-child) img{aspect-ratio:4/3}
+.shots figcaption{position:absolute;left:10px;bottom:10px;padding:6px 11px;border-radius:6px;background:rgba(7,11,20,.85);font-size:.82rem;font-weight:600;color:#fff}
+.shots figcaption::before{content:"\271A";color:var(--red-hi);margin-right:7px}
+
+/* ---------- 2. signs ---------- */
+.signs-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.signs-head p{color:var(--soft);max-width:44ch;margin:0}
+.signs{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.signs li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 18px}
+.signs svg{width:34px;height:34px;display:block;margin-bottom:12px}
+.signs b{display:block;font-size:1.06rem;margin-bottom:4px}
+.signs span{font-size:.95rem;color:var(--soft);line-height:1.5;display:block}
+
+/* ---------- 3. error codes + quick checks ---------- */
+.errs{border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08);background:rgba(7,11,20,.5)}
+.err-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:start;margin-top:26px}
+.codes{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.codes li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.codes .c{grid-row:span 2;font-family:var(--mono);font-weight:700;font-size:1rem;color:var(--red-hi);padding-top:2px}
+.codes b{font-size:1.08rem}
+.codes span{color:var(--soft);font-size:.98rem;line-height:1.55}
+.try{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px}
+.try h3{font-size:1.3rem;margin-bottom:6px}
+.try p{color:var(--soft);font-size:.98rem}
+.try ol{margin:14px 0 18px;padding-left:1.3em}
+.try li{margin:0 0 10px;font-size:1rem}
+.try .then{margin:0;padding:14px 16px;border-left:3px solid var(--red-hi);background:rgba(255,255,255,.04);color:#fff;font-weight:600}
+.flow{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.flow li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.flow b{display:block;font-size:1.06rem;margin:0 0 4px}
+.flow b::before{content:counter(f);counter-increment:f;display:inline-grid;place-items:center;width:28px;height:28px;margin-right:10px;border-radius:50%;background:var(--red);font-size:.9rem}
+.flow{counter-reset:f}
+.flow span{color:var(--soft);font-size:.95rem}
+@media(max-width:1020px){.flow{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.flow{grid-template-columns:1fr}.codes li{grid-template-columns:1fr}.codes .c{grid-row:auto}}
+
+/* ---------- 4. everything else ---------- */
+.other-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:start}
+.other-grid p{color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.chips li{padding:10px 16px;border:1px solid var(--line);background:var(--card);border-radius:999px;font-size:.98rem;font-weight:500}
+.price{display:inline-flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;margin-top:6px;padding:12px 16px;border-left:3px solid var(--red-hi);background:rgba(255,255,255,.04)}
+.price b{font-size:1.1rem}
+
+/* ---------- 5. visit ---------- */
+.visit{border-top:1px solid rgba(255,255,255,.08)}
+.visit-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px;align-items:stretch}
+.visit-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:30px}
+address{font-style:normal;font-size:1.12rem;line-height:1.75;margin-top:14px}
+address strong{font-family:var(--display);font-weight:600;font-size:1.3rem}
+.hours{margin-top:18px;display:grid;grid-template-columns:auto auto;justify-content:start;gap:4px 22px;font-size:1rem}
+.hours dt{color:var(--soft)}
+.hours dd{margin:0;font-weight:600;white-space:nowrap}
+.areas{color:var(--soft);font-size:.92rem;margin:18px 0 0}
+.map{border-radius:14px;overflow:hidden;border:1px solid var(--line);min-height:360px}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;display:block;filter:invert(90%) hue-rotate(180deg) contrast(90%)}
+
+/* ---------- 6. FAQ ---------- */
+#faq .wrap{max-width:860px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{font-weight:600;font-size:1.1rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--red-hi);font-weight:700;font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"\2013"}
+details p{margin:.8rem 0 0;color:var(--soft)}
+
+footer{padding:40px 0;font-size:.92rem;color:var(--soft);border-top:1px solid rgba(255,255,255,.08);background:rgba(7,11,20,.6)}
+footer a{color:var(--soft)}
+footer a:hover{color:var(--red-hi)}
+footer .fnap{display:flex;gap:8px 28px;flex-wrap:wrap;margin-bottom:12px}
+footer .fnap b{color:#fff}
+
+:focus-visible{outline:2.5px solid var(--red-hi);outline-offset:3px}
+
+@media(max-width:1020px){
+  .signs{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .other-grid,.err-grid{grid-template-columns:1fr;gap:34px}
+}
+@media(max-width:820px){
+  .bar nav{display:none}
+  .wrap{padding:0 18px}
+  section{padding:48px 0}
+  .hero{padding:24px 0 44px}
+  .hero-grid{grid-template-columns:1fr;gap:30px;margin-top:24px}
+  .dh-head{justify-content:center;margin-bottom:.5rem}
+  .dh-row{flex-direction:column;gap:6px;width:100%}
+  .dh-logo{height:170px;max-width:100%}
+  .dh-divider{display:none}
+  .dh-wordmark{text-align:center}
+  .dh-word{font-size:19px;letter-spacing:.2em}
+  .dh-cue{font-size:10.5px}
+  .dh-stats{flex:1 1 100%;max-width:none;margin:0}
+  .hero .lede{font-size:1.08rem}
+  .cta .btn{flex:1 1 100%}
+  .signs{grid-template-columns:1fr 1fr}
+  .visit-grid{grid-template-columns:1fr}
+  .map,.map iframe{min-height:280px}
+}
+@media(max-width:560px){
+  .shots figcaption{font-size:.72rem;padding:4px 8px;left:7px;bottom:7px;white-space:nowrap}
+  .signs{grid-template-columns:1fr}
+  .signs li{display:grid;grid-template-columns:34px 1fr;column-gap:14px;padding:16px}
+  .signs svg{grid-row:span 2;margin:2px 0 0}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
+
+/* ---------- regional pages ---------- */
+.side-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:28px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.side-card h3{font-size:1.35rem;margin-bottom:14px}
+.side-card ol,.side-card ul{margin:0;padding-left:1.2em}
+.side-card li{margin:0 0 12px;color:var(--soft)}
+.side-card li b{color:#fff}
+.side-card .shipto{margin-top:18px;padding:14px 16px;border-left:3px solid var(--red-hi);background:rgba(255,255,255,.04);font-size:1rem;line-height:1.6}
+.ways{display:grid;gap:14px}
+.way{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+.way .tag{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin-bottom:8px}
+.way .tag.soon{color:var(--cyan)}
+.way h3{font-size:1.3rem;margin-bottom:6px}
+.way p{color:var(--soft);margin:0}
+.tips{grid-template-columns:repeat(3,minmax(0,1fr))}
+.note{margin-top:22px;padding:16px 18px;border-left:3px solid var(--red-hi);background:rgba(255,255,255,.04);font-weight:600}
+.cost{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.cost li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.cost b{font-size:1.06rem}
+.cost .v{font-family:var(--display);font-weight:600;font-size:1.15rem;white-space:nowrap}
+.cost span:not(.v){grid-column:1/-1;color:var(--soft);font-size:.96rem}
+.dates{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;margin:18px 0 0;font-size:1.05rem}
+.dates dt{color:var(--soft)}
+.dates dd{margin:0;font-weight:600}
+.form-wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:44px;align-items:start}
+.form-wrap .intro p{color:var(--soft)}
+.mform{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:28px}
+.mform label{display:block;font-size:.9rem;font-weight:600;color:var(--soft);margin:14px 0 6px}
+.mform label:first-of-type{margin-top:0}
+.mform input,.mform select,.mform textarea{width:100%;font:inherit;font-size:1rem;color:#fff;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.mform select{appearance:auto}
+.mform input:focus,.mform select:focus,.mform textarea:focus{outline:none;border-color:var(--red-hi)}
+.mform .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mform button{margin-top:20px;width:100%;cursor:pointer;font-family:inherit}
+.mform .hint{font-size:.9rem;color:var(--soft);margin:12px 0 0}
+.mform .status{margin:14px 0 0;font-weight:600}
+@media(max-width:1020px){.tips{grid-template-columns:1fr 1fr}.form-wrap{grid-template-columns:1fr;gap:28px}}
+@media(max-width:560px){.tips{grid-template-columns:1fr}.mform .two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="https://pq-robotics.com/">PQ <em>ROBOTICS</em></a>
+    <nav>
+      <a href="https://pq-robotics.com/">Home</a>
+      <a class="here" href="/drone-repair-atlanta.html"><span class="x">&#10010;</span>Drone Hospital</a>
+      <a href="/drone-classes-atlanta.html">Education</a>
+      <a href="/drone-shop-atlanta.html">Shop</a>
+      <a href="https://pq-robotics.com/footage.html">Footage</a>
+      <a href="https://pq-robotics.com/#about">About Us</a>
+    </nav>
+    <a class="tel" href="tel:+14044089063">(404) 408-9063</a>
+  </div>
+</header>
+
+<main>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="dh-head">
+      <div class="dh-row">
+        <svg class="dh-logo" viewBox="0 0 680 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Drone Hospital by PQ Robotics">
+          <g transform="translate(340, 230)">
+            <rect x="-50" y="-130" width="100" height="260" rx="10" fill="#c62828"/>
+            <rect x="-130" y="-50" width="260" height="100" rx="10" fill="#c62828"/>
+            <rect x="-42" y="-122" width="84" height="244" rx="7" fill="#e53935" opacity="0.3"/>
+            <rect x="-122" y="-42" width="244" height="84" rx="7" fill="#e53935" opacity="0.3"/>
+            <circle cx="-46" cy="-46" r="22" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.12"/>
+            <circle cx="-46" cy="-46" r="18" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.18"/>
+            <circle cx="-46" cy="-46" r="14" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.25"/>
+            <circle cx="46" cy="-46" r="22" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.12"/>
+            <circle cx="46" cy="-46" r="18" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.18"/>
+            <circle cx="46" cy="-46" r="14" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.25"/>
+            <circle cx="-46" cy="46" r="22" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.12"/>
+            <circle cx="-46" cy="46" r="18" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.18"/>
+            <circle cx="-46" cy="46" r="14" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.25"/>
+            <circle cx="46" cy="46" r="22" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.12"/>
+            <circle cx="46" cy="46" r="18" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.18"/>
+            <circle cx="46" cy="46" r="14" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.25"/>
+            <rect x="-65" y="-5" width="130" height="10" rx="4" fill="#eeeeee" transform="rotate(45)"/>
+            <rect x="-65" y="-5" width="130" height="10" rx="4" fill="#eeeeee" transform="rotate(-45)"/>
+            <rect x="-22" y="-14" width="44" height="28" rx="4" fill="#f0f0f0"/>
+            <rect x="-22" y="6" width="44" height="8" rx="4" fill="#cccccc"/>
+            <circle cx="10" cy="-4" r="3.5" fill="#00e676" opacity="0.95"/>
+            <circle cx="10" cy="-4" r="6" fill="#00e676" opacity="0.2"/>
+            <rect x="-2" y="-22" width="4" height="10" rx="2" fill="#dddddd"/>
+            <circle cx="0" cy="-23" r="3.5" fill="#ffffff" stroke="#cccccc" stroke-width="0.5"/>
+            <circle cx="-46" cy="-46" r="7" fill="#111111" stroke="#ffffff" stroke-width="1.5"/>
+            <circle cx="46" cy="-46" r="7" fill="#111111" stroke="#ffffff" stroke-width="1.5"/>
+            <circle cx="-46" cy="46" r="7" fill="#111111" stroke="#ffffff" stroke-width="1.5"/>
+            <circle cx="46" cy="46" r="7" fill="#111111" stroke="#ffffff" stroke-width="1.5"/>
+          </g>
+          <text x="340" y="395" text-anchor="middle" font-family="Arial Black, Arial" font-size="36" font-weight="900" fill="#ffffff" letter-spacing="6">PQ</text>
+          <text x="340" y="425" text-anchor="middle" font-family="Arial" font-size="14" font-weight="500" fill="#e53935" letter-spacing="8">ROBOTICS</text>
+        </svg>
+        <div class="dh-divider"></div>
+        <div class="dh-wordmark">
+          <div class="dh-word">Drone Hospital</div>
+          <span class="dh-cue">Mail-in &middot; anywhere in the US</span>
+        </div>
+      </div>
+      <dl class="dh-stats">
+        <div><dt>Drones repaired</dt><dd>100s</dd></div>
+        <div><dt>5-star Google reviews</dt><dd>20+</dd></div>
+        <div><dt>Makes &amp; models serviced</dt><dd>25+</dd></div>
+      </dl>
+    </div>
+
+    <div class="hero-grid">
+      <div>
+        <div class="new"><i></i>Mail-in from anywhere in the US</div>
+        <h1>
+          <span class="kicker">Mail-in drone repair</span>
+          <span class="big">Ship your drone to Drone Hospital. <b>We fix it and ship it home.</b></span>
+        </h1>
+        <p class="lede">Not near Atlanta? Mail your drone to our shop. You get a written quote before any work starts, and every repair is calibrated and test flown before it ships back.</p>
+        <ul class="models" aria-label="What we repair by mail">
+          <li>Gimbal calibration</li><li>Crash damage</li><li>DJI Mini, Air &amp; Mavic</li><li>Avata &amp; FPV</li><li class="any">Any other drone</li>
+        </ul>
+        <div class="cta">
+          <a class="btn btn-a" href="#start">Start a mail-in repair</a>
+          <a class="btn btn-b" href="tel:+14044089063">Call (404) 408-9063</a>
+        </div>
+      </div>
+
+      <aside class="side-card" aria-label="Mail-in in short">
+        <h3>Mail-in in four steps</h3>
+        <ol>
+          <li><b>Tell us first.</b> Use the form below or call. We reply with packing steps.</li>
+          <li><b>Ship it</b> to the shop with tracking.</li>
+          <li><b>Get your quote.</b> Nothing is repaired until you say yes.</li>
+          <li><b>We repair, test fly and ship it back.</b></li>
+        </ol>
+        <div class="shipto"><b>Ship to</b><br>Drone Hospital &middot; PQ Robotics<br>6059 Boylston Dr NE, Suite 010<br>Atlanta, GA 30328<br>(404) 408-9063</div>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<!-- How it works -->
+<section class="errs" id="how">
+  <div class="wrap">
+    <p class="eyebrow"><span class="x">&#10010;</span>How mail-in works</p>
+    <h2>From your door to the bench and back</h2>
+    <ol class="flow" aria-label="How a mail-in repair works">
+      <li><b>Tell us first</b><span>Send the form or call (404) 408-9063. Text photos of the damage if you can.</span></li>
+      <li><b>Pack and ship</b><span>We reply with packing steps. Ship it to the shop and send us the tracking number.</span></li>
+      <li><b>Diagnosis &amp; quote</b><span>$75 to $200 with a written quote, applied to your repair. No work until you approve.</span></li>
+      <li><b>Repair &amp; return</b><span>Calibrated, test flown and shipped back to you with tracking.</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- Packing -->
+<section id="packing">
+  <div class="wrap">
+    <div class="signs-head">
+      <div>
+        <p class="eyebrow"><span class="x">&#10010;</span>Packing it right</p>
+        <h2>How to pack your drone</h2>
+      </div>
+      <p>How a drone is boxed makes a real difference to whether it arrives the way it left. We'll go over this with you before you ship.</p>
+    </div>
+    <ul class="signs tips">
+      <li>
+        <svg viewBox="0 0 34 34" fill="none" stroke="#e53935" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="24" height="26" rx="3" stroke="#d3dbe8"/><path d="M10 12h14M10 18h14M10 24h8"/></svg>
+        <b>Put a note inside</b><span>Your name, phone and what happened, so it's matched to you the moment it arrives.</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 34 34" fill="none" stroke="#e53935" stroke-width="2.4" stroke-linecap="round"><circle cx="17" cy="17" r="4" stroke="#d3dbe8"/><path d="M17 13 C12 5 5 7 7 11 C9 14 13 15 17 17 M17 21 C22 29 29 27 27 23 C25 20 21 19 17 17"/></svg>
+        <b>Props off, cover on</b><span>Take the propellers off and clip on the gimbal cover if you have one.</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 34 34" fill="none" stroke="#e53935" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="6" width="16" height="24" rx="3" stroke="#d3dbe8"/><path d="M14 3h6"/><path d="M18 11l-4 7h6l-4 7"/></svg>
+        <b>Batteries: ask first</b><span>Only send one if we ask. Never ship a swollen, punctured or crash-damaged battery.</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 34 34" fill="none" stroke="#e53935" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="26" height="14" rx="3" stroke="#d3dbe8"/><circle cx="11" cy="17" r="3"/><circle cx="23" cy="17" r="3"/></svg>
+        <b>Controller only if needed</b><span>Send it only if the drone won't connect or link. Otherwise keep it at home.</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 34 34" fill="none" stroke="#e53935" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 17 5l13 6v13l-13 6-13-6z" stroke="#d3dbe8"/><path d="M4 11l13 6 13-6M17 17v13"/></svg>
+        <b>Pad it well</b><span>A sturdy box with about two inches of padding on every side and nothing loose. Its case inside a box is ideal.</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 34 34" fill="none" stroke="#e53935" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M17 4l11 4v8c0 7-5 12-11 14C11 28 6 23 6 16V8z" stroke="#d3dbe8"/><path d="M12 17l4 4 7-8"/></svg>
+        <b>Track and insure it</b><span>Use a tracked service and insure it for what the drone is worth. Take photos before you seal the box.</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- Cost -->
+<section class="errs" id="cost">
+  <div class="wrap other-grid">
+    <div>
+      <p class="eyebrow"><span class="x">&#10010;</span>What it costs</p>
+      <h2>Straight pricing, quote first</h2>
+      <p>The same bench and the same prices as walking into our Atlanta shop. You approve the quote before we touch a screw.</p>
+      <a class="btn btn-b" href="/drone-repair-atlanta.html" style="margin-top:6px">See everything we repair &rarr;</a>
+    </div>
+    <ul class="cost">
+      <li><b>Diagnosis</b><span class="v">$75 to $200</span><span>Depends on the drone. Applied to your repair if you go ahead.</span></li>
+      <li><b>Repair</b><span class="v">Written quote</span><span>Parts and labor, before any work starts.</span></li>
+      <li><b>Return shipping</b><span class="v">Quoted with repair</span><span>Shipped back with tracking.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Form -->
+<section id="start">
+  <div class="wrap form-wrap">
+    <div class="intro">
+      <p class="eyebrow"><span class="x">&#10010;</span>Start here</p>
+      <h2>Start a mail-in repair</h2>
+      <p>Tell us about the drone and we'll call or text you with packing steps. Please wait to hear from us before you ship.</p>
+      <p>Rather talk? Call <a href="tel:+14044089063">(404) 408-9063</a>, Monday to Thursday 9 to 5:30 or Friday 10 to 4.</p>
+      <p>Near Long Beach Island? See our <a href="/drone-repair-new-jersey.html">New Jersey page</a> for in-person drop-off days.</p>
+    </div>
+      <form class="mform" id="mail-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="faf18176-5c83-47cf-8b34-26d7a3df52e6">
+        <input type="hidden" name="subject" value="New MAIL-IN REPAIR request from pq-robotics.com">
+        <input type="hidden" name="from_name" value="PQ Robotics Mail-in page">
+        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+        <label for="m-name">Your name</label>
+        <input type="text" id="m-name" name="name" autocomplete="name" required>
+        <div class="two">
+          <div><label for="m-phone">Phone</label><input type="tel" id="m-phone" name="phone" autocomplete="tel" required></div>
+          <div><label for="m-email">Email</label><input type="email" id="m-email" name="email" autocomplete="email" required></div>
+        </div>
+        <div class="two">
+          <div><label for="m-state">Shipping from</label>
+          <select id="m-state" name="state" required>
+            <option value="" disabled selected>Pick your state</option>
+            <option>Alabama</option>
+            <option>Alaska</option>
+            <option>Arizona</option>
+            <option>Arkansas</option>
+            <option>California</option>
+            <option>Colorado</option>
+            <option>Connecticut</option>
+            <option>Delaware</option>
+            <option>District of Columbia</option>
+            <option>Florida</option>
+            <option>Georgia</option>
+            <option>Hawaii</option>
+            <option>Idaho</option>
+            <option>Illinois</option>
+            <option>Indiana</option>
+            <option>Iowa</option>
+            <option>Kansas</option>
+            <option>Kentucky</option>
+            <option>Louisiana</option>
+            <option>Maine</option>
+            <option>Maryland</option>
+            <option>Massachusetts</option>
+            <option>Michigan</option>
+            <option>Minnesota</option>
+            <option>Mississippi</option>
+            <option>Missouri</option>
+            <option>Montana</option>
+            <option>Nebraska</option>
+            <option>Nevada</option>
+            <option>New Hampshire</option>
+            <option>New Jersey</option>
+            <option>New Mexico</option>
+            <option>New York</option>
+            <option>North Carolina</option>
+            <option>North Dakota</option>
+            <option>Ohio</option>
+            <option>Oklahoma</option>
+            <option>Oregon</option>
+            <option>Pennsylvania</option>
+            <option>Rhode Island</option>
+            <option>South Carolina</option>
+            <option>South Dakota</option>
+            <option>Tennessee</option>
+            <option>Texas</option>
+            <option>Utah</option>
+            <option>Vermont</option>
+            <option>Virginia</option>
+            <option>Washington</option>
+            <option>West Virginia</option>
+            <option>Wisconsin</option>
+            <option>Wyoming</option>
+          </select></div>
+          <div><label for="m-drone">Drone make and model</label><input type="text" id="m-drone" name="drone" placeholder="e.g. DJI Mini 4 Pro" required></div>
+        </div>
+        <label for="m-what">What happened?</label>
+        <textarea id="m-what" name="what_happened" rows="4" placeholder="Error messages, a crash, a water landing... &quot;It just fell&quot; is a fine start." required></textarea>
+        <button type="submit" class="btn btn-a">Send my mail-in request</button>
+        <p class="hint">Photos help. Text them to <a href="sms:+14044089063">(404) 408-9063</a> with your name.</p>
+        <p class="status" role="status" aria-live="polite"></p>
+      </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="visit">
+  <div class="wrap">
+    <p class="eyebrow"><span class="x">&#10010;</span>Quick answers</p>
+    <h2>Mail-in repair questions</h2>
+
+    <details><summary>Can I mail my drone in for repair?</summary><p>Yes, from anywhere in the US. Fill in the form on this page or call (404) 408-9063 first. We reply with packing steps, then you ship it to our shop in Atlanta.</p></details>
+
+    <details><summary>How much does mail-in drone repair cost?</summary><p>Diagnosis is $75 to $200 depending on the drone, and it's applied to your repair if you go ahead. You get a written quote for parts and labor before any work starts. Return shipping is quoted with your repair.</p></details>
+
+    <details><summary>Should I ship the batteries?</summary><p>Only if we ask for one, for example when the fault looks power-related. Never ship a battery that is swollen, punctured or damaged in a crash. Leave it out and tell us about it.</p></details>
+
+    <details><summary>Should I send the controller?</summary><p>Only if the problem involves it, such as the drone not connecting or linking. Otherwise keep it at home.</p></details>
+
+    <details><summary>Can you fix gimbal calibration errors by mail?</summary><p>Yes. Gimbal repair and factory calibration is one of our specialties, including Gimbal IMU data error 40021, which the DJI Fly app can't clear. See <a href="/dji-gimbal-repair-atlanta.html">DJI gimbal repair</a>.</p></details>
+
+    <details><summary>How long does a mail-in repair take?</summary><p>It depends on the repair and on parts. You get a time estimate with your quote, and we keep you posted by phone or text.</p></details>
+
+    <details><summary>Which drones do you repair?</summary><p>DJI Mini, Air, Mavic, Avata, Phantom and Inspire, plus Betaflight FPV, cinewhoops and custom builds. Not sure about yours? Call (404) 408-9063.</p></details>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fnap">
+      <span><b>PQ Robotics</b> · Drone Hospital</span>
+      <span>6059 Boylston Dr NE, Suite 010, Atlanta, GA 30328</span>
+      <span><a href="tel:+14044089063">(404) 408-9063</a></span>
+    </div>
+    <p style="margin:0">&copy; 2026 PQ Technologies LLC. FAA Part 107 certified. &nbsp;·&nbsp;
+      <a href="https://pq-robotics.com/">Home</a> ·
+      <a href="/drone-classes-atlanta.html">Drone lessons</a> ·
+      <a href="https://pq-robotics.com/footage.html">Footage</a> ·
+      <a href="https://pq-robotics.com/drone-news.html">Drone Hospital Daily</a> ·
+      <a href="/drone-hospital-blog.html">Blog</a> &nbsp;·&nbsp;
+      <a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a>
+    </p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://pq-robotics.com/mail-in-drone-repair.html#service",
+      "name": "Mail-in drone repair",
+      "serviceType": "Drone repair by mail",
+      "description": "Mail-in drone repair from anywhere in the US: gimbal repair and calibration, crash damage, motors, ESCs, flight controllers and firmware for DJI, FPV and custom drones. Diagnosis $75 to $200, applied to the repair, with a written quote before any work.",
+      "provider": {
+        "@id": "https://pq-robotics.com/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "url": "https://pq-robotics.com/mail-in-drone-repair.html"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pq-robotics.com/mail-in-drone-repair.html",
+      "url": "https://pq-robotics.com/mail-in-drone-repair.html",
+      "name": "Mail-In Drone Repair from Anywhere in the US | Drone Hospital",
+      "about": {
+        "@id": "https://pq-robotics.com/mail-in-drone-repair.html#service"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://pq-robotics.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Drone Repair",
+            "item": "https://pq-robotics.com/drone-repair-atlanta.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Mail-In Drone Repair",
+            "item": "https://pq-robotics.com/mail-in-drone-repair.html"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pq-robotics.com/mail-in-drone-repair.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I mail my drone in for repair?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, from anywhere in the US. Fill in the form on this page or call (404) 408-9063 first. We reply with packing steps, then you ship it to our shop in Atlanta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does mail-in drone repair cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Diagnosis is $75 to $200 depending on the drone, and it's applied to your repair if you go ahead. You get a written quote for parts and labor before any work starts. Return shipping is quoted with your repair."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I ship the batteries?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if we ask for one, for example when the fault looks power-related. Never ship a battery that is swollen, punctured or damaged in a crash. Leave it out and tell us about it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I send the controller?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if the problem involves it, such as the drone not connecting or linking. Otherwise keep it at home."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you fix gimbal calibration errors by mail?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Gimbal repair and factory calibration is one of our specialties, including Gimbal IMU data error 40021, which the DJI Fly app can't clear. See DJI gimbal repair."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a mail-in repair take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the repair and on parts. You get a time estimate with your quote, and we keep you posted by phone or text."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which drones do you repair?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DJI Mini, Air, Mavic, Avata, Phantom and Inspire, plus Betaflight FPV, cinewhoops and custom builds. Not sure about yours? Call (404) 408-9063."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  var form = document.getElementById("mail-form");
+  if (!form || !window.fetch) return;
+  var status = form.querySelector(".status");
+  var btn = form.querySelector('button[type="submit"]');
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    btn.disabled = true; btn.textContent = "Sending...";
+    status.textContent = "";
+    fetch(form.action, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        if (!data.success) throw new Error(data.message || "Send failed");
+        form.reset();
+        status.style.color = "#4ade80";
+        status.textContent = "Got it, thank you! We'll call or text you with packing steps. Please wait to hear from us before you ship.";
+      })
+      .catch(function () {
+        status.style.color = "#e53935";
+        status.textContent = "Sorry, that didn't go through. Please call (404) 408-9063 or try again.";
+      })
+      .finally(function () { btn.disabled = false; btn.textContent = "Send my mail-in request"; });
+  });
+})();
+</script>
+<script defer src="/log/hospital-status.js"></script>
+<script src="/assets/js/mobile-nav.js?v=20261119c" defer></script>
+</body>
+</html>
