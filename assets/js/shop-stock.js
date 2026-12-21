@@ -2,12 +2,8 @@
    PQ_STOCK: items sold out ("out": Coming soon) or removed ("hide"). PQ_PRICES: prices changed through
    WARD for products built into the page. PQ_EDITS: new names / photos for them. No counts, costs or customers. */
 window.PQ_STOCK = {
- "mini3": "out",
- "mini4pro": "out",
- "neo": "out",
- "neo-case": "out",
- "rc-n2": "hide",
- "rc-n3": "hide"
+ "rc-n2": "out",
+ "rc-n3": "out"
 };
 window.PQ_PRICES = {
  "axis-springs": 19,
