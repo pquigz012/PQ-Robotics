@@ -1,4 +1,4 @@
-/* Pushed from Shop control 2026-12-21 12:49:19 */
+/* Pushed from Shop control 2026-12-21 12:51:34 */
 /* Shop stock, written by WARD when something sells, comes in, changes price or is removed.
    PQ_STOCK: items sold out ("out": Coming soon) or removed ("hide"). PQ_PRICES: prices changed through
    WARD for products built into the page. PQ_EDITS: new names / photos for them. No counts, costs or customers. */
@@ -28,7 +28,19 @@ window.PQ_PRICES = {
  "neo": 449
 };
 window.PQ_EDITS = {
+ "gimbal-covers": {
+  "cond": "Like new"
+ },
+ "props": {
+  "cond": "Like new"
+ },
  "rc-n": {
   "cond": "Used"
+ },
+ "side-caps": {
+  "cond": "Like new"
+ },
+ "springs": {
+  "cond": "New"
  }
 };
