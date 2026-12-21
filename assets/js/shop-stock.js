@@ -1,4 +1,4 @@
-/* Pushed from Shop control 2026-12-21 12:34:16 */
+/* Pushed from Shop control 2026-12-21 12:49:19 */
 /* Shop stock, written by WARD when something sells, comes in, changes price or is removed.
    PQ_STOCK: items sold out ("out": Coming soon) or removed ("hide"). PQ_PRICES: prices changed through
    WARD for products built into the page. PQ_EDITS: new names / photos for them. No counts, costs or customers. */
@@ -16,7 +16,7 @@ window.PQ_PRICES = {
  "mini3pro-arm-front-right": 69.99,
  "mini3pro-arm-rear-left": 59.99,
  "mini3pro-arm-rear-right": 59.99,
- "mini4pro": 499,
+ "mini4pro": 599,
  "mini4pro-arm-front-left": 84.99,
  "mini4pro-arm-front-right": 84.99,
  "mini4pro-arm-rear-left": 74.99,
