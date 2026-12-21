@@ -54,12 +54,25 @@ OFFERS = {
     ("item-propellers", "Mini 4 Pro pair"): ["prop-pair-mini4pro"],
     ("item-inspire2-drop-kit", "Drop kit"): ["inspire2-drop-kit"],
     ("item-gimbal-dampers", "Pair"): ["gimbal-dampers"],
+    # gimbal covers and side caps: WARD listings until 2026-12-21, now built into the page
+    ("item-mini-4-pro-gimbal-protector", "Mini 4 Pro (clear)"): ["mini-4-pro-gimbal-protector"],
+    ("item-mini-4-pro-gimbal-protector", "Mini 5 Pro (clear)"): ["mini-5-pro-gimbal-protector"],
+    ("item-mini-4-pro-gimbal-protector", "Mini 3 (clear)"): ["mini-3-gimbal-protector"],
+    ("item-mini-4-pro-gimbal-protector", "Mini 3 Pro (white)"): ["mini-3-pro-gimbal-cover-white"],
+    ("item-mini-4-pro-gimbal-protector", "Mini 2 (clear)"): ["mini-2-gimbal-protector"],
+    ("item-gimbal-side-caps", "Mini 3 · Left"): ["gimbal-side-cap-mini3-l"],
+    ("item-gimbal-side-caps", "Mini 3 · Right"): ["gimbal-side-cap-mini3-r"],
+    ("item-gimbal-side-caps", "Mini 3 Pro · Left"): ["gimbal-side-cap-mini3pro-l"],
+    ("item-gimbal-side-caps", "Mini 3 Pro · Right"): ["gimbal-side-cap-mini3pro-r"],
+    ("item-gimbal-side-caps", "Mini 4 Pro · Left"): ["gimbal-side-cap-mini4pro-l"],
+    ("item-gimbal-side-caps", "Mini 4 Pro · Right"): ["gimbal-side-cap-mini4pro-r"],
 }
 # The shop's product ids (window.PQ_EDITS keys) -> their anchor in the markup, for the condition switch.
 PRODUCT_ANCHORS = {"a1": "a1", "mini3": "item-mini3", "neo": "item-neo", "rc2": "item-rc2", "rc-n": "item-rc-n",
                    "m4arms": "item-mini4pro-arms", "m5arms": "item-mini5pro-arms", "m3arms": "item-mini3-arms",
                    "batt": "item-mini4pro-batteries", "case": "item-mini4pro-case", "springs": "item-axis-springs",
-                   "dampers": "item-gimbal-dampers", "props": "item-propellers", "inspire2-drop": "item-inspire2-drop-kit"}
+                   "dampers": "item-gimbal-dampers", "props": "item-propellers", "inspire2-drop": "item-inspire2-drop-kit",
+                   "gimbal-covers": "item-mini-4-pro-gimbal-protector", "side-caps": "item-gimbal-side-caps"}
 START = "<!-- WARD listings markup: written by tools/shop_sync.py from assets/js/shop-listings.js -->"
 END = "<!-- /WARD listings markup -->"
 BRANDS = ("DJI", "Antigravity", "HPRC", "Insta360", "Autel", "Potensic", "Holy Stone")

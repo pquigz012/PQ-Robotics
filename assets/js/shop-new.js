@@ -6,6 +6,9 @@
   'use strict';
   var IMG = 'assets/images/shop/';
   var V = '?v=20261128c';   // change this when a photo is replaced, so browsers load the new one
+  // WARD's Shop control keeps its own copy of this list (BUILTIN in pq-assistant/pqassist/shop.py) and writes
+  // shop-stock.js / shop-listings.js from it. Add, remove or rename a product here and change his list the same way,
+  // or Shop control and this page stop agreeing (owner, 2026-12-21). Don't edit those two files by hand.
   var P = [
     { id: 'a1', anchor: 'bundle', cat: 'Drones', name: 'Antigravity A1', sub: '8K 360 drone, Essential Bundle', price: 1450, was: 1650, cond: 'New', tag: 'Holiday deal',
       img: IMG + 'a1-hero.jpg', gallery: ['a1-hero.jpg', 'a1-trio.jpg', 'a1-bundle.jpg', 'a1-grip.jpg', 'a1-goggles.jpg', 'a1-flying.jpg'],
@@ -69,6 +72,20 @@
     { id: 'dampers', anchor: 'item-gimbal-dampers', cat: 'Small parts', name: 'Gimbal Dampers', price: 15, cond: 'New', img: IMG + 'used/gimbal-dampers.jpg',
       fits: ['Mini 3', 'Mini 3 Pro', 'Mini 4 Pro'], blurb: 'The rubber mounts that keep the camera steady. Left and right pair.',
       opts: [['gimbal-dampers', 'Pair', 15]] },
+    // Gimbal covers and side caps (2026-12-21): were WARD listings with several choices; now built in, so WARD's
+    // Shop control can count, price and push each choice like the other parts
+    { id: 'gimbal-covers', anchor: 'item-mini-4-pro-gimbal-protector', cat: 'Small parts', name: 'Gimbal Covers', price: 19.99, from: true, cond: 'Used',
+      img: IMG + 'ward/gimbal-cover-mini4pro.jpg',
+      gallery: ['ward/gimbal-cover-mini4pro.jpg', 'ward/gimbal-cover-mini5pro.jpg', 'ward/gimbal-cover-mini3.jpg', 'ward/mini-3-pro-gimbal-cover-white-1.jpg', 'ward/gimbal-cover-mini2.jpg'],
+      fits: ['Mini 2', 'Mini 3', 'Mini 3 Pro', 'Mini 4 Pro', 'Mini 5 Pro'],
+      blurb: 'Snap-on cover that holds the gimbal still and protects the camera while the drone is packed away. Pick your drone. Take it off before flying.',
+      opts: [['mini-4-pro-gimbal-protector', 'Mini 4 Pro (clear)', 29], ['mini-5-pro-gimbal-protector', 'Mini 5 Pro (clear)', 29.99], ['mini-3-gimbal-protector', 'Mini 3 (clear)', 19.99],
+             ['mini-3-pro-gimbal-cover-white', 'Mini 3 Pro (white)', 29], ['mini-2-gimbal-protector', 'Mini 2 (clear)', 19.99]] },
+    { id: 'side-caps', anchor: 'item-gimbal-side-caps', cat: 'Small parts', name: 'Gimbal Side Caps', price: 12.99, from: true, cond: 'Used',
+      img: IMG + 'ward/gimbal-side-caps-1.jpg', fits: ['Mini 3', 'Mini 3 Pro', 'Mini 4 Pro'],
+      blurb: 'Replacement side cap for the gimbal. Pick your drone and the side (left or right).',
+      opts: [['gimbal-side-cap-mini3-l', 'Mini 3 · Left', 12.99], ['gimbal-side-cap-mini3-r', 'Mini 3 · Right', 12.99], ['gimbal-side-cap-mini3pro-l', 'Mini 3 Pro · Left', 12.99],
+             ['gimbal-side-cap-mini3pro-r', 'Mini 3 Pro · Right', 12.99], ['gimbal-side-cap-mini4pro-l', 'Mini 4 Pro · Left', 17.99], ['gimbal-side-cap-mini4pro-r', 'Mini 4 Pro · Right', 17.99]] },
     { id: 'props', anchor: 'item-propellers', cat: 'Small parts', name: 'Propeller Pairs', price: 10.99, cond: 'Used', img: IMG + 'new/props.jpg',
       fits: ['Mini 3', 'Mini 3 Pro', 'Mini 4 Pro'], blurb: 'One pair is one CW and one CCW propeller. Pick your drone.',
       opts: [['prop-pair-mini3', 'Mini 3', 10.99], ['prop-pair-mini3pro', 'Mini 3 Pro', 11.99], ['prop-pair-mini4pro', 'Mini 4 Pro', 11.99]] },
@@ -400,7 +417,7 @@
       if (PRICES[op.value] != null) {
         op.setAttribute('data-price', PRICES[op.value]);
         var np = money(Number(PRICES[op.value]));
-        op.textContent = op.textContent.replace(/\$[\d,]+(\.\d\d)?\s*$/, function () { return np; });
+        op.textContent = op.textContent.replace(/(\$[\d,]+(\.\d\d)?|price coming soon)\s*$/, function () { return np; });
       }
       if (s === 'out') { op.disabled = true; op.textContent += ' · Coming soon'; }
     });
