@@ -178,6 +178,23 @@
     bar.querySelector("b").textContent = "The shop is closed for " + c.name + ", " + span + ".";
     bar.querySelector("span").textContent = "Back " + DAYS[c.back.day.getUTCDay()] + ", " + shortDay(c.back.day) + " at " + clock(c.back.at) + ".";
     document.body.insertBefore(bar, document.body.firstChild);
+    // First view only (owner, 2026-12-22): it slides off with the first scroll and doesn't come back at the top.
+    // Taken out once the scrolling has settled, and the page is held still so nothing jumps.
+    var settle;
+    function gone() {
+      if (!bar.parentNode) { window.removeEventListener("scroll", scrolled); return; }
+      if (bar.getBoundingClientRect().bottom > 0) return;
+      var mark = bar.nextElementSibling;
+      while (mark && (/^(SCRIPT|STYLE|LINK|DIALOG)$/.test(mark.tagName) || !mark.offsetHeight || /fixed|sticky/.test(getComputedStyle(mark).position)))
+        mark = mark.nextElementSibling;
+      var before = mark ? mark.getBoundingClientRect().top : 0;
+      bar.parentNode.removeChild(bar);
+      window.removeEventListener("scroll", scrolled);
+      var moved = mark ? mark.getBoundingClientRect().top - before : 0;
+      if (moved) window.scrollBy({ top: moved, behavior: "instant" });
+    }
+    function scrolled() { clearTimeout(settle); settle = setTimeout(gone, 180); }
+    window.addEventListener("scroll", scrolled, { passive: true });
   }
 
   function open(st) {
