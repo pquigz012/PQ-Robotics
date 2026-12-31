@@ -39,6 +39,7 @@ OFFERS = {
     ("item-mini4pro", "Drone only"): ["mini4pro"],
     ("item-mini3", "Drone only"): ["mini3"],
     ("item-neo", "Fly More Combo"): ["neo"],
+    ("item-mavic4pro", "Drone only"): ["mavic4pro"],
     ("item-neo-case", "Case"): ["neo-case"],
     ("item-rc2", "RC 2"): ["rc2"],
     ("item-rc-n", "RC-N1"): ["rc-n1"],
@@ -75,7 +76,7 @@ OFFERS = {
 }
 # The shop's product ids (window.PQ_EDITS keys) -> their anchor in the markup, for the condition switch.
 PRODUCT_ANCHORS = {"a1": "a1", "mini3": "item-mini3", "neo": "item-neo",
-                   "mini3-used": "item-mini3-used", "mini4pro": "item-mini4pro", "neo-case": "item-neo-case", "rc2": "item-rc2", "rc-n": "item-rc-n",
+                   "mini3-used": "item-mini3-used", "mini4pro": "item-mini4pro", "mavic4pro": "item-mavic4pro", "neo-case": "item-neo-case", "rc2": "item-rc2", "rc-n": "item-rc-n",
                    "m4arms": "item-mini4pro-arms", "m5arms": "item-mini5pro-arms", "m3arms": "item-mini3-arms",
                    "batt": "item-mini4pro-batteries", "case": "item-mini4pro-case", "springs": "item-axis-springs",
                    "dampers": "item-gimbal-dampers", "props": "item-propellers", "inspire2-drop": "item-inspire2-drop-kit",
@@ -83,6 +84,11 @@ PRODUCT_ANCHORS = {"a1": "a1", "mini3": "item-mini3", "neo": "item-neo",
 START = "<!-- WARD listings markup: written by tools/shop_sync.py from assets/js/shop-listings.js -->"
 END = "<!-- /WARD listings markup -->"
 BRANDS = ("DJI", "Antigravity", "HPRC", "Insta360", "Autel", "Potensic", "Holy Stone")
+
+
+def whole(price) -> str:
+    """Whole dollars, as the page shows them (owner, 2026-12-30: no cents): 84.99 -> "85.00"."""
+    return f"{int(float(price) + 0.5)}.00"
 
 
 def read_js(path: Path, name: str):
@@ -135,7 +141,7 @@ def listings_markup(listings: list, stock: dict) -> str:
         for sku, opt, price in ((o[0], o[1], o[2]) for o in opts):
             if stock.get(sku) == "hide":
                 continue
-            offer = {"@type": "Offer", "price": f"{float(price):.2f}", "priceCurrency": "USD",
+            offer = {"@type": "Offer", "price": whole(price), "priceCurrency": "USD",
                      "availability": SCHEMA + ("OutOfStock" if stock.get(sku) == "out" else "InStock"),
                      "itemCondition": SCHEMA + ("NewCondition" if (p.get("cond") or "New") == "New" else "UsedCondition"),
                      "url": PAGE_URL + "#" + p["anchor"],
@@ -191,7 +197,7 @@ def sync(html: str, stock: dict, listings: list, prices: dict | None = None, edi
         if new != part:
             notes.append(f"{anchor} {name or ''}: {want}".replace("  ", " "))
         if skus and all(k in prices for k in skus):
-            price = f"{min(float(prices[k]) for k in skus):.2f}"
+            price = whole(min(float(prices[k]) for k in skus))
             newer = re.sub(r'("price":\s*")[\d.]+(")', r"\g<1>" + price + r"\g<2>", new, count=1)
             if newer != new:
                 notes.append(f"{anchor} {name or ''}: price {price}".replace("  ", " "))

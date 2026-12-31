@@ -142,6 +142,26 @@ s{color:#8a93a6;font-weight:500}
 .d-opt.soon small{color:#5b6575}
 .d-go[disabled]{background:#c9ced6;color:#fff;cursor:not-allowed}
 .d-fine a{color:inherit}
+/* on its way, not sold out (Mavic 4 Pro, 2026-12-30): two columns wide, full colour; the next card fills any gap */
+#grid .cards,#grid.flat{grid-auto-flow:row dense}
+.card.next{grid-column:span 2;border:2px solid var(--navy)}
+.card.next .card-ph{flex:1;aspect-ratio:auto;min-height:0;padding:22px 26px 0}
+.card.next .card-ph img{height:auto;display:block}
+.card.next .card-tx{padding:14px 26px 24px}
+.card.next .card-name{font-size:32px}
+.card.next .card-price{font-size:30px;margin-top:8px}
+.card.next .card-more{position:absolute;right:26px;bottom:26px;gap:10px;margin:0;padding:0;border:0}
+.card-lead{font-size:18px;line-height:1.4;color:var(--sub);margin-top:4px}
+.card-tag.next,.card.next .card-tag{color:#fff;background:var(--red)}
+@media (min-width:701px) and (max-width:1100px){.card.next{flex-direction:row;align-items:center}.card.next .card-ph{flex:0 0 50%;padding:18px 0 18px 14px}.card.next .card-tx{flex:1;padding:26px 26px 60px 20px}}
+@media (max-width:700px){.card.next .card-ph{padding:16px 14px 0}.card.next .card-tx{padding:12px 18px 20px}.card.next .card-name{font-size:26px}.card-lead{font-size:16px}.card.next .card-price{font-size:26px}.card.next .card-more{right:18px;bottom:20px}}
+.d-more{grid-column:1/-1;border-top:1px solid var(--line);margin-top:-8px;padding-top:4px}
+.d-feats{display:grid;grid-template-columns:1fr 1fr;gap:16px 40px}
+.d-feats b{display:block;font-size:19px;color:var(--navy)}
+.d-feats span,.d-need{font-size:17px;color:var(--sub);line-height:1.45}
+.d-mate{all:unset;cursor:pointer;font-weight:700;color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+.d-mate:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+@media (max-width:700px){.d-feats{grid-template-columns:1fr;gap:12px}.d-more{margin-top:0}}
 .feature.soon img{filter:grayscale(1);opacity:.55}
 .feature.soon .fp{color:#8a93a3}
 /* order */
@@ -439,6 +459,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
             <option value="mini4pro" data-price="">DJI Mini 4 Pro, drone only (new, sealed) · price coming soon</option>
             <option value="mini3" data-price="">DJI Mini 3, drone only (new, sealed) · price coming soon</option>
             <option value="neo" data-price="">DJI Neo Fly More Combo with RC-N3 (new, sealed) · price coming soon</option>
+            <option value="mavic4pro" data-price="2699">DJI Mavic 4 Pro 64GB, drone body only (new) · $2,699</option>
             <option value="gimbal-dampers" data-price="15">Gimbal rubber dampers, pair · $15</option>
           </optgroup>
           <optgroup label="Controllers (used)">
@@ -468,15 +489,15 @@ nav .mnav-btn span{background:#e8eaf0!important}
           <optgroup label="Small parts (used)">
             <option value="axis-springs-kit" data-price="39">Front arm axis springs, kit of 2 + tools · $39</option>
             <option value="axis-springs" data-price="20">Front arm axis spring, single · $20</option>
-            <option value="prop-pair-mini3" data-price="10.99">Propeller pair, Mini 3 · $10.99</option>
-            <option value="prop-pair-mini3pro" data-price="11.99">Propeller pair, Mini 3 Pro · $11.99</option>
-            <option value="prop-pair-mini4pro" data-price="11.99">Propeller pair, Mini 4 Pro · $11.99</option>
+            <option value="prop-pair-mini3" data-price="11">Propeller pair, Mini 3 · $11</option>
+            <option value="prop-pair-mini3pro" data-price="12">Propeller pair, Mini 3 Pro · $12</option>
+            <option value="prop-pair-mini4pro" data-price="12">Propeller pair, Mini 4 Pro · $12</option>
           </optgroup>
           <optgroup label="Batteries and cases (used)">
             <option value="mini4pro-batteries" data-price="299">Mini 4 Pro charging set: 3 batteries + hub · $299</option>
             <option value="mini4pro-battery" data-price="119">Mini 4 Pro battery, single · $119</option>
-            <option value="battery-plus" data-price="99.99">Plus battery, 3850 mAh (Mini 3 / 3 Pro / 4 Pro) · $99.99</option>
-            <option value="charging-hub" data-price="59.99">Two-way charging hub with cable · $59.99</option>
+            <option value="battery-plus" data-price="100">Plus battery, 3850 mAh (Mini 3 / 3 Pro / 4 Pro) · $100</option>
+            <option value="charging-hub" data-price="60">Two-way charging hub with cable · $60</option>
             <option value="mini4pro-case" data-price="100">Mini 4 Pro hard case, HPRC 2300 · $100</option>
             <option value="neo-case" data-price="">DJI Neo carrying case, STARTRC (new) · price coming soon</option>
           </optgroup>
@@ -501,7 +522,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
   <h2 class="sec-t">Questions</h2>
   <div class="faq">
         <details><summary>Where can I get DJI Mini parts in Atlanta today?</summary><p>At PQ Robotics, 6059 Boylston Dr NE, Suite 010, Atlanta, GA 30328. We keep DJI Mini 4 Pro, Mini 5 Pro and Mini 3 Pro arms, RC 2 and RC-N controllers, Mini 4 Pro batteries and charging hub, front arm axis springs and gimbal rubber dampers on the shelf. Reserve online or call (404) 408-9063 and pick up at the shop.</p></details>
-        <details><summary>Do you have DJI Mini 4 Pro replacement arms in stock?</summary><p>Yes. Mini 4 Pro arms with motors are $59 per arm, any position (front left, front right, rear left, rear right). We also stock Mini 5 Pro arms ($110 front, $95 rear) and Mini 3 Pro arms ($69 front, $49 rear).</p></details>
+        <details><summary>Do you have DJI Mini 4 Pro replacement arms in stock?</summary><p>Yes. Mini 4 Pro arms with motors are $85 front and $75 rear, left or right. We also stock Mini 5 Pro arms ($110 front, $100 rear) and Mini 3 Pro arms ($70 front, $60 rear).</p></details>
         <details><summary>Can you install the part for me?</summary><p>Yes. The <a href="/drone-repair-atlanta.html">Drone Hospital</a> is in the same shop. Add a note to your reservation or call (404) 408-9063 and we will quote the repair.</p></details>
         <details><summary>Are the parts new?</summary><p>The Antigravity A1 and the gimbal rubber dampers are new. The other parts are used and working. Each card is marked Used or New.</p></details>
         <details><summary>Do I need a license to fly the A1?</summary><p>Flying for fun, you need the free FAA TRUST certificate. Because the A1 weighs under 250 grams, recreational pilots do not have to register it. Flying in the goggles means you can't see the drone yourself, so bring a friend standing next to you as a visual observer. If you'll be paid for photos or video, you need a Part 107 license, and <a href="/part-107-drone-license-georgia.html">we teach that too</a>.</p></details>
@@ -607,7 +628,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
       "name": "DJI Mini 4 Pro Drone Only (new)",
       "description": "Brand new, sealed DJI Mini 4 Pro. Drone only, no controller. In stock at our Atlanta shop. Reserve online and pick up at 6059 Boylston Dr NE, Suite 010.",
       "image": [
-        "https://pq-robotics.com/assets/images/shop/new/mini4pro-drone.jpg"
+        "https://pq-robotics.com/assets/images/shop/new/mini4pro-flying.jpg"
       ],
       "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-mini4pro",
       "brand": {
@@ -693,6 +714,38 @@ nav .mnav-btn span{background:#e8eaf0!important}
     },
     {
       "@type": "Product",
+      "name": "DJI Mavic 4 Pro 64GB Drone Body Only (new)",
+      "description": "New DJI Mavic 4 Pro, drone body only: no battery, charger or controller. 64GB built-in storage, 100MP Hasselblad main camera, two tele cameras, 360 degree Infinity Gimbal, 6K 60 fps HDR video, up to 51 minutes of flight. Flies with the DJI RC 2 or RC Pro 2. Sold at our Atlanta shop, 6059 Boylston Dr NE, Suite 010.",
+      "image": [
+        "https://pq-robotics.com/assets/images/shop/new/mavic4pro-flying.jpg",
+        "https://pq-robotics.com/assets/images/shop/new/mavic4pro-top.jpg",
+        "https://pq-robotics.com/assets/images/shop/new/mavic4pro-folded.jpg",
+        "https://pq-robotics.com/assets/images/shop/new/mavic4pro-under.jpg"
+      ],
+      "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-mavic4pro",
+      "brand": {
+        "@type": "Brand",
+        "name": "DJI"
+      },
+      "category": "Drones > DJI",
+      "offers": {
+        "@type": "Offer",
+        "name": "Drone only",
+        "price": "2699.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/OutOfStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-mavic4pro",
+        "seller": {
+          "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+        },
+        "availableAtOrFrom": {
+          "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+        }
+      }
+    },
+    {
+      "@type": "Product",
       "name": "STARTRC Carrying Case for DJI Neo (new)",
       "description": "New STARTRC carrying case for the DJI Neo. Holds the Neo, the RC-N3 or RC-N2 controller, batteries and the charging hub. Not for the Neo 2. In stock at our Atlanta shop. Reserve online and pick up at 6059 Boylston Dr NE, Suite 010.",
       "image": [
@@ -730,7 +783,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         "@type": "Brand",
         "name": "DJI"
       },
-      "description": "Used DJI RC 2 controller with built-in screen, in stock in Atlanta. Works with DJI Mini 4 Pro, Air 3, Air 3S and Neo.",
+      "description": "Used DJI RC 2 controller with built-in screen, in stock in Atlanta. Works with DJI Mini 4 Pro, Air 3, Air 3S, Neo and Mavic 4 Pro.",
       "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-rc2",
       "offers": {
         "@type": "Offer",
@@ -791,7 +844,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
       "offers": {
         "@type": "Offer",
         "name": "Per arm",
-        "price": "74.99",
+        "price": "75.00",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
         "itemCondition": "https://schema.org/UsedCondition",
@@ -819,7 +872,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         {
           "@type": "Offer",
           "name": "Front arm",
-          "price": "109.99",
+          "price": "110.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/UsedCondition",
@@ -834,7 +887,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         {
           "@type": "Offer",
           "name": "Rear arm",
-          "price": "99.99",
+          "price": "100.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/UsedCondition",
@@ -861,7 +914,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         {
           "@type": "Offer",
           "name": "Front arm",
-          "price": "69.99",
+          "price": "70.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/UsedCondition",
@@ -876,7 +929,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         {
           "@type": "Offer",
           "name": "Rear arm",
-          "price": "59.99",
+          "price": "60.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/UsedCondition",
@@ -999,7 +1052,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         {
           "@type": "Offer",
           "name": "Plus battery",
-          "price": "99.99",
+          "price": "100.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/UsedCondition",
@@ -1014,7 +1067,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         {
           "@type": "Offer",
           "name": "Charging hub",
-          "price": "59.99",
+          "price": "60.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/UsedCondition",
@@ -1067,7 +1120,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         {
           "@type": "Offer",
           "name": "Mini 3 pair",
-          "price": "10.99",
+          "price": "11.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/UsedCondition",
@@ -1082,7 +1135,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         {
           "@type": "Offer",
           "name": "Mini 3 Pro pair",
-          "price": "11.99",
+          "price": "12.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/UsedCondition",
@@ -1097,7 +1150,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         {
           "@type": "Offer",
           "name": "Mini 4 Pro pair",
-          "price": "11.99",
+          "price": "12.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/UsedCondition",
@@ -1120,7 +1173,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
       "offers": {
         "@type": "Offer",
         "name": "Drop kit",
-        "price": "59.99",
+        "price": "60.00",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
         "itemCondition": "https://schema.org/UsedCondition",
@@ -1150,7 +1203,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
           "name": "Do you have DJI Mini 4 Pro replacement arms in stock?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Mini 4 Pro arms with motors are $59 per arm, any position (front left, front right, rear left, rear right). We also stock Mini 5 Pro arms ($110 front, $95 rear) and Mini 3 Pro arms ($69 front, $49 rear)."
+            "text": "Yes. Mini 4 Pro arms with motors are $85 front and $75 rear, left or right. We also stock Mini 5 Pro arms ($110 front, $100 rear) and Mini 3 Pro arms ($70 front, $60 rear)."
           }
         },
         {
@@ -1258,7 +1311,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         },
         {
           "@type": "Offer",
-          "price": "29.99",
+          "price": "30.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/UsedCondition",
@@ -1273,7 +1326,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         },
         {
           "@type": "Offer",
-          "price": "19.99",
+          "price": "20.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/UsedCondition",
@@ -1303,7 +1356,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         },
         {
           "@type": "Offer",
-          "price": "19.99",
+          "price": "20.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/UsedCondition",
@@ -1330,7 +1383,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
       "offers": [
         {
           "@type": "Offer",
-          "price": "12.99",
+          "price": "13.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/UsedCondition",
@@ -1345,7 +1398,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         },
         {
           "@type": "Offer",
-          "price": "12.99",
+          "price": "13.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/UsedCondition",
@@ -1360,7 +1413,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         },
         {
           "@type": "Offer",
-          "price": "12.99",
+          "price": "13.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/UsedCondition",
@@ -1375,7 +1428,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         },
         {
           "@type": "Offer",
-          "price": "12.99",
+          "price": "13.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/UsedCondition",
@@ -1390,7 +1443,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         },
         {
           "@type": "Offer",
-          "price": "17.99",
+          "price": "18.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/UsedCondition",
@@ -1405,7 +1458,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         },
         {
           "@type": "Offer",
-          "price": "17.99",
+          "price": "18.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "itemCondition": "https://schema.org/UsedCondition",
@@ -1489,7 +1542,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
    then the shop script. All three in this order. */
 (function () {
   var m = Math.floor(Date.now() / 60000);
-  ['assets/js/shop-stock.js?m=' + m, 'assets/js/shop-listings.js?m=' + m, 'assets/js/shop-new.js?v=20261221b'].forEach(function (src) {
+  ['assets/js/shop-stock.js?m=' + m, 'assets/js/shop-listings.js?m=' + m, 'assets/js/shop-new.js?v=20261230a'].forEach(function (src) {
     var t = document.createElement('script'); t.src = src; t.async = false; document.body.appendChild(t);
   });
 })();

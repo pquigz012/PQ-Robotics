@@ -2,6 +2,7 @@
    PQ_STOCK: items sold out ("out": Coming soon) or removed ("hide"). PQ_PRICES: prices changed through
    WARD for products built into the page. PQ_EDITS: new names / photos for them. No counts, costs or customers. */
 window.PQ_STOCK = {
+ "mavic4pro": "out",
  "mini3-used": "out",
  "rc-n2": "hide",
  "rc-n3": "hide"
@@ -11,19 +12,17 @@ window.PQ_PRICES = {
  "axis-springs-kit": 29,
  "mini3": 475,
  "mini3-used": 399,
- "mini3pro-arm-front-left": 69.99,
- "mini3pro-arm-front-right": 69.99,
- "mini3pro-arm-rear-left": 59.99,
- "mini3pro-arm-rear-right": 59.99,
+ "mini3pro-arm-front-left": 70,
+ "mini3pro-arm-front-right": 70,
+ "mini3pro-arm-rear-left": 60,
+ "mini3pro-arm-rear-right": 60,
  "mini4pro": 599,
- "mini4pro-arm-front-left": 84.99,
- "mini4pro-arm-front-right": 84.99,
- "mini4pro-arm-rear-left": 74.99,
- "mini4pro-arm-rear-right": 74.99,
- "mini5pro-arm-front-left": 109.99,
- "mini5pro-arm-front-right": 109.99,
- "mini5pro-arm-rear-left": 99.99,
- "mini5pro-arm-rear-right": 99.99,
+ "mini4pro-arm-front-left": 85,
+ "mini4pro-arm-front-right": 85,
+ "mini4pro-arm-rear-left": 75,
+ "mini4pro-arm-rear-right": 75,
+ "mini5pro-arm-rear-left": 100,
+ "mini5pro-arm-rear-right": 100,
  "neo": 449,
  "neo-case": 50
 };
