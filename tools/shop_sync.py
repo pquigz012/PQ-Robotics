@@ -220,6 +220,25 @@ def sync(html: str, stock: dict, listings: list, prices: dict | None = None, edi
     return html, notes
 
 
+def order_form(html: str, prices: dict) -> tuple[str, list]:
+    """The order form's written prices follow WARD's. Shoppers always saw his (the page's script swaps them in), but
+    search and AI tools read the page without the script and kept the old ones ($59 arms, 2026-12-30)."""
+    notes = []
+
+    def one(m):
+        sku = m.group(2)
+        if prices.get(sku) is None:
+            return m.group(0)
+        n = int(float(prices[sku]) + 0.5)
+        label = re.sub(r"(\$[\d,]+(\.\d\d)?|price coming soon)\s*$", f"${n:,}", m.group(5))
+        new = f'{m.group(1)}{sku}{m.group(3)}{n}{m.group(4)}{label}</option>'
+        if new != m.group(0):
+            notes.append(f"order form {sku}: ${n:,}")
+        return new
+    html = re.sub(r'(<option value=")([a-z0-9-]+)(" data-price=")[^"]*(">)([^<]*)</option>', one, html)
+    return html, notes
+
+
 def main():
     stock = read_js(ROOT / "assets/js/shop-stock.js", "PQ_STOCK")
     prices = read_js(ROOT / "assets/js/shop-stock.js", "PQ_PRICES") or {}
@@ -231,6 +250,8 @@ def main():
     html = PAGE.read_text(encoding="utf-8")
     new, notes = sync(html, stock, listings, prices if isinstance(prices, dict) else {},
                       edits if isinstance(edits, dict) else {})
+    new, more = order_form(new, prices if isinstance(prices, dict) else {})
+    notes += more
     for n in notes:
         print(n)
     if new != html:

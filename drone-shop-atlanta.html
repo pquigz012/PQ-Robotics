@@ -162,6 +162,33 @@ s{color:#8a93a6;font-weight:500}
 .d-mate{all:unset;cursor:pointer;font-weight:700;color:var(--navy);text-decoration:underline;text-underline-offset:3px}
 .d-mate:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
 @media (max-width:700px){.d-feats{grid-template-columns:1fr;gap:12px}.d-more{margin-top:0}}
+/* why buy from us, help card, reviews (owner, 2026-12-30: ideas from the big drone shops) */
+.trust{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:20px;margin:0 0 64px;background:#fff}
+.trust li{padding:22px 24px;border-left:1px solid var(--line)}
+.trust li:first-child{border-left:0}
+.trust b{display:block;font-size:19px;color:var(--navy);margin-bottom:4px}
+.trust span{font-size:16px;line-height:1.45;color:var(--sub)}
+.shop-help{display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--soft);border-radius:18px;padding:26px 30px;margin:0 0 48px;grid-column:1/-1}
+.shop-help[hidden]{display:none}
+.shop-help b{display:block;font-size:24px;color:var(--deep);line-height:1.2}
+.shop-help span{display:block;font-size:17px;color:var(--sub);margin-top:4px}
+.shop-help .btn{flex:none;font-size:17px;padding:15px 22px}
+.rev-sec{padding:20px 0 0}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:28px 0 18px}
+.revs figure{border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:14px;background:#fff}
+.rv-h{display:flex;gap:12px;align-items:center}
+.rv-h img{width:44px;height:44px;border-radius:50%}
+.rv-h b{display:block;font-size:17px;color:var(--navy)}
+.rv-s{color:#e8a200;font-size:15px;letter-spacing:1px}
+.revs blockquote{font-size:17px;line-height:1.5;flex:1}
+.revs figcaption{font-size:14px;color:var(--sub)}
+.rev-more{font-weight:700;font-size:17px}
+.hero h1{text-wrap:balance}
+#top .feature{margin-bottom:28px}
+.radios{flex-wrap:wrap}
+.f-fee{font-size:15px;color:var(--sub);margin:-6px 0 12px}
+@media (max-width:980px){.trust{grid-template-columns:1fr 1fr;margin-bottom:44px}.trust li:nth-child(3){border-left:0}.trust li:nth-child(n+3){border-top:1px solid var(--line)}.revs{grid-template-columns:1fr;gap:14px}.shop-help{flex-direction:column;align-items:stretch;padding:22px}}
+@media (max-width:560px){.trust li{padding:16px}.trust b{font-size:17px}.trust span{font-size:15px}.shop-help b{font-size:21px}.radios label{flex:1 1 40%}}
 .feature.soon img{filter:grayscale(1);opacity:.55}
 .feature.soon .fp{color:#8a93a3}
 /* order */
@@ -402,7 +429,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
 <div id="top">
 <header class="hero wrap">
   <span class="pill"><span class="s-d">PQ Robotics Shop · Atlanta</span><span class="s-x">Holiday Shop · <span id="xmas-days">Atlanta</span></span></span>
-  <h1>DJI Mini parts in stock</h1>
+  <h1>DJI drones and parts in stock</h1>
   <p><span class="s-d">Reserve online. Pick up today.</span><span class="s-x" data-pickup>Gifts and parts, ready to pick up before Christmas.</span></p>
 </header>
 <div class="wrap">
@@ -417,6 +444,14 @@ nav .mnav-btn span{background:#e8eaf0!important}
     </div>
   </div>
 </div>
+</div>
+<div class="wrap">
+  <ul class="trust" aria-label="Why buy from us">
+    <li><b>Tested on our bench</b><span>Used parts are checked before they go on the shelf.</span></li>
+    <li><b>We fix what we sell</b><span>Our repair shop, the <a href="/drone-repair-atlanta.html">Drone Hospital</a>, is in the same place.</span></li>
+    <li><b>Pick up or ship</b><span>Get it in Atlanta, or we ship it with free returns.</span></li>
+    <li><b>Talk to a real person</b><span>Call or text <a href="tel:+14044089063">(404) 408-9063</a>.</span></li>
+  </ul>
 </div>
 <div class="wrap" id="shelf">
   <div class="parts-h"><h2><span class="s-d">Shop</span><span class="s-x">Drones, parts &amp; stocking stuffers</span></h2></div>
@@ -433,16 +468,30 @@ nav .mnav-btn span{background:#e8eaf0!important}
   </div>
 </div>
 
+<section class="rev-sec" id="reviews"><div class="wrap">
+  <h2 class="sec-t">What customers say</h2>
+  <!-- Word for word from Google (parts left out are marked with …). Visible only; no review or rating markup. -->
+  <div class="revs">
+    <figure><div class="rv-h"><img src="assets/images/reviews/kai.png" width="44" height="44" alt="" loading="lazy"><div><b>KAI_MAN</b><span class="rv-s" role="img" aria-label="5 out of 5 stars">★★★★★</span></div></div>
+      <blockquote>Paul knew his stuff. Talked me through everything over the phone, asked what I actually wanted to use it for before recommending anything … No pressure, no upsell. Ask for Paul.</blockquote><figcaption>Posted on Google, Aug 2026</figcaption></figure>
+    <figure><div class="rv-h"><img src="assets/images/reviews/miles.png" width="44" height="44" alt="" loading="lazy"><div><b>Miles Welch</b><span class="rv-s" role="img" aria-label="5 out of 5 stars">★★★★★</span></div></div>
+      <blockquote>Work was fantastic, he completed it in a day, and came in well within budget. … If you or your company need drone repairs, this is the person to see!</blockquote><figcaption>Posted on Google, Nov 2026</figcaption></figure>
+    <figure><div class="rv-h"><img src="assets/images/reviews/sydney.png" width="44" height="44" alt="" loading="lazy"><div><b>Sydney Ibarra</b><span class="rv-s" role="img" aria-label="5 out of 5 stars">★★★★★</span></div></div>
+      <blockquote>One stop shop for drone repair! … He knows an insane amount about drones and is super kind. Highly recommend!</blockquote><figcaption>Posted on Google, Oct 2026</figcaption></figure>
+  </div>
+  <a class="rev-more" href="https://www.google.com/maps/search/?api=1&amp;query=Drone+Hospital+6059+Boylston+Dr+NE+Suite+010+Atlanta+GA+30328" target="_blank" rel="noopener">Read more on Google &rarr;</a>
+</div></section>
+
 <section class="order-sec" id="order"><div class="wrap order-grid">
   <div>
     <h2 class="sec-t">Reserve it</h2>
-    <p class="sec-s">No checkout. No card fees.<span class="s-x"><br>Buying a gift? Say so in the notes.</span></p>
+    <p class="sec-s">No checkout. Nothing to pay online.<span class="s-x"><br>Buying a gift? Say so in the notes.</span></p>
     <ol class="steps">
       <li><i>1</i><div><b>Reserve here</b><span>Nothing to pay yet.</span></div></li>
       <li><i>2</i><div><b>We text you</b><span>We confirm stock and a pickup time.</span></div></li>
       <li><i>3</i><div><b>Pay and pick up</b><span>6059 Boylston Dr NE, Suite 010 (basement level)</span></div></li>
     </ol>
-    <p class="pay"><b>Pay by</b> Zelle, Venmo or check.<br>Questions? Call <a href="tel:+14044089063">(404) 408-9063</a></p>
+    <p class="pay"><b>Pay by</b> Zelle, Venmo or check.<br>Credit cards accepted at the shop, 3% fee.<br>Questions? Call <a href="tel:+14044089063">(404) 408-9063</a></p>
   </div>
   <form id="shop-form" action="https://api.web3forms.com/submit" method="POST">
     <input type="hidden" name="access_key" value="faf18176-5c83-47cf-8b34-26d7a3df52e6">
@@ -455,10 +504,10 @@ nav .mnav-btn span{background:#e8eaf0!important}
     <select id="f-item" name="item" required>
           <optgroup label="New">
             <option value="a1" data-price="1450">Antigravity A1 Essential Bundle · $1,450</option>
-            <option value="mini3-used" data-price="">DJI Mini 3, drone only (used) · price coming soon</option>
-            <option value="mini4pro" data-price="">DJI Mini 4 Pro, drone only (new, sealed) · price coming soon</option>
-            <option value="mini3" data-price="">DJI Mini 3, drone only (new, sealed) · price coming soon</option>
-            <option value="neo" data-price="">DJI Neo Fly More Combo with RC-N3 (new, sealed) · price coming soon</option>
+            <option value="mini3-used" data-price="399">DJI Mini 3, drone only (used) · $399</option>
+            <option value="mini4pro" data-price="599">DJI Mini 4 Pro, drone only (new, sealed) · $599</option>
+            <option value="mini3" data-price="475">DJI Mini 3, drone only (new, sealed) · $475</option>
+            <option value="neo" data-price="449">DJI Neo Fly More Combo with RC-N3 (new, sealed) · $449</option>
             <option value="mavic4pro" data-price="2699">DJI Mavic 4 Pro 64GB, drone body only (new) · $2,699</option>
             <option value="gimbal-dampers" data-price="15">Gimbal rubber dampers, pair · $15</option>
           </optgroup>
@@ -469,26 +518,26 @@ nav .mnav-btn span{background:#e8eaf0!important}
             <option value="rc-n3" data-price="145">DJI RC-N3 · $145</option>
           </optgroup>
           <optgroup label="DJI Mini 4 Pro arms (used)">
-            <option value="mini4pro-arm-front-left" data-price="59">Mini 4 Pro arm, front left · $59</option>
-            <option value="mini4pro-arm-front-right" data-price="59">Mini 4 Pro arm, front right · $59</option>
-            <option value="mini4pro-arm-rear-left" data-price="59">Mini 4 Pro arm, rear left · $59</option>
-            <option value="mini4pro-arm-rear-right" data-price="59">Mini 4 Pro arm, rear right · $59</option>
+            <option value="mini4pro-arm-front-left" data-price="85">Mini 4 Pro arm, front left · $85</option>
+            <option value="mini4pro-arm-front-right" data-price="85">Mini 4 Pro arm, front right · $85</option>
+            <option value="mini4pro-arm-rear-left" data-price="75">Mini 4 Pro arm, rear left · $75</option>
+            <option value="mini4pro-arm-rear-right" data-price="75">Mini 4 Pro arm, rear right · $75</option>
           </optgroup>
           <optgroup label="DJI Mini 5 Pro arms (used)">
             <option value="mini5pro-arm-front-left" data-price="110">Mini 5 Pro arm, front left · $110</option>
             <option value="mini5pro-arm-front-right" data-price="110">Mini 5 Pro arm, front right · $110</option>
-            <option value="mini5pro-arm-rear-left" data-price="95">Mini 5 Pro arm, rear left · $95</option>
-            <option value="mini5pro-arm-rear-right" data-price="95">Mini 5 Pro arm, rear right · $95</option>
+            <option value="mini5pro-arm-rear-left" data-price="100">Mini 5 Pro arm, rear left · $100</option>
+            <option value="mini5pro-arm-rear-right" data-price="100">Mini 5 Pro arm, rear right · $100</option>
           </optgroup>
           <optgroup label="DJI Mini 3 Pro arms (used)">
-            <option value="mini3pro-arm-front-left" data-price="69">Mini 3 Pro arm, front left · $69</option>
-            <option value="mini3pro-arm-front-right" data-price="69">Mini 3 Pro arm, front right · $69</option>
-            <option value="mini3pro-arm-rear-left" data-price="49">Mini 3 Pro arm, rear left · $49</option>
-            <option value="mini3pro-arm-rear-right" data-price="49">Mini 3 Pro arm, rear right · $49</option>
+            <option value="mini3pro-arm-front-left" data-price="70">Mini 3 Pro arm, front left · $70</option>
+            <option value="mini3pro-arm-front-right" data-price="70">Mini 3 Pro arm, front right · $70</option>
+            <option value="mini3pro-arm-rear-left" data-price="60">Mini 3 Pro arm, rear left · $60</option>
+            <option value="mini3pro-arm-rear-right" data-price="60">Mini 3 Pro arm, rear right · $60</option>
           </optgroup>
           <optgroup label="Small parts (used)">
-            <option value="axis-springs-kit" data-price="39">Front arm axis springs, kit of 2 + tools · $39</option>
-            <option value="axis-springs" data-price="20">Front arm axis spring, single · $20</option>
+            <option value="axis-springs-kit" data-price="29">Front arm axis springs, kit of 2 + tools · $29</option>
+            <option value="axis-springs" data-price="19">Front arm axis spring, single · $19</option>
             <option value="prop-pair-mini3" data-price="11">Propeller pair, Mini 3 · $11</option>
             <option value="prop-pair-mini3pro" data-price="12">Propeller pair, Mini 3 Pro · $12</option>
             <option value="prop-pair-mini4pro" data-price="12">Propeller pair, Mini 4 Pro · $12</option>
@@ -499,21 +548,22 @@ nav .mnav-btn span{background:#e8eaf0!important}
             <option value="battery-plus" data-price="100">Plus battery, 3850 mAh (Mini 3 / 3 Pro / 4 Pro) · $100</option>
             <option value="charging-hub" data-price="60">Two-way charging hub with cable · $60</option>
             <option value="mini4pro-case" data-price="100">Mini 4 Pro hard case, HPRC 2300 · $100</option>
-            <option value="neo-case" data-price="">DJI Neo carrying case, STARTRC (new) · price coming soon</option>
+            <option value="neo-case" data-price="50">DJI Neo carrying case, STARTRC (new) · $50</option>
           </optgroup>
           <option value="other" data-price="">Something else (tell us below)</option>
         </select>
     <div class="two">
       <div><label for="f-qty">Quantity</label><select id="f-qty" name="quantity"><option>1</option><option>2</option><option>3</option></select></div>
-      <div><label for="f-get">Getting it</label><select id="f-get" name="getting_it"><option>Pick up at the shop</option><option>Ask about delivery in Atlanta</option></select></div>
+      <div><label for="f-get">Getting it</label><select id="f-get" name="getting_it"><option>Pick up at the shop</option><option>Ship it to me</option><option>Ask about delivery in Atlanta</option></select></div>
     </div>
     <label for="f-name">You</label>
     <input type="text" id="f-name" name="name" placeholder="Name" autocomplete="name" required>
     <div class="two"><input type="tel" name="phone" placeholder="Phone" autocomplete="tel"><input type="email" name="email" placeholder="Email" autocomplete="email" required></div>
     <textarea name="notes" rows="2" maxlength="600" placeholder="Notes (optional)"></textarea>
     <label>Paying by</label>
-    <div class="radios"><label><input type="radio" name="payment" value="Zelle" checked> Zelle</label><label><input type="radio" name="payment" value="Venmo"> Venmo</label><label><input type="radio" name="payment" value="Check"> Check</label></div>
+    <div class="radios"><label><input type="radio" name="payment" value="Zelle" checked> Zelle</label><label><input type="radio" name="payment" value="Venmo"> Venmo</label><label><input type="radio" name="payment" value="Check"> Check</label><label><input type="radio" name="payment" value="Credit card at the shop"> Card</label></div>
     <div class="total"><span>Total</span><b id="f-total">$1,450</b></div>
+    <p class="f-fee" id="f-fee" hidden>Plus a 3% card fee, paid at the shop.</p>
     <button type="submit" class="btn">Reserve it</button>
     <p class="form-status" role="status" aria-live="polite"></p>
   </form>
@@ -522,15 +572,16 @@ nav .mnav-btn span{background:#e8eaf0!important}
   <h2 class="sec-t">Questions</h2>
   <div class="faq">
         <details><summary>Where can I get DJI Mini parts in Atlanta today?</summary><p>At PQ Robotics, 6059 Boylston Dr NE, Suite 010, Atlanta, GA 30328. We keep DJI Mini 4 Pro, Mini 5 Pro and Mini 3 Pro arms, RC 2 and RC-N controllers, Mini 4 Pro batteries and charging hub, front arm axis springs and gimbal rubber dampers on the shelf. Reserve online or call (404) 408-9063 and pick up at the shop.</p></details>
-        <details><summary>Do you have DJI Mini 4 Pro replacement arms in stock?</summary><p>Yes. Mini 4 Pro arms with motors are $85 front and $75 rear, left or right. We also stock Mini 5 Pro arms ($110 front, $100 rear) and Mini 3 Pro arms ($70 front, $60 rear).</p></details>
+        <details><summary>Do you have DJI Mini 4 Pro replacement arms in stock?</summary><p>Yes. We keep Mini 4 Pro arms with the motor attached for every position: front or rear, left or right. We also stock Mini 5 Pro and Mini 3 Pro arms. Today's price for each one is on its card above.</p></details>
         <details><summary>Can you install the part for me?</summary><p>Yes. The <a href="/drone-repair-atlanta.html">Drone Hospital</a> is in the same shop. Add a note to your reservation or call (404) 408-9063 and we will quote the repair.</p></details>
-        <details><summary>Are the parts new?</summary><p>The Antigravity A1 and the gimbal rubber dampers are new. The other parts are used and working. Each card is marked Used or New.</p></details>
+        <details><summary>Are the drones and parts new?</summary><p>Some are. Every card is marked New, Like new or Used. Sealed means the box has never been opened. Used parts are tested and working.</p></details>
         <details><summary>Do I need a license to fly the A1?</summary><p>Flying for fun, you need the free FAA TRUST certificate. Because the A1 weighs under 250 grams, recreational pilots do not have to register it. Flying in the goggles means you can't see the drone yourself, so bring a friend standing next to you as a visual observer. If you'll be paid for photos or video, you need a Part 107 license, and <a href="/part-107-drone-license-georgia.html">we teach that too</a>.</p></details>
         <details><summary>Can you show me how to fly it?</summary><p>Yes. Book a <a href="/drone-classes-atlanta.html">First-Flight lesson</a> and bring your A1. We set it up with you and teach on your own drone.</p></details>
         <details><summary>What if I crash it?</summary><p>Bring it to the <a href="/drone-repair-atlanta.html">Drone Hospital</a>, our repair shop at the same address. Call (404) 408-9063 and tell us what happened.</p></details>
         <details><summary>I'm buying it as a gift. Anything else I should add?</summary><p>A <a href="/drone-gift-certificates.html">First-Flight lesson gift certificate</a> pairs well with it, so they learn to fly on day one. Mention the gift in the order notes.</p></details>
-        <details><summary>Can I return it?</summary><p>Yes, unopened and complete within 14 days of pickup or delivery, for a full refund of the purchase price. Opened units are covered by Antigravity's warranty for defects, and we help you with the claim.</p></details>
-        <details><summary>Can I pay with a credit card?</summary><p>Not online yet. Right now we take Zelle, Venmo and checks. Call <a href="tel:+14044089063">(404) 408-9063</a> if you need another option.</p></details>
+        <details><summary>Is there a warranty?</summary><p>Only when a sealed box includes one from the maker. Nothing else in the shop comes with a warranty.</p></details>
+        <details><summary>Can I return it?</summary><p>If we ship it to you, returns are free. Tell us within 14 days and send it back unused and complete. Sales at the shop are final, so look it over with us before you pay.</p></details>
+        <details><summary>Can I pay with a credit card?</summary><p>Yes, at the shop, with a 3% fee. Zelle, Venmo and checks have no fee.</p></details>
       </div>
 </div></section>
 </main>
@@ -1203,7 +1254,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
           "name": "Do you have DJI Mini 4 Pro replacement arms in stock?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Mini 4 Pro arms with motors are $85 front and $75 rear, left or right. We also stock Mini 5 Pro arms ($110 front, $100 rear) and Mini 3 Pro arms ($70 front, $60 rear)."
+            "text": "Yes. We keep Mini 4 Pro arms with the motor attached for every position: front or rear, left or right. We also stock Mini 5 Pro and Mini 3 Pro arms. Today's price for each one is on its card above."
           }
         },
         {
@@ -1216,10 +1267,10 @@ nav .mnav-btn span{background:#e8eaf0!important}
         },
         {
           "@type": "Question",
-          "name": "Are the parts new?",
+          "name": "Are the drones and parts new?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Antigravity A1 and the gimbal rubber dampers are new. The other parts are used and working. Each card is marked Used or New."
+            "text": "Some are. Every card is marked New, Like new or Used. Sealed means the box has never been opened. Used parts are tested and working."
           }
         },
         {
@@ -1256,10 +1307,18 @@ nav .mnav-btn span{background:#e8eaf0!important}
         },
         {
           "@type": "Question",
+          "name": "Is there a warranty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only when a sealed box includes one from the maker. Nothing else in the shop comes with a warranty."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Can I return it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, unopened and complete within 14 days of pickup or delivery, for a full refund of the purchase price. Opened units are covered by Antigravity's warranty for defects, and we help you with the claim."
+            "text": "If we ship it to you, returns are free. Tell us within 14 days and send it back unused and complete. Sales at the shop are final, so look it over with us before you pay."
           }
         },
         {
@@ -1267,7 +1326,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
           "name": "Can I pay with a credit card?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not online yet. Right now we take Zelle, Venmo and checks. Call (404) 408-9063 if you need another option."
+            "text": "Yes, at the shop, with a 3% fee. Zelle, Venmo and checks have no fee."
           }
         }
       ]
@@ -1542,7 +1601,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
    then the shop script. All three in this order. */
 (function () {
   var m = Math.floor(Date.now() / 60000);
-  ['assets/js/shop-stock.js?m=' + m, 'assets/js/shop-listings.js?m=' + m, 'assets/js/shop-new.js?v=20261230a'].forEach(function (src) {
+  ['assets/js/shop-stock.js?m=' + m, 'assets/js/shop-listings.js?m=' + m, 'assets/js/shop-new.js?v=20261230b'].forEach(function (src) {
     var t = document.createElement('script'); t.src = src; t.async = false; document.body.appendChild(t);
   });
 })();

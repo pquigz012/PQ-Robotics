@@ -17,26 +17,37 @@
       box: [['drone', 'A1 drone'], ['goggles', 'Vision goggles'], ['grip', 'Motion grip'], ['battery', '2 batteries'], ['hub', 'Charging hub'], ['props', 'Spare props'],
             ['case', 'Drone case'], ['bag', 'Sling bag'], ['pad', 'Landing pad'], ['vbatt', 'Goggle battery'], ['lens', 'Lens kit'], ['sd', '256 GB card']],
       opts: [['a1', 'Essential Bundle', 1450]],
-      notes: ['14-day returns, unopened', 'Antigravity warranty, we help with claims'] },
+      notes: ['Free returns if we ship it to you'] },
     { id: 'mini3-used', anchor: 'item-mini3-used', cat: 'Drones', name: 'DJI Mini 3', sub: 'Drone only, with props and gimbal cover', price: null, cond: 'Used',
       img: 'assets/images/shop/new/mini3-drone.jpg', fits: ['Mini 3'], blurb: 'Used DJI Mini 3, drone only. Tested and unbound from its old DJI account, ready to link to yours. Comes with propellers and the gimbal cover.',
+      stats: [['4K HDR', 'Video'], ['38 min', 'Per battery'], ['<249 g', 'Folds small'], ['10 km', 'Video link']],
+      feats: [['Holds steady', 'Let go of the sticks and it hovers in place.'], ['Vertical video', 'The camera turns upright for Reels and TikTok.'],
+              ['One-tap shots', 'QuickShots fly the camera moves for you.'], ['Easy to carry', 'Folds up to fit in a small bag.']],
+      need: 'A DJI RC-N1 or DJI RC controller.', pair: 'rc-n',
       opts: [['mini3-used', 'Mini 3, drone only (used)', null]] },
     { id: 'mini4pro', anchor: 'item-mini4pro', cat: 'Drones', name: 'DJI Mini 4 Pro', sub: 'Drone only', price: null, cond: 'New', tag: 'New · Sealed',
-      img: 'assets/images/shop/new/mini4pro-flying.jpg', fits: ['Mini 4 Pro'], blurb: 'Brand new and sealed from DJI. Drone only, no controller.',
-      opts: [['mini4pro', 'Mini 4 Pro, drone only', null]],
-      notes: ['Unopened, DJI warranty'] },
+      img: 'assets/images/shop/new/mini4pro-flying.jpg', fits: ['Mini 4 Pro'], blurb: "The small drone that shoots like a big one. 4K HDR video, sensors on every side, and light enough that you don't have to register it for fun flying. Drone only, no controller.",
+      stats: [['4K 60', 'HDR video'], ['34 min', 'Max flight time'], ['<249 g', 'No FAA registration for fun'], ['20 km', 'Video link']],
+      feats: [['Senses every side', 'Spots obstacles in all directions and can steer around them.'], ['Follows you', 'ActiveTrack keeps you in the frame while you move.'],
+              ['Vertical video', 'The camera turns upright for Reels and TikTok.'], ['48MP photos', 'Sharp enough to crop in and still print.']],
+      need: 'A DJI RC 2, RC-N2 or RC-N3 controller.', pair: 'rc2',
+      opts: [['mini4pro', 'Mini 4 Pro, drone only', null]] },
     { id: 'mini3', anchor: 'item-mini3', cat: 'Drones', name: 'DJI Mini 3', sub: 'Drone only', price: null, cond: 'New', tag: 'New · Sealed', ship: true,
       img: 'assets/images/shop/new/mini3-drone.jpg',
-      fits: ['Mini 3'], blurb: 'Brand new and sealed from DJI. Drone only. A great first drone: light, folds small, shoots 4K.',
+      fits: ['Mini 3'], blurb: 'A great first drone. Light, folds small and shoots sharp 4K video. Brand new and sealed. Drone only, no controller.',
       stats: [['4K HDR', 'Video'], ['38 min', 'Per battery'], ['<249 g', 'Folds small'], ['10 km', 'Video link']],
-      opts: [['mini3', 'Mini 3, drone only', null]],
-      notes: ['Unopened, DJI warranty', 'Vertical shooting for Reels and TikTok'] },
+      feats: [['Holds steady', 'Let go of the sticks and it hovers in place.'], ['Vertical video', 'The camera turns upright for Reels and TikTok.'],
+              ['One-tap shots', 'QuickShots fly the camera moves for you.'], ['Easy to carry', 'Folds up to fit in a small bag.']],
+      need: 'A DJI RC-N1 or DJI RC controller.', pair: 'rc-n',
+      opts: [['mini3', 'Mini 3, drone only', null]] },
     { id: 'neo', anchor: 'item-neo', cat: 'Drones', name: 'DJI Neo', sub: 'Fly More Combo, with RC-N3 and 3 batteries', price: null, cond: 'New', tag: 'New · Sealed', ship: true,
       img: 'assets/images/shop/new/neo.jpg', gallery: ['new/neo.jpg', 'new/neo-combo.jpg', 'new/neo-box.jpg'],
-      fits: ['Neo'], blurb: 'Brand new and sealed from DJI. Takes off from your hand and follows you. Comes with the RC-N3 controller, or fly it from your phone.',
+      fits: ['Neo'], blurb: "DJI's smallest drone, and the easiest one to start with. It takes off from your hand, follows you and lands back in your palm. Brand new and sealed, with the controller and three batteries.",
       stats: [['135 g', 'Smallest DJI drone'], ['4K', 'Video'], ['3', 'Batteries'], ['Palm', 'Takeoff and landing']],
-      opts: [['neo', 'Neo Fly More Combo', null]],
-      notes: ['Unopened, DJI warranty'] },
+      feats: [['Fly it three ways', 'With the controller, from your phone, or with nothing in your hands.'], ['Follows you', 'Pick a person and it keeps them in the frame.'],
+              ['Covered propellers', 'Guards all the way around make it safer near people.'], ['Fits in your hand', 'Lighter than most phones.']],
+      need: 'Your phone and a USB-C wall charger. The controller and batteries are in the box.',
+      opts: [['neo', 'Neo Fly More Combo', null]] },
     // On its way (owner, 2026-12-30: "add in a coming soon: Mavic 4 Pro ... just the body"). next: true = while it's out it
     // shows as a wide card in full colour and can be asked for early, instead of the grey sold-out look
     { id: 'mavic4pro', anchor: 'item-mavic4pro', cat: 'Drones', name: 'DJI Mavic 4 Pro', sub: 'Drone body only, 64GB', price: 2699, cond: 'New', ship: true, next: true,
@@ -188,11 +199,13 @@
   var inShop = P.filter(function (p) { return !(grouped && document.getElementById('bundle') && p.id === 'a1'); });
   var cats = CAT_ORDER.slice(); inShop.forEach(function (p) { if (cats.indexOf(p.cat) < 0) cats.push(p.cat); });
   cats = cats.filter(function (c) { return inShop.some(function (p) { return p.cat === c; }); });
+  var HELP = '<div class="shop-help"><div><b>Not sure which part you need?</b><span>Text us a photo of the break. We\'ll tell you what fits and what it costs to fix.</span></div>' +
+    '<a class="btn" href="sms:+14044089063">Text a photo to (404) 408-9063</a></div>';
   if (grouped) {
     grid.innerHTML = cats.map(function (c) {
       return '<section class="aisle" data-cat="' + esc(c) + '"' + (c === 'Drones' ? ' id="drones"' : '') + '><h2 class="aisle-t">' + esc(catName(c)) + '</h2><div class="cards">' +
-        inShop.filter(function (p) { return p.cat === c; }).sort(soonLast).map(card).join('') + '</div></section>';
-    }).join('') + '<p class="shop-none" hidden>Nothing here yet for that pick. Call <a href="tel:+14044089063">(404) 408-9063</a> and we\'ll check the back.</p>';
+        inShop.filter(function (p) { return p.cat === c; }).sort(soonLast).map(card).join('') + '</div></section>' + (c === 'Arms' ? HELP : '');
+    }).join('') + (cats.indexOf('Arms') < 0 ? HELP : '') + '<p class="shop-none" hidden>Nothing here yet for that pick. Call <a href="tel:+14044089063">(404) 408-9063</a> and we\'ll check the back.</p>';
   } else {
     var dgrid = document.getElementById('drone-grid');
     var isDrone = function (p) { return p.cat === 'Drones'; };
@@ -366,6 +379,7 @@
       grid.querySelectorAll('.aisle').forEach(function (a) { a.hidden = !a.querySelector('.card:not([hidden])'); });
       grid.classList.toggle('flat', pick.model !== 'all' && pick.cat === 'all');   // one drone picked: its drone and parts in one grid
       grid.querySelector('.shop-none').hidden = shown > 0;
+      grid.querySelector('.shop-help').hidden = pick.cat === 'Drones';
       var nEl = document.getElementById('shop-n');
       if (nEl) nEl.textContent = shown + (shown === 1 ? ' item' : ' items') +
         (pick.model !== 'all' ? ' for the ' + pick.model : '') + (pick.cat !== 'all' ? ' in ' + catName(pick.cat) : '');
@@ -418,7 +432,9 @@
     if (!sel || !tot) return;
     var o = sel.options[sel.selectedIndex], pr = +(o && o.getAttribute('data-price')) || 0, n = +(qty && qty.value) || 1;
     tot.textContent = pr ? money(pr * n) : 'We quote it';
-    if (hid) hid.value = tot.textContent;
+    var fee = document.getElementById('f-fee'), byCard = !!document.querySelector('#shop-form input[name=payment][value^=Credit]:checked');
+    if (fee) fee.hidden = !byCard;
+    if (hid) hid.value = tot.textContent + (byCard ? ' plus 3% card fee' : '');
   }
   // (was called pick, like the sidebar's own `pick`, which silently replaced it: every Reserve button did nothing. 2026-12-30)
   function fillForm(v) { if (sel) { sel.value = v; total(); sel.closest('form').classList.add('picked'); } }
@@ -456,7 +472,8 @@
       var free = Array.prototype.filter.call(sel.options, function (op) { return !op.disabled; })[0];   // not `open`: that's the function that opens a product
       if (free) sel.value = free.value;
     }
-    sel.addEventListener('change', total); if (qty) qty.addEventListener('change', total); total();
+    sel.addEventListener('change', total); if (qty) qty.addEventListener('change', total);
+    document.querySelectorAll('#shop-form input[name=payment]').forEach(function (b) { b.addEventListener('change', total); }); total();
   }
 
   // The A1 banner at the top is written in the page, so it follows the stock here
