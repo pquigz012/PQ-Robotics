@@ -144,17 +144,19 @@ s{color:#8a93a6;font-weight:500}
 .d-fine a{color:inherit}
 /* on its way, not sold out (Mavic 4 Pro, 2026-12-30): two columns wide, full colour; the next card fills any gap */
 #grid .cards,#grid.flat{grid-auto-flow:row dense}
-.card.next{grid-column:span 2;border:2px solid var(--navy)}
-.card.next .card-ph{flex:1;aspect-ratio:auto;min-height:0;padding:22px 26px 0}
-.card.next .card-ph img{height:auto;display:block}
-.card.next .card-tx{padding:14px 26px 24px}
-.card.next .card-name{font-size:32px}
-.card.next .card-price{font-size:30px;margin-top:8px}
-.card.next .card-more{position:absolute;right:26px;bottom:26px;gap:10px;margin:0;padding:0;border:0}
-.card-lead{font-size:18px;line-height:1.4;color:var(--sub);margin-top:4px}
+.card.next{border:2px solid var(--navy)}
+.card.next.wide{grid-column:span 2}
+.card.next.wide .card-ph{flex:1;aspect-ratio:auto;min-height:0;padding:22px 26px 0}
+.card.next.wide .card-ph img{height:auto;display:block}
+.card.next.wide .card-tx{padding:14px 26px 24px}
+.card.next.wide .card-name{font-size:32px}
+.card.next.wide .card-price{font-size:30px;margin-top:8px}
+.card.next.wide .card-more{position:absolute;right:26px;bottom:26px;gap:10px;margin:0;padding:0;border:0}
+.card-lead{font-size:16px;line-height:1.4;color:var(--sub);margin-top:4px}
+.card.wide .card-lead{font-size:18px}
 .card-tag.next,.card.next .card-tag{color:#fff;background:var(--red)}
-@media (min-width:701px) and (max-width:1100px){.card.next{flex-direction:row;align-items:center}.card.next .card-ph{flex:0 0 50%;padding:18px 0 18px 14px}.card.next .card-tx{flex:1;padding:26px 26px 60px 20px}}
-@media (max-width:700px){.card.next .card-ph{padding:16px 14px 0}.card.next .card-tx{padding:12px 18px 20px}.card.next .card-name{font-size:26px}.card-lead{font-size:16px}.card.next .card-price{font-size:26px}.card.next .card-more{right:18px;bottom:20px}}
+@media (min-width:701px) and (max-width:1100px){.card.next.wide{flex-direction:row;align-items:center}.card.next.wide .card-ph{flex:0 0 50%;padding:18px 0 18px 14px}.card.next.wide .card-tx{flex:1;padding:26px 26px 60px 20px}}
+@media (max-width:700px){.card.next.wide .card-ph{padding:16px 14px 0}.card.next.wide .card-tx{padding:12px 18px 20px}.card.next.wide .card-name{font-size:26px}.card-lead{font-size:16px}.card.next.wide .card-price{font-size:26px}.card.next.wide .card-more{right:18px;bottom:20px}}
 .d-more{grid-column:1/-1;border-top:1px solid var(--line);margin-top:-8px;padding-top:4px}
 .d-feats{display:grid;grid-template-columns:1fr 1fr;gap:16px 40px}
 .d-feats b{display:block;font-size:19px;color:var(--navy)}
@@ -509,6 +511,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
             <option value="mini3" data-price="475">DJI Mini 3, drone body only (new, sealed) · $475</option>
             <option value="neo" data-price="449">DJI Neo Fly More Combo with RC-N3 (new, sealed) · $449</option>
             <option value="mavic4pro" data-price="2699">DJI Mavic 4 Pro 64GB, drone body only (new) · $2,699</option>
+            <option value="mini5pro-used" data-price="749">DJI Mini 5 Pro, drone body only (used, like new) · $749</option>
             <option value="gimbal-dampers" data-price="15">Gimbal rubber dampers, pair · $15</option>
           </optgroup>
           <optgroup label="Controllers (used)">
@@ -797,6 +800,38 @@ nav .mnav-btn span{background:#e8eaf0!important}
     },
     {
       "@type": "Product",
+      "name": "DJI Mini 5 Pro Drone Body Only (used, like new)",
+      "description": "Used, like new DJI Mini 5 Pro, repaired and tested in our own shop. Drone body only: no battery, charger or controller. 1-inch 50MP camera, 4K 60 fps HDR video, 225 degree gimbal, front LiDAR, 42GB built-in storage, up to 36 minutes of flight. Flies with the DJI RC 2 or RC-N3. Sold at our Atlanta shop, 6059 Boylston Dr NE, Suite 010.",
+      "image": [
+        "https://pq-robotics.com/assets/images/shop/used/mini5pro-front.jpg",
+        "https://pq-robotics.com/assets/images/shop/used/mini5pro-back.jpg",
+        "https://pq-robotics.com/assets/images/shop/used/mini5pro-folded.jpg",
+        "https://pq-robotics.com/assets/images/shop/used/mini5pro-under.jpg"
+      ],
+      "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-mini5pro-used",
+      "brand": {
+        "@type": "Brand",
+        "name": "DJI"
+      },
+      "category": "Drones > DJI",
+      "offers": {
+        "@type": "Offer",
+        "name": "Drone only, used",
+        "price": "749.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/OutOfStock",
+        "itemCondition": "https://schema.org/UsedCondition",
+        "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-mini5pro-used",
+        "seller": {
+          "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+        },
+        "availableAtOrFrom": {
+          "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+        }
+      }
+    },
+    {
+      "@type": "Product",
       "name": "STARTRC Carrying Case for DJI Neo (new)",
       "description": "New STARTRC carrying case for the DJI Neo. Holds the Neo, the RC-N3 or RC-N2 controller, batteries and the charging hub. Not for the Neo 2. In stock at our Atlanta shop. Reserve online and pick up at 6059 Boylston Dr NE, Suite 010.",
       "image": [
@@ -834,7 +869,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
         "@type": "Brand",
         "name": "DJI"
       },
-      "description": "Used DJI RC 2 controller with built-in screen, in stock in Atlanta. Works with DJI Mini 4 Pro, Air 3, Air 3S, Neo and Mavic 4 Pro.",
+      "description": "Used DJI RC 2 controller with built-in screen, in stock in Atlanta. Works with DJI Mini 4 Pro, Mini 5 Pro, Air 3, Air 3S, Neo and Mavic 4 Pro.",
       "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-rc2",
       "offers": {
         "@type": "Offer",
@@ -1601,7 +1636,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
    then the shop script. All three in this order. */
 (function () {
   var m = Math.floor(Date.now() / 60000);
-  ['assets/js/shop-stock.js?m=' + m, 'assets/js/shop-listings.js?m=' + m, 'assets/js/shop-new.js?v=20261231a'].forEach(function (src) {
+  ['assets/js/shop-stock.js?m=' + m, 'assets/js/shop-listings.js?m=' + m, 'assets/js/shop-new.js?v=20261231c'].forEach(function (src) {
     var t = document.createElement('script'); t.src = src; t.async = false; document.body.appendChild(t);
   });
 })();

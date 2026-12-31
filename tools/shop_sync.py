@@ -40,6 +40,7 @@ OFFERS = {
     ("item-mini3", "Drone only"): ["mini3"],
     ("item-neo", "Fly More Combo"): ["neo"],
     ("item-mavic4pro", "Drone only"): ["mavic4pro"],
+    ("item-mini5pro-used", "Drone only, used"): ["mini5pro-used"],
     ("item-neo-case", "Case"): ["neo-case"],
     ("item-rc2", "RC 2"): ["rc2"],
     ("item-rc-n", "RC-N1"): ["rc-n1"],
@@ -76,7 +77,7 @@ OFFERS = {
 }
 # The shop's product ids (window.PQ_EDITS keys) -> their anchor in the markup, for the condition switch.
 PRODUCT_ANCHORS = {"a1": "a1", "mini3": "item-mini3", "neo": "item-neo",
-                   "mini3-used": "item-mini3-used", "mini4pro": "item-mini4pro", "mavic4pro": "item-mavic4pro", "neo-case": "item-neo-case", "rc2": "item-rc2", "rc-n": "item-rc-n",
+                   "mini3-used": "item-mini3-used", "mini4pro": "item-mini4pro", "mavic4pro": "item-mavic4pro", "mini5pro-used": "item-mini5pro-used", "neo-case": "item-neo-case", "rc2": "item-rc2", "rc-n": "item-rc-n",
                    "m4arms": "item-mini4pro-arms", "m5arms": "item-mini5pro-arms", "m3arms": "item-mini3-arms",
                    "batt": "item-mini4pro-batteries", "case": "item-mini4pro-case", "springs": "item-axis-springs",
                    "dampers": "item-gimbal-dampers", "props": "item-propellers", "inspire2-drop": "item-inspire2-drop-kit",

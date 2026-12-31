@@ -4,6 +4,7 @@
 window.PQ_STOCK = {
  "mavic4pro": "out",
  "mini3-used": "out",
+ "mini5pro-used": "out",
  "rc-n2": "hide",
  "rc-n3": "hide"
 };

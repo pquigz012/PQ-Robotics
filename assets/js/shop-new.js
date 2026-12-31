@@ -49,8 +49,8 @@
       need: 'Your phone and a USB-C wall charger. The controller and batteries are in the box.',
       opts: [['neo', 'Neo Fly More Combo', null]] },
     // On its way (owner, 2026-12-30: "add in a coming soon: Mavic 4 Pro ... just the body"). next: true = while it's out it
-    // shows as a wide card in full colour and can be asked for early, instead of the grey sold-out look
-    { id: 'mavic4pro', anchor: 'item-mavic4pro', cat: 'Drones', name: 'DJI Mavic 4 Pro', sub: 'Drone body only, 64GB', price: 2699, cond: 'New', ship: true, next: true,
+    // shows in full colour (wide: true = two columns) and can be asked for early, instead of the grey sold-out look
+    { id: 'mavic4pro', anchor: 'item-mavic4pro', cat: 'Drones', name: 'DJI Mavic 4 Pro', sub: 'Drone body only, 64GB', price: 2699, cond: 'New', ship: true, next: true, wide: true,
       lead: "DJI's flagship and the powerhouse of the lineup. Three cameras, 6K video and up to 51 minutes in the air.",
       img: 'assets/images/shop/new/mavic4pro-flying.jpg', gallery: ['new/mavic4pro-flying.jpg', 'new/mavic4pro-top.jpg', 'new/mavic4pro-folded.jpg', 'new/mavic4pro-under.jpg'],
       fits: ['Mavic 4 Pro'], blurb: "DJI's flagship, and the powerhouse of the whole lineup. Three cameras take you from wide to far, led by a 100MP Hasselblad, on a gimbal that turns a full 360°. This is the body only: no battery, charger or controller.",
@@ -61,8 +61,19 @@
       need: 'A Mavic 4 Pro battery and charger, and a DJI RC 2 or RC Pro 2 controller.', pair: ['rc2'],
       opts: [['mavic4pro', 'Mavic 4 Pro 64GB, drone body only', 2699]],
       notes: ['Over 250 g, so register it with the FAA before you fly'] },
+    // Used Mini 5 Pros the shop repairs to sell (owner, 2026-12-31: "unsealed used like new ... being repaired for sell"): Coming soon until counted in
+    { id: 'mini5pro-used', anchor: 'item-mini5pro-used', cat: 'Drones', name: 'DJI Mini 5 Pro', sub: 'Drone body only, repaired by us', price: 749, cond: 'Like new', ship: true, next: true,
+      lead: 'A big 1-inch camera in a palm-size drone.',
+      img: IMG + 'used/mini5pro-front.jpg', gallery: ['used/mini5pro-front.jpg', 'used/mini5pro-back.jpg', 'used/mini5pro-folded.jpg', 'used/mini5pro-under.jpg'],
+      fits: ['Mini 5 Pro'], blurb: "DJI's top small drone, with a big 1-inch camera that keeps its detail after dark. Used but like new: repaired and tested in our own shop. This is the body only: no battery, charger or controller.",
+      stats: [['50MP', '1-inch camera'], ['4K 60', 'HDR video'], ['36 min', 'Max flight time'], ['20 km', 'Video link']],
+      feats: [['Shoots after dark', 'The bigger sensor takes in more light than the Mini 4 Pro.'], ['Sees obstacles at night', 'Front LiDAR and sensors on every side help it steer clear in low light.'],
+              ['Camera rolls 225°', 'Vertical video and tilted shots without cropping.'], ['42GB built in', 'Start shooting without a memory card.']],
+      need: 'A Mini 5 Pro battery, a USB-C wall charger, and a DJI RC 2 or RC-N3 controller.', pair: ['rc2'],
+      opts: [['mini5pro-used', 'Mini 5 Pro, drone body only (used, like new)', 749]],
+      notes: ["About 249.9 g with the standard battery. At 250 g or more, it has to be registered with the FAA", "These are DJI's photos. Ask us for pictures of the exact drone"] },
     { id: 'rc2', anchor: 'item-rc2', cat: 'Controllers', name: 'DJI RC 2 Controller', price: 399, cond: 'Used', img: IMG + 'used/rc2.jpg',
-      fits: ['Mini 4 Pro', 'Air 3', 'Air 3S', 'Neo', 'Mavic 4 Pro'], blurb: 'Built-in screen. No phone needed.', opts: [['rc2', 'RC 2', 399]] },
+      fits: ['Mini 4 Pro', 'Mini 5 Pro', 'Air 3', 'Air 3S', 'Neo', 'Mavic 4 Pro'], blurb: 'Built-in screen. No phone needed.', opts: [['rc2', 'RC 2', 399]] },
     { id: 'rc-n', anchor: 'item-rc-n', cat: 'Controllers', name: 'DJI RC-N1 Controller', price: 150, cond: 'New', tag: 'New · Sealed', img: IMG + 'used/rc-n.jpg',
       gallery: ['used/rc-n.jpg', 'new/rcn1-cable-micro-usb.jpg', 'new/rcn1-cable-usb-c.jpg'],
       fits: ['Mini 3', 'Mini 3 Pro'], blurb: 'Brand new and sealed. Uses your phone as the screen. Comes with USB-C and Android (Micro-USB) phone cables.',
@@ -181,7 +192,7 @@
 
   function card(p) {
     var st = state(p), nx = coming(p);
-    return '<button type="button" class="card' + (p.price != null && p.price <= 39 && st !== 'out' ? ' small-gift' : '') + (nx ? ' next' : st === 'out' ? ' soon' : '') + '"' + (p.anchor ? ' id="' + p.anchor + '"' : '') + ' data-id="' + p.id + '" data-fits="' + esc(p.fits.join('|')) + '" aria-haspopup="dialog">' +
+    return '<button type="button" class="card' + (p.price != null && p.price <= 39 && st !== 'out' ? ' small-gift' : '') + (nx ? ' next' + (p.wide ? ' wide' : '') : st === 'out' ? ' soon' : '') + '"' + (p.anchor ? ' id="' + p.anchor + '"' : '') + ' data-id="' + p.id + '" data-fits="' + esc(p.fits.join('|')) + '" aria-haspopup="dialog">' +
       '<span class="card-ph"><img src="' + p.img + V + '" alt="" loading="lazy"></span>' +
       '<span class="card-tx">' + (st === 'out' ? '<span class="card-tag soon">Coming soon</span>'
         : '<span class="card-tag' + (p.cond === 'New' ? ' new' : '') + '">' + (p.tag || p.cond) + '</span>') +
@@ -254,7 +265,7 @@
       '<div class="d-price"><b>' + priceOf(p.opts[pick0][2]) + '</b>' + (p.was ? ' <s>' + money(p.was) + '</s> <em>Save ' + money(p.was - p.price) + '</em>' : '') + '</div>' +
       '<p class="d-blurb">' + esc(p.blurb) + '</p>' + stats + inbox + opts + fits +
       (nx ? '<button type="button" class="btn d-go">Save me one</button>' +
-        '<p class="d-fine">Nothing to pay now. We\'ll tell you first when it lands.</p>'
+        '<p class="d-fine">Nothing to pay now. We\'ll tell you first when it\'s ready.</p>'
         : st === 'out' ? '<button type="button" class="btn d-go" disabled>Coming soon</button>' +
         (p.ship ? '<p class="d-fine">On its way to the shop. Call <a href="tel:+14044089063">(404) 408-9063</a> and we\'ll tell you when it lands.</p>'
           : '<p class="d-fine">Sold out for now. Call <a href="tel:+14044089063">(404) 408-9063</a> and we\'ll tell you when it\'s back.</p>')
@@ -467,7 +478,7 @@
         var np = money(Number(PRICES[op.value]));
         op.textContent = op.textContent.replace(/(\$[\d,]+(\.\d\d)?|price coming soon)\s*$/, function () { return np; });
       }
-      if (s === 'out') {   // sold out can't be picked; one on its way can (we tell them when it lands)
+      if (s === 'out') {   // sold out can't be picked; one on its way can (we tell them when it's ready)
         op.disabled = !P.some(function (p) { return coming(p) && p.opts.some(function (o) { return o[0] === op.value; }); });
         op.textContent += ' · Coming soon';
       }
