@@ -1,25 +1,398 @@
 {
- "updated": "2026-12-30T22:29:54.612793Z",
- "errors": [
-  "Consumer use (Google News): HTTP Error 429: Too Many Requests"
- ],
+ "updated": "2026-12-31T02:59:21.116662Z",
+ "errors": [],
  "counts": {
-  "general": 176,
+  "general": 195,
   "local": 54,
   "robotics": 25,
-  "military": 28,
-  "consumer": 28,
+  "military": 26,
+  "consumer": 44,
   "laws": 27
  },
  "items": [
   {
-   "title": "Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes - CNN",
+   "title": "CIA assessment found Cuba's drones incapable of reaching continental US, contradicting Trump's justification for strikes: Report - ANI News",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWjJyLXZtQS1ROU4wOFlWelBJVld2WlpLVzR4bFVCY3RiWnM1WlBFUVhsNGhpV3BtbTRqTkVxWlhBd2NVWjQwQTF0N0cwazdBb1FoZXNWeGpaaWRXTWRHOUlFUUVkdlhlRnVQU1NxSmtxdlgycVpabW1leWFMRTQ3OVVRVVZXUG5TUk1mZFFDdTRMQkNLSjd1VHhLcTM4Tk9VT29Ca0hnaExTeWYwdk0yR1k3SG9nUUJfYjJzbkt1ZF9rUmlWWU84S01HTjRJdzBQa203TjRzcThGWkxJMS1JLVc2b0dCVGJMWjFFSHJKMWhRRmdpWlFoaUVwX2h2RmtHSWljcTJ4RQ?oc=5",
+   "pubDate": "2026-12-31T02:46:00Z",
+   "description": "",
+   "source": "ANI News",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "CIA assessed Cuba’s homemade drones could not reach US, contradicting Trump’s justification for strikes - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWlVjblB1dTZwYm9xczg0ZnlISzNKenEyX09qR1VFMVowc2pjdTE5OURuWDRuenhNZnhWc04yU20zZzFCcDB4T2QyajVsNU91S0NTdmNkbHlNSUpwVTY3bEtRNEpuMDRjcVRBTVhrbTNONGZsQ3J2TlRNZVFDMHRWVlM2dVNkdXN6T3FYVVJxdk9IejZBVHdFQVhHY1dQZW1iSWhJRnVxMW1MRUt5V1lzbElvOHV4ZDFOdUhhdGRzQ0lLZ08wdldramRmY1VUdFZfTXpxdDJkc3N4NC1pc1hHX0tNVFZNdXhJOERuZ1dpa3lacGdMTElCU3R3TVVnVFkx0gGGAkFVX3lxTE0ta2RWNzVIc3g4WlQyNXo4dWRValJSLTF1WnhycjloX1dBaHUxQWUyRElnWjdYWEJ0ZjdkdkxQTmZ5M1NwZDFnQTl6aHRWb3d4UHgxMTRZRXRaazZjc0ZZa0tGaTFoOXY1MG5zTWFJMXc1SmE3WWRrQTQ1YmFoVXljQ0tyMWxZM1g2Nm80R0g1Mkd1WlcxbDFnNS1OUVgwMkRCWmcxVVZreld1Q3RmWC1oZ3dqbkEzbUYwdDhNMTNaaWNubmx6WEtzMmt5WDZpazRLeUxUZTRCWFFzd2wwMjBUOWxXcFBxRGZnblBqWnJWenZ0dDhuMFJuTVFtc2RWRl9LbjhjQnc?oc=5",
+   "pubDate": "2026-12-31T02:29:00Z",
+   "description": "",
+   "source": "The Times of India",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Drone Strike Kills Al Jazeera Cameraman in Gedaref, Hiba Morgan Says: 6 outlets compared - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNejQ1OFFHZ3loTHBnOE45U2g0YnU5cXlKbWV1VUFPc2lGZ0hBVmh4Q2pwdnZQY1ZFUVRLTHduWlJaMENHcksxNHlBX2dXQzAxcmVzQnVHQ0lUWUxzVHJwNU5sS1pUT09SNkhGR29EV2hQS1BGWGxSNldWZkRqazYydkp0N0FRSnNNcHRZRUFuOS1mV2JnelB4cFRub0w1SEU3RkJCek5VUl92cW9pd2lCRERpdWVzUEpoRDBnell3?oc=5",
+   "pubDate": "2026-12-31T02:20:53Z",
+   "description": "",
+   "source": "NewsCord",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Drone Attack Kills Al Jazeera Cameraman Eltayib Hassan At Gadarif Hotel, Correspondent Says: 5 outlets compared - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbDNBRm8tNEhvSkVOcWtSY05lMktSdEZqVWFBRnNvaWFsSW9oREpYNVRvU2Y4d1lYNENJWkNTRmFpYzZRQ2pMRXZBdEc5WkswaWVmQW9CSllHMFJBSjFYNlNxaTFMOHN4TnBnYndmWGdyTklja2dhbFY0VWV3cjd2cVg2LVAyY1NjQnRROGhodVkzdFIxazZvRWV1QzdJT1Y2X1NPc2Z5VzRPOW5RUDVqWElFMUJ1dkdSUlVmMHk3VUgxb1BvWnBZSkpnNlZPc3ZoVkJvZlVXS1NvV3JlT3ZpaFIydDhJU0VJaFE?oc=5",
+   "pubDate": "2026-12-31T02:20:41Z",
+   "description": "",
+   "source": "NewsCord",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "CIA Assessment Found Cuban Drones Could Not Reach US Mainland: 20 outlets compared - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWwwR3RpSlEyVTlGQ25Cd2V1MGtQcFloT0U2S2tJNjhpQjZsN0llRHRuYjVzcms4OGUyU0RwbHRPczB1RWoxTFl1Qi1WT0NMZHhkR0x0akJhTGRpd2RIclZMR1AxRGJWZHZ2ZDNldEc0TUU1Q3lGUzFraERyamRBbkJmT0J4QzFrNWp5MU5WdllqRnd6QkY0Z2h4TVhDcjVNaFhsNk90aUNScm5WZjRvdlZpRGVXV2Y2OWJOTUNoM2dHNHVxcnZTYm9zVDJkWXBH?oc=5",
+   "pubDate": "2026-12-31T02:20:19Z",
+   "description": "",
+   "source": "NewsCord",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "CIA assessment contradicts Trump's claims of Cuban drone threat - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQc1dqRVdobVFZOGw0WkxVZ00zUTBXWU5Ia1pXdWVaTGoyV1dPRUY2bVdhc3BqdzdBcWxLQXJ4ZEEzQWxSSXBMRTJtalBVcWEtdjFfOVc0T2pqTm8tOXEw?oc=5",
+   "pubDate": "2026-12-31T01:59:10Z",
+   "description": "",
+   "source": "The Jerusalem Post",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "The Ukrainian active protection system is already intercepting drones in combat – what are its advantages over foreign counterparts - Українські Національні Новини (УНН)",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZ0xkdVVwN1FQMnJBYzVabUJpazlndXJxcUI0cHVtRGx3SndudDdpeWhPZXNPcXZZZ0ZfOUd5QnRxU0ozLWNjUGdXMWhuRVNRWmZZUW5UY0UwT2lmdm13WDVoeGFZM3g2T2ExWGZSZ0o2NmFKUkF3RWpnbzR2ZFZxQ3NYNk9CSkswVURZY1lQaENpaXdHMFZvZnkyci1wR0NiM290Vk1XTnRWMWZmVFpmeWxaa285MlpUM0RxWHd5cVR2Ti1aMGFoa0Y4ZGJWaG9tU2tCUmVzRW8wVlpqb09XRHExZEFFeTDSAeYBQVVfeXFMTkVtdEM3RXdOSllROEZ2ZlpLQUJLX2lCY29SMy1EekJNNDRzTC1HTUtJTHJLcDFHbnRiVFJiZ0JOTFRsSk5KbGxtb0w4ZDVSQlJLSXJ3VkN1c3h0QU5fVi1RWmdCVjRINzU2bUJtTjZOc0NRUVZwa0ltbTU1U3otcXdCQ0VBVVRhcFk3WldncHNzb3IyR3dOZG8wUldFMzdWSjlMeFBvZlY0c3hscVZFMXU2bUtWM2xPTWR1bXlCTHZScllmVkllZXBKY3hubktWcWUxdnZCZjA0SHJGQVBVUC16U192dUE?oc=5",
+   "pubDate": "2026-12-31T01:55:40Z",
+   "description": "",
+   "source": "Українські Національні Новини (УНН)",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [
+    "military"
+   ],
+   "local": false
+  },
+  {
+   "title": "PRENEU Completes Delivery of Military Training Drones - www.thelec.net",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84aGNyc3ppTVpMaENOdlN4OGx2QjZpcEpnRDhWaEZUQk5UZmd3T2hnMm84NkJPaldPRHZhbHNjblZtVU92WFFueHprdlJleGFvMkpDYWtWOTRBcW9xT2UwQzRKQ293bHM?oc=5",
+   "pubDate": "2026-12-31T01:48:56Z",
+   "description": "",
+   "source": "www.thelec.net",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [
+    "military",
+    "consumer"
+   ],
+   "local": false
+  },
+  {
+   "title": "Could Cuba's drones really hit US? CIA findings cast doubt on Trump's airstrikes - Firstpost",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRjJmTXo1c1E0TlVMU3ZEdV9iRE0wdTQwQVhCb3FZODY5TTJERjk4LUU2N09yRTRmaEVvMFRTcEVDY3JYcUp3UWhjbUZkTXhROEVWNkpwRlFSZXpHbndWcnRQTjhHVk1MVkhEVmJfanluTzJ5QjdycktxemxmbUI2U0hibVZKRXpMblRJOHMyVkpxUXV6dV9hcVRxa0RjM0c1S1FiS1ZyZmJaVmY3Unh2bmozTFpBU3NWLXVBQ28zd1rSAcYBQVVfeXFMTnFaQkozOTJoNTlEMDFwWE02bFE5c1dJbEZyUTNHZFlBVzFoOEdXZ2YzTmpHZENHTExHWTRKQjNyUUc5c1l6Slp5QkhmSGcwX0pHVHlReGJWa1lET1hkMkJrZDMxQjc3ZkJSVWtFZG93Vi1jRmJWdmhjNkk3RUxuNWlxek9Ob1hjeGl1blRrZlRTNDN0UXdLT24tOVhUOXViVnBZc0NMV0FCbVdCYjNlYU1CNlJQTVVrZzJZazVqYmdWV1NsQmN3?oc=5",
+   "pubDate": "2026-12-31T01:46:32Z",
+   "description": "",
+   "source": "Firstpost",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Drones hit hotel in eastern Sudan near Ethiopian border: security source - Arab News",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQkR6QU5OUUZTbzgtQ3ZFWVFyQThwTG5fZ19kbnZEV1laa0JWM1R1V2xyamw0MlpPc3B6VGx0SmtWZGRwRXpKTURGM3Ytb2F5U01KTUNlRUF2eU5aWXlIbXV5M2pWZTFMV2pNUFFLb05IcWdxeFdHRjZaOTc1TUZHRVIxVnJ4UTRrUGN0NlZOTDQ3NmQwbWJTLUJ1bndfckN4OEpPQmg5Z01FMHlOalU0?oc=5",
+   "pubDate": "2026-12-31T01:38:03Z",
+   "description": "",
+   "source": "Arab News",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Drones help Reno Police catch suspected car thieves - KTVN",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNal8zaENqQkw0RzlpVWJpdGlqRXZ3T0lnRVVNdHhXSkNHVjF4alJrVEFMWllIZ2xCLUNpNUdseEwxVmRLLVh6QUI0TlhNV1duTGpIUEVpVGoybGtZV3Fqa1ZlcnVJbFF5aUhCaDFqamNOaWNGZFlpTmtDTlE5VTRzeTNERWhqOW1PZDJhaUk0Sy1tU3dPMnJQQ3BhemRYQTZwam1SOGZnanozRmZqdnc5V1dRUUNTdEhYUGtuYkRhcXJMaGxQVnFkd2RSNnY?oc=5",
+   "pubDate": "2026-12-31T01:18:00Z",
+   "description": "",
+   "source": "KTVN",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Russia reportedly threatened to target Starlink satellites over drone strikes - SiliconANGLE",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQXJfUFpkNWs4LUpLYVlnZXhmYWZPa1dTc2pGaFhVZFFNdXptcnozQ0lqSjNnc0dmdzIxY1JzYkhuTkFhVDMyaWRmLWRPbWhKVXFzNVFSUlY5QmNSRnhEd19SWmpsZDZjbmxUNE9CWEhiN2pmSlRFOThkdU9XdzBrZDY1UmZKcWV5MjNtbE5HVmZYSHJnM2xfTWdNbVpWdzBuLTdFbjZuNGtBa3FReUVCWGx6bEw?oc=5",
+   "pubDate": "2026-12-31T01:17:00Z",
+   "description": "",
+   "source": "SiliconANGLE",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Taiwan Recovers Chinese Surveillance Drone on an Island in Taiwan Strait - The Maritime Executive",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXE1LXVfTmlWckRydE4tOVJaeUtlQW5pbWR3eUdHOF9KWW9uZ0ZhZDQxTmllWGg0N1RsM0NvREhlcU9MM1ViWlBZcTFJcVZiLW54aWpIUjVqT1RLU1pkaUcwZ3JLS0JhOUF6Z3dHc0huWkFkTzQ3VlV1a0taRU44bUFmQkQtT2RvVm9tbGl2eFpLa05tMHNhQjlHQ2hfblF6T0phQV95VDhjWGdzWm9XVQ?oc=5",
+   "pubDate": "2026-12-31T01:10:33Z",
+   "description": "",
+   "source": "The Maritime Executive",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [
+    "military"
+   ],
+   "local": false
+  },
+  {
+   "title": "Drones light up Hong Kong’s skyline in record display - Modern Ghana",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JSjFleVhhdzZqUVNhUEx1UFVOSTh2RWtTSTlSV3l5RWlIblBpNjJ4aktwanY5aXRtNXhJb2RILVoyaF93bHRMelJZWTRQU1RELWVWcVlfZl9ZcVlfS1N30gFcQVVfeXFMT0xBZmRTXzZCNjZjMXVQUThmOGx2N1FKd0pKZTdGUjRnMFEyaVU0Qk9NaFkzdXZjN3VkZlhra1MyQjNoNUE3djI5ZFNBYVIwemRfQXRETkhZYUh4a1E?oc=5",
+   "pubDate": "2026-12-31T01:10:00Z",
+   "description": "",
+   "source": "Modern Ghana",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Exclusive | America’s Nuclear Sites Are Testing Lasers to Combat Drone Threats - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYlE1RzZKOEctNXF3R0sxTmVCQ19lQkRneUJWRDVkNHRhNTdtVm95b3R4cGhCWWpqbkx4N2pZc1pVODg2emI1QnFINEFFbzkyRllqVzZtaVpZWkdJT3BaYVdrQVRsel9QZ2EyQWx0UzQ5YTJBM3J2RzFhQkhfVU42NlRnWWtZNFNwV2R3MVVYZjlGcDh6M3BtNXNJVkMxTmdCR19MOHBNVjRLcG01U2JLOERSX0didVRj?oc=5",
+   "pubDate": "2026-12-31T01:00:00Z",
+   "description": "",
+   "source": "WSJ",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan - Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemVIUE8xUWJmUmNXQkJlcHlJalJFV3ptbkIyN1VQVzktT1NndF92VTZJNmhpekFPTWpFbFRmMlNOLUtKZC1kamE5QmU2OFNPQVJCSlc3bjdHTmhDMXFUWnhuNVdoa0ppanZ6aXZoZFFxcXlndkk2VWxVN2xEOEhaanNvSEt5YjI1STFzTjluVklyWEhmWGNsNGhqQXg4VXZEOTBsaXBJT2U1aWJnVGNFTNIBtgFBVV95cUxOVFJwXzNuMGVNbXd5WDNuT3FGSlZMbzZ1azZDV1l0bmVnVVFybDJ0YTRiRTRDSlozVGs4MUVaUG8wNDRIdG1jenk0RXBJa3g2bUFWcXJNMVNaTXVremQzbGhIQkIxN3lMTm41RzljTGhBTXY5eDdXbktTbmt6V1d4VWVqbDg3bVU0UGRheWVHcWxtczBLWkVZZlFhZnpmdVBRSmEzZXdTNWlMdVhwY0M2XzRSS1dUZw?oc=5",
+   "pubDate": "2026-12-31T00:52:36Z",
+   "description": "",
+   "source": "Al Jazeera",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "NC Congressman-Elect Richard Ojeda criticizes Trump Administration's Cuba airstrikes as drone concerns grow - ABC11 News",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUTVJMlZfczA0VS1OM0J6TV9VVlRhMm9JS0lfNmxObTlPQ3dON3RuRUVjM2hkb3o1OEhuQUlud3h5eUNqQzBNUWo2MExIcnR6b0xiTWZQNTFBZ1dpcHdsYjg1M2F2a2IwdlBCVXk1TnRvajZFa0pqd1hBc1hCeExTQWlRWXhfYVN0Vl92Vm9ZRS1HS3BoRnFGeDRUS2dyMDVSRTFmSmRwbUZfRXpuMVg0M3dIcjdZcjd3T1loUDNscWpOaUluNHcySzBFRkN0SVY3SWfSAdcBQVVfeXFMTUFlYTE4emVVR2JCckRNdTJUeWVyZmlOTmY5N09FeFVMZVdtZlJHMVBCMFNBQTR0OFlJenRVTjEtdGc0M3QzNTVJa2tjeXRWdHhOc1gyN1gzSmRSa1ZuMHlQMm8xWHRzYkVtcmVxS080RUptU2NsQ0FHRExfMXVwVmtXV3ppVjZNSER1Nmw4bVBwQ0NjREZ4MkhDN0FNQ081aktoc0hIUnVUY2pXbzFBcUE2TFRaOUFGbVlESTJHa2QyLUFfeEo4VDBCcmZ1RHc3eVozNFYxM00?oc=5",
+   "pubDate": "2026-12-31T00:42:04Z",
+   "description": "",
+   "source": "ABC11 News",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [
+    "laws"
+   ],
+   "local": false
+  },
+  {
+   "title": "CIA found Cuban drones could not reach US as Trump claims a ‘direct threat’ - CNN",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUGxpenZCQnBLQWt3MEtEamJVOW01VnhhellHOVVGQ1k1akxWVmpyNkEydWxuOEVMd3dkQjhuQ2ZnZTNSV2NtUmt1dWZfbnNCMl9SOW1hS0IydHU3WGFOdnl1QUhoeHB4bnhNdXRJdlo4dGF5aXlQMXJwMkxuczMybWZKcG9EZ0VtbE9pcXR1M3FLSjRYWE9Fdm00ZURqTm5pdVhOYQ?oc=5",
+   "pubDate": "2026-12-31T00:41:34Z",
+   "description": "",
+   "source": "CNN",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Cuban Drones Couldn't Reach US, CIA Assessment Challenges Trump - NDTV",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX2lnSndGblZ5TDctY0pFbFlyOUh0TWJsNGVKV1dMd2Zqa3RyQXlFNl9lYVpqcDIyWGd3ajhxcURhY2IxWGNDYWNKXzEydWVRLVdoOGJHTGxMaDhkRENRRzNpaVhwT0xzeURSR0FpNHhfMmtnOEZ4cFEtQ3YyRGVIb0dRcnU0LXVGUnRFZnJ0MHZoclVkd3dPSnZjeEtJemJ1SmRsQdIBrAFBVV95cUxPRHk3Uzh2VHBtNi1FSjRPZ2Z6UVc2eHhXMTBYMGlpOEFyb1hJODJFalFWRnlLejhLVks5X3l0aEVQaF9hV3BlNmdPQ3hZRDZJc2FGdXBkcDh5SEFkV3JsYjhKNndwUFdhaUtpMDVaUUxuUFktRUpEcy1xZWZtSnhvdkZEdm5zU1hKUHJzdGR1TzJqTTNLUHVnTEM4SF9pMENHTWhZdUJrOFMzUnBD?oc=5",
+   "pubDate": "2026-12-31T00:34:02Z",
+   "description": "",
+   "source": "NDTV",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Cuba's drones never posed threat to US: Cuban president - 巴士的報",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNEYtQVRMMjAxSmpHUGJFTkZoTkVBZkZLOUNGVzNkZzZ1T0w1OU85M2lYTldZMjB3MzVHajlrbC03Z2FVZ3RQX20ycDh5ODZuVTlPa1R6ZVRzS0NVYkJmbHdHZlhXV2pXb0x6YVFSdTE2Wm5NMkE3cV9nRUNxX3FVdW4wNi1RMkxNOEszY3ljcGlfQXYxR1JOSEN6cHRZUFFyR3dCb3YyTzQ?oc=5",
+   "pubDate": "2026-12-31T00:27:21Z",
+   "description": "",
+   "source": "巴士的報",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "CIA found Cuba drones couldn't reach US mainland, CNN reports - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRjZBdy1fRUcwLUN4d25rUk5XN1BBNjlSN2tFZmlrZkVRTkFmUldqVS00VnEtMlZmTE1UNllhakJDUjZ6V2paLTl2T2pXWmFtNUYtSGQ3czZxWWF5bFA3TF9YVXBaaDFpVEJVbHBMbkRSREg1LTdacDZZNjJFWXFGbVg4eHd0RVJqMnk4S203MVl3R1NrcHU3OGlpU0hHaVNvSjVCZjJpVGV2ZFg2ZmZXNWFaeWVsTTBjTEg0VWg2TQ?oc=5",
+   "pubDate": "2026-12-31T00:26:08Z",
+   "description": "",
+   "source": "NewsBreak: Local News & Alerts",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "CNN Reports CIA Assessment Found Cuban Drones Could Not Reach US Mainland: 167 outlets compared - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY1htbzdxa2dpX2RhTUxBaVdtSkU5cy1ZR2gwS0stNTM3YUNvRjJNUXlGQTZTWS1maGhSNnQ0N3c3b1dETFpkNl9iZVNPUHI4cUpuemh3MGFuRGt0WXI5NVl3LWJwQnJLRWVrSEZZY1o1SG9jQUFIZVFnb3NfTmZtUlVpbTBXajFxVVdGQk52UDZOanphMW1NejdpOUNVSjFtNU1lYkZiMTQ1WmxrZlFNNWd5cXFlRUQ2U2EtS1lsQXVaX2tyWkNOY1FRZEFJcUNaMi1FcWZDaGhaTEFMeTRONw?oc=5",
+   "pubDate": "2026-12-31T00:20:28Z",
+   "description": "",
+   "source": "NewsCord",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [
+    "military"
+   ],
+   "local": false
+  },
+  {
+   "title": "Is drone in Rubio's post justifying Cuba strikes available to buy online? - Snopes.com",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WZkVCODR3YUd4czNZX05JS3U5Z0E1Y3dJTlVtWmN5bmhueHduUlQ5UzZlTmFZZjdLaGJYbDYySG1rbENWYURjTHFTY0xIUTJuNkdUVTVWWjZnSklfZm1YUHQ3ZDB5MkVyY0dBSG1LZ252UQ?oc=5",
+   "pubDate": "2026-12-31T00:13:07Z",
+   "description": "",
+   "source": "Snopes.com",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Amazon Prime Air drone delivery takes flight in Tallahassee, making it a first for North Florida - WTXL ABC 27 Tallahassee News",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaFpFVXpCUFBsckRiaGFXbUlDeVp2UTJjUEZWOWdOcmRtckpiMmtHWVA0RHlFNGUyclljUHQwbFpmcEdpbzRLNkVfS0JWdk13RW5LcFdDYTI0OGxtSlNBN0g5SGtBczRlX3FPb0UyMnBmZ3dCQUNmWjhSYnRUWUtZR2NMZ2dwSG5TOElCT3hmcDRnN0dIcTd0dUVZQlhTT3VwWlV3M2pURXNveUNoSGFLZDlTeC05cUZGVlMycUZWQmFYdU9SSzJNSGpvZF9vYmQyTUc5ZjJaTTV4eEtqelE?oc=5",
+   "pubDate": "2026-12-31T00:07:26Z",
+   "description": "",
+   "source": "WTXL ABC 27 Tallahassee News",
+   "feedLabel": "Consumer use (Google News)",
+   "topics": [
+    "consumer"
+   ],
+   "local": false
+  },
+  {
+   "title": "Why Japan’s drone build-up faces a shelf-life risk – and a warship dilemma - South China Morning Post",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFduRXdjYnpvbnZvYkRXS3dEWDV3NWVoUUJPQTJEWm9fWnN1ZXZQN00tbkFwMFM5eDJQRjQxVGxWLTB5QklNRGdpS1gyOUdBVEt1TGp6NEduNHNDWVFCWUdJeEJoWXpuRWE2MzU2SVhSYkpyeDVoRmRMTVVVcDZDbkYzY1M1OExTX29BUHZvSXJNT1k0UnlkY0RWYW5xSkJ0eVpXaWl0N1NwQ25reXVwZlJTU3hMUkVJUjJaR9IBvAFBVV95cUxOb2FiWFIwcDBCb1VfWlBIRVBHODNsc0lsTUszNVFKSkVwNUgzWU5yR3NxUGpOMEM0TWdhc1QzSS0zaDNOb3J3YjZXblRPT2dUSzVQNnpJVHh5LVFTZGRORGxjUnM5czcwb3dKeWVNbWRTaE5jcElwaHhzZ1I0X2VfVjV5RDVMdEdtMzg2bFRQdWhOdDhPdUszdnFzYlRmVC1Wbk5Ubl80RWhlc1FCTnRpcGc4YlJ3Q3c2aWtZbg?oc=5",
+   "pubDate": "2026-12-31T00:00:21Z",
+   "description": "",
+   "source": "South China Morning Post",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [
+    "military"
+   ],
+   "local": false
+  },
+  {
+   "title": "Amarillo company uses drone technology, AI to transform Panhandle industries - MyHighPlains.com",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZEx6ak1faGtQNGp4TFFsUkJvMWQ0d3NUbDlHbHpnZkoyd0twN1Q1Z2xnVzFNaUdHRW5iSTNSTjRGeldwNmR1WFRZUjhRZjlhekFDdjYzcWFtRDN6WTg0ZzgtLWp0T2lRNzF4MzlTLVhuenhxcUg0WGRZMlJlNnhMQ3NTQkFwVEZWckduUV9uWFhtOHdqYTJNd1BUa0dkNDBmdUJ1V3RxN2s1el90UzlyZExXNG1PZlcySjJuTlBB0gHDAUFVX3lxTFBacTlobFlvUGZpSkc4UTJzSWNjYTRnMy1iazB5bEhZLVVRQXZiQWNhbzlpNGlKRG1GQ2RZZ216SldXLUVVZEpMMzRNWVFOWk1KdWNITHdOOW5SNzl1ODR2d0N3ZFRfa0lQdHFrVURsT1kyWEpjNmhuWmtxZlhsY0R5b3pxcE5aNUpUaU1DYkZoNkR0cnFNYmFpMkdmN0duQmlkV2VKTmkzeWlYQWE3a3N6ZzFFdUxUZUNvVDZhNVlraTVrcw?oc=5",
+   "pubDate": "2026-12-30T23:59:28Z",
+   "description": "",
+   "source": "MyHighPlains.com",
+   "feedLabel": "Robotics (Google News)",
+   "topics": [
+    "robotics"
+   ],
+   "local": false
+  },
+  {
+   "title": "Trump’s Own CIA Reportedly Concluded Cuban Drones Could Not Reach U.S. - Mediaite",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcU5Mc3pEejVITU80OTA1ODlKRVl4eGVDQW5vM0ZwLU9GRDdkSWoySC1CYkFncUlpZGZEOU1HNkRmRk1hRkdreDBXNW1GUDdnRWZFRWxXamdQTzh2Q0Y1U29FZjBySFkwQzRNWkN6aFJUZGhEYndpZTlSNGJONUU2SjNXVzFBRXZMcGhSRmlpcG43QnBtMzNsbDFlVE8teExLcXpCU0l0YXM?oc=5",
+   "pubDate": "2026-12-30T23:58:00Z",
+   "description": "",
+   "source": "Mediaite",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [
+    "military"
+   ],
+   "local": false
+  },
+  {
+   "title": "Hong Kong holds largest-ever drone show - NBC News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGhSblVfTW1KeU5CUWhLSW84TzZfNWtrVUVKNEUwUC1hQlVIS05xZGZJVEJoLUpwNUhWenRySWg2ZmxTcWdDaGR5clRobDRBdjdzdXRJOVNMaC1Rd3lIR1dZYXJjVks0WnNYWk9NYmpHYnhsXzJVdHgtSVcxczU4TFE0RnhtSlRaNXFyNDEtVEhMNk0?oc=5",
+   "pubDate": "2026-12-30T23:43:01Z",
+   "description": "",
+   "source": "NBC News",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [
+    "consumer"
+   ],
+   "local": false
+  },
+  {
+   "title": "Sheep learn to follow drones to food, Swansea University study finds - Vet Candy",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRUNGOGZhc0tXZHREWUFhaC1Wd0czTlJhb2FnWGg5T2dZcy1PWkt2VUhFaGtTVjJERUxpZ25zR1Z2ZzlCa3JjajdBVzIyMHFfRmtvVll4RXNjZDYzQmM3ZEo0WU9wa0o3UWc5c21TN0tUUnJJeFFBVnZVcmpfRGxwVFY3cW1kMjY2elNNY0FOMGZkNkFUb25LLVRnZ0t3cnhHNVBPTUdSR0RONjE1QXBr?oc=5",
+   "pubDate": "2026-12-30T23:22:50Z",
+   "description": "",
+   "source": "Vet Candy",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "VIDEO: Hong Kong's largest-ever drone show lights up night sky - ABC News & Headlines – Australian Broadcasting Corporation",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV0lxMlVsZ3JUMjdsOXNGWmRKYmFpWEFYVVRHcjVOQnpqelg0YkZzNng3Q2ZCRG93a3RZN3ItbkpyQjQ2TkQ1a1R5Z1RmS2RSeDdjX3pCUVJmY01nVFlUREl2TTZPbUNNMzZaWGRWbll2bWlVSHlNeGZjQ1kxVEJrRUlWMzV3SXY4bUdhX0NLdFdQMU9GUXpaeThrWWVpVW5jaVVicGN4QQ?oc=5",
+   "pubDate": "2026-12-30T23:10:54Z",
+   "description": "",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "feedLabel": "Consumer use (Google News)",
+   "topics": [
+    "consumer"
+   ],
+   "local": false
+  },
+  {
+   "title": "CIA assessed that Cuba’s domestically made drones could not reach the continental US - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWDRpQURzdHlqVFcwYlU4dDM0QkZuNGdFSHN1NFdYZTlndlFLazBmWktjOUlsR0oxUndZX2t2dTU3Si15djRUUWxNSW55dzJaTUhmc1dQdm9IVlFCSWVJakVEemttOXBkaTRjRndTOEVteTVIbEkxeEhEb0EwUWZ5RlBaVTJ5TkNWbGJMX21sN3VabzZZMFZJZ0VJd0RTYWM3UlNPYw?oc=5",
+   "pubDate": "2026-12-30T23:00:04Z",
+   "description": "",
+   "source": "Nacionale",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "IRGC maintains limited presence in Cuba, role in drone program unclear – CNN - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yREE2aDhudTluZFh5TGhvZnNqdWVpVU9CckZFeXBlV3ZyZ3kwb1REUXVzVVh3YlNIbEF2YUU4dVN2b0lza2hOUmNsaGRwQkp6dnc?oc=5",
+   "pubDate": "2026-12-30T22:52:41Z",
+   "description": "",
+   "source": "Iran International",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Taiwan Taps Chipmaking Prowess To Counter China With Drone Sector - Aviation Week",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUHA1UHpTdXppWVIyRlA1eGRWVzdRaDhNTGNKV0dIM2lpTVRxRnk2MFpHTC14bkQ4eFlVelZOOF80ZU83Rl82RnIycHFNeHctbXlyN05ydFdjZXJRZVFNbHQzdXJIYl8weWdHRVhOc0p4OUl5OUhxcS1Udy0ycEl0Z1hkV3RTaU01bXNUb3VBSG9LZ0xDUmszWTFZdGl6LUVIV1BwVjJ3?oc=5",
+   "pubDate": "2026-12-30T22:48:17Z",
+   "description": "",
+   "source": "Aviation Week",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire - The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
+   "pubDate": "2026-12-30T22:35:02Z",
+   "description": "",
+   "source": "The Guardian",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Do the alleged Cuban drones pose a true security threat to US? - NewsNation",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUUFubzhZUzdNdldSRjJrZHFEN2FOc1gzcEZZZlFvNzFtTDl6WVAwX1JSSkhZOTIxdURNbnZ5LTROclVXZlhtRVlzNEtRTkNfanhEbTBzMjR6NnpwdFdRY21DcWRFdTFrM1VMZ3VRTjlGZnFKUTlxRGJfZW96WE04VXZRWDk2LXA10gGOAUFVX3lxTFA4ajBLRzUwMUFXZlhTd3NyRVd1YU9TYi1ySURZb2hUV1AzR2x1YUk5WG9DdmR0M2YwY29QT0NQbTd4X1ZYTlg3REN2RmJFZHRnbUx0NkV1UjBkUkh1ZFI0SUh1TmlNM3dOcmJzSzlOeG12TU5CRHF6ZnRZQ3Yta3FrNXJxTFBDazdFemxVUnc?oc=5",
+   "pubDate": "2026-12-30T22:25:22Z",
+   "description": "",
+   "source": "NewsNation",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes - CNN",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hQWFua0J6M19IZTZ6UklpU0ozQkthWjNQRUJQM3N6UGFBenl0LVl5VkVZWTN4ZVFWTTByWERkZnNuQjM1QVIwWXFCSXNSN0Z2SERJMXpBUmNtY3A1QTJWbGt3TzNfVlZHcEZFbFpSVVh6NzdGV2M4SmNaSFQ?oc=5",
    "pubDate": "2026-12-30T22:23:01Z",
    "description": "",
    "source": "CNN",
    "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
+   "topics": [
+    "military"
+   ],
    "local": false
   },
   {
@@ -35,12 +408,25 @@
   {
    "title": "Trump tells lawmakers Cuba strikes hit primary drone \"development and storage\" facility - CBS News",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON1pCQnJhckdyVmVfaVZGZ0NhLTh6QmFkSHJuRWl1ZkhiLVVJSG1CRzJtSVFQa0I5YzM0LWVCQWl0T25WWURuM0NRYlhTMTR4U2hMVE5LWDROUUVXRGlmNUlfN19QOE5ORk9kTUtFN252V1hHR25vRzJpbnJqT0xFTXRNRE9YMVRFVmh3YkFtWHM1THhFNGowc01kVEZkbVRhTVE?oc=5",
-   "pubDate": "2026-12-30T22:14:34Z",
+   "pubDate": "2026-12-30T22:14:00Z",
    "description": "",
    "source": "CBS News",
    "feedLabel": "Drone headlines today (Google News)",
    "topics": [
+    "military",
     "laws"
+   ],
+   "local": false
+  },
+  {
+   "title": "Trump saw Israeli intelligence that Iran gave drones to Cuba to attack Mar-a-Lago: reports - KOKH",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOR0M5am15MlVyMlZoVFFUdmJ6c2NDWUNwdG1Tb25sQm5zSVozdU1YRFVrWmRtcW80NFFBOVN5RWNlOTlPUEJLazMxTFh4NFFLUFJUTTM4Nm16bnN2OURmdU5xVm14UFIyR05fN1IxR3RQQW9PMlBrazV5V2MxU1BjUnltbmIwdHlKX3VNNWo1eHZ5bjRHYnlveWFkSTdPMmpYSzQ0cjZiQ09iTElCYzdzSTFuNTR5RTg0ZmJ1OWF0Vkxja1dGMjM3QkJEXzRWQTVvamFWazlRZi1jNUxSdF9MdXprRkctM2pMVE1jam53?oc=5",
+   "pubDate": "2026-12-30T22:05:51Z",
+   "description": "",
+   "source": "KOKH",
+   "feedLabel": "Military (Google News)",
+   "topics": [
+    "military"
    ],
    "local": false
   },
@@ -63,9 +449,7 @@
    "description": "",
    "source": "The Defense Post",
    "feedLabel": "Drone headlines today (Google News)",
-   "topics": [
-    "military"
-   ],
+   "topics": [],
    "local": false
   },
   {
@@ -81,11 +465,23 @@
    "local": false
   },
   {
-   "title": "Emerging Growth Research Highlights ZenaTech's Expanding Drone-As-A-Service Platform and Expected Revenue Growth - The Des Moines Register",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV3BuOWM2aW9lNzNFYm1STHNXR3F3ZUJSaHFPZnhzMDRpTVViU1hkZzFJOFhBQVNRb0NXUmpCbUw1aVZKVnBaMUJKb0R5VUZaUDFqT0tTMGtuUW9BUnpnVG1idGw1Vl9DS0dPdURZTmhJYUdJd3lFbm8yYlBNN0ZNdDdYUFFzNG9uLUs5aGc4VzNPbDB6ZGhKS2N3a3RqZndHeF9wbTB0eFpKeDQ2UHd0UHF1TWpyRk1CdVpQTlpYQWlIN3Q2UXUwRUhIMnBYQ3NKdGNmWWR3ME1QTDR0bG13VmlwWko3b0t0YWpoaXg4UzQ1b1ZDTlpHemtYZC1uNDQ1eW1B?oc=5",
-   "pubDate": "2026-12-30T21:26:04Z",
+   "title": "FAA restricts drone flights near Caldwell Potato Drop - KBOI",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc0RCTFo2MGpmbU1xSHY1TC1xZmoyVG1CSmIxMEVESGh0SWlCbTVqcXZSUlltV1lKY2I4c0I5LWhLSVN4d0FRb2xpY25ERzh6SnJheVFQZ3M5NVpPZ3lmWEpuay12WGg1YURTQW5KZ2ZCZG03TjRNN3RzdFU5OGo5ZTFDWmFiN1JkTmdZenpxcw?oc=5",
+   "pubDate": "2026-12-30T22:02:51Z",
    "description": "",
-   "source": "The Des Moines Register",
+   "source": "KBOI",
+   "feedLabel": "Laws & politics (Google News)",
+   "topics": [
+    "laws"
+   ],
+   "local": false
+  },
+  {
+   "title": "Emerging Growth Research Highlights ZenaTech's Expanding Drone-As-A-Service Platform and Expected Revenue Growth - Palm Beach Daily News",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQbFVvMXczbElMNzdXX2tHMWwwZEZuaVhsazJiOTRUcU9LcEhtZWxjRV9KN0hCbUQ5djlhYXBQZGR2ancxdjNYSk5tNkw2b0pmQ0kyTDktM2RBR0pIUnN5TEVZN0V0aFU4WXdlZ1Nra3NOX05TTEhVMFpOU01TenRUNmttbTkwM1JIdW9neUpIMVdIOVR2Sno1emk0N09IeVRDT2YtbE85RzNUVll3dV81dkxtV19PY1d5YzI2ajFWTUFzRHFOc0UwU181U3BpZm1PdXpyOGhDZ01Da2IwaXQwVzBzb29LSVRobG8ycTRJVTN0TXk4YV8wSGtOTE5rM0oxMG1TdQ?oc=5",
+   "pubDate": "2026-12-30T21:52:03Z",
+   "description": "",
+   "source": "Palm Beach Daily News",
    "feedLabel": "Robotics (Google News)",
    "topics": [
     "robotics",
@@ -94,21 +490,21 @@
    "local": false
   },
   {
-   "title": "Report says Israel tipped off White House on Cuba acquiring Iranian drones - KUTV",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWkJCaTRQenZqMTRtcEZDVTAtZmMwU3p6aTU4elpnVlVUZ2ptYlUtRGszQmNmZWV5a19EaG1tdTZPQktkd0MyWWxIZE1qY01pZTRHdTZjdHdybXo4a2ZwR09UXzEtVGlQTmIzZHNwc1FlZTR1SWViRGtWWm5La3ZWUDlNOTdDWlFoMUdCM2szXzE1aFRMYUpzdnNrSUVMZmItMjJQVlFZZVdaMGw5MnVCMTBwcVh0Q3NWTjRxTg?oc=5",
-   "pubDate": "2026-12-30T21:22:30Z",
-   "description": "",
-   "source": "KUTV",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
    "title": "Iran War Day 306: Iran Producing Hundreds of Drones Per Month - The American Conservative",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT1E0Y1BxZTN4VENvRWZjdjJZU3JwMmpjVDY1TGJBNkplUE9kV1JIZVFCYlA1M3J5aVdaRmhxX3BWcXloVk1takpNRmgwU214Q1dZNDJ3N0RWZy1VcElpX0NBb2NvZzZzbEFCOHdGLXE4bFlOUHVfNHZVdWRKT081NkxJdHBXZGdqLWtuR1BiZ0NsUGRTampHY2l5eVZFQkszOURJ?oc=5",
    "pubDate": "2026-12-30T21:19:00Z",
    "description": "",
    "source": "The American Conservative",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Croatian drone manufacturer eyes Chesapeake for North American headquarters at former Frank Williams Farm - WTKR",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeXZZVlRoUG9mazlqd0U5dWxDdy0tOHNiVFI5Zm9RV01oQmZaQTZyNG9EUnhvbnhscnBWYUNfS2xROTZDZU1HcmRzNXJvQ1hOdUE4Ymxpa1RVN0VoY3NHMmJFbU5LUGVQYUplYmpzaC1ROWJyVW90RTdLNTdNaXliX00zb2UxbUhaSE5IOTZCbmxwOXVDbGlnSHhJOGFpUWVKMEZkSXd5eXRqZ0x2MUtUVnVkZFNfanJJNGxTclhHelFraUFNQU0wQloxMUh5azV5NnNqMWxwaWlHdnBJNFF1UGRtZmNlZTJ5cXNFeDcxLUE?oc=5",
+   "pubDate": "2026-12-30T21:18:10Z",
+   "description": "",
+   "source": "WTKR",
    "feedLabel": "Drone headlines today (Google News)",
    "topics": [],
    "local": false
@@ -126,58 +522,6 @@
    "local": false
   },
   {
-   "title": "Murder Drones Makes a Surprise Comeback With New Comic Release - Comic Book Resources",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMmZUckpKVUdzcFZteGZRTUg2WmoyQU1PeF93cUdyLWFFZkJhNlpWcVF2ZnNfQXdwWnVJRkdUTmhXUDlnbUhSNGN5MWZQSDdQZG1jczNaTWNSaDdoNHJjT1plSnZSX2FrbHJhNFpBYkk2VVRHT2ZGNUZRUlJ4UlZKcnQ1MEZKM05HWEFFeWU0WFpDNWpLZzJsN0RjajQ0WTBjbnlvWXJR?oc=5",
-   "pubDate": "2026-12-30T21:12:53Z",
-   "description": "",
-   "source": "Comic Book Resources",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZlJaWFBJUFVDOVhHMlFtUXg3R2VkLWw4OC02eng4ckZoeFR4QVBXeFVfNFpTOUtELVdwSmNfMThOcDVUMGFnamZkQ1l3YnFUY1l4OV9kQVRuRVJFUGhwT2xBRHRUWk5id0xqcldrR1k3X01RVFpzVUJsaFpFU0E5anBSQ0xxcTVmRURBemp3UkVTaG01bWlGMlU5Uk5zQjFkS3NzbjBHLWQ1MlpsaXd0VDZB0gG3AUFVX3lxTE5aZnZ6c2ktSDhXd21Bd1pLVmRKc2lHSGplTjA5X1FuTVQ2a1hwZ2pBZXZTbWpUMC1HU2lRckE2a2FmU2ItMFozUVhfNzAyeXVyVFl6Qng3S1ZjeUs4TjhibjhvSzdpSXFodVpwREJpYUx5LXFudU9Kbk5zU3V6b0xTTEV5bHBaVDNNQjk0RGdKUjhhX0t1SUgtR29OQTBOb1JkWkNFR2haQks1YVlvZ19MTlJHUkJ2Yw?oc=5",
-   "pubDate": "2026-12-30T21:11:15Z",
-   "description": "",
-   "source": "Al Jazeera",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "Photos of drones hit in Cuba strike don’t suggest a major threat, expert says - Spectrum News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaktsNjZWMkRWS1dfQ1RrRkJVckhTdWx5UU1SaTV6NW9lamF2YzBYM29sMUoxWFpscDFtNDJSeEdnd0V2Q053QnlURktDWXU5UGdrSE14c2VPM3FjS2ZzaEcweGxybXNYRlFheXdJQk81MGxBdnRJMGRsMkI4bmhlT21hVVV2Q2ZsS3R0MjE2SkZ4c1c0a3pV?oc=5",
-   "pubDate": "2026-12-30T21:06:00Z",
-   "description": "",
-   "source": "Spectrum News",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "Amazon Prime Air drone delivery takes flight in Tallahassee, making it a first for North Florida - WTXL ABC 27 Tallahassee News",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTTdVYWcwb001ZUd6LUxJcVFfX1NkZjBXaEZsTmJxc01UdGUwN0lWb3d3Tjhodm5fX1ZFQlA3RU1paGdZY2FDdVNFMzFFdTVaM1FuZXBTSWQ4OVA2Qjc3a1d2VDlSbHdSZkctWXhoT1ZUbFlWaU1Vdi16Y3c0OUZkM01UT1M2QW82SkFWSkxYQVZubTVpSFNidFQwOUFwVzlfdmxWZGxodmhSQlhGSmJyVjlWZFNaNkM2dDN0U01EVHpwQkxRVHBUVXhTdUV2c2pvZFYtbg?oc=5",
-   "pubDate": "2026-12-30T20:44:22Z",
-   "description": "",
-   "source": "WTXL ABC 27 Tallahassee News",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "Croatian drone manufacturer eyes Chesapeake for North American headquarters at former Frank Williams Farm - WTKR",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeXZZVlRoUG9mazlqd0U5dWxDdy0tOHNiVFI5Zm9RV01oQmZaQTZyNG9EUnhvbnhscnBWYUNfS2xROTZDZU1HcmRzNXJvQ1hOdUE4Ymxpa1RVN0VoY3NHMmJFbU5LUGVQYUplYmpzaC1ROWJyVW90RTdLNTdNaXliX00zb2UxbUhaSE5IOTZCbmxwOXVDbGlnSHhJOGFpUWVKMEZkSXd5eXRqZ0x2MUtUVnVkZFNfanJJNGxTclhHelFraUFNQU0wQloxMUh5azV5NnNqMWxwaWlHdnBJNFF1UGRtZmNlZTJ5cXNFeDcxLUE?oc=5",
-   "pubDate": "2026-12-30T20:42:32Z",
-   "description": "",
-   "source": "WTKR",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [
-    "military"
-   ],
-   "local": false
-  },
-  {
    "title": "Aurora Walmart Drone Hubs Get Permits, and a Petition to Pull Them",
    "link": "https://dronexl.co/2026/12/30/aurora-walmart-drone-hub-permits-petition-mile-high-skies/",
    "pubDate": "2026-12-30T20:40:00Z",
@@ -185,6 +529,7 @@
    "source": "DroneXL",
    "feedLabel": "DroneXL",
    "topics": [
+    "consumer",
     "laws"
    ],
    "local": false
@@ -195,9 +540,21 @@
    "pubDate": "2026-12-30T20:39:12Z",
    "description": "",
    "source": "Quantum Zeitgeist",
-   "feedLabel": "Drone headlines today (Google News)",
+   "feedLabel": "Robotics (Google News)",
    "topics": [
     "robotics"
+   ],
+   "local": false
+  },
+  {
+   "title": "Amazon's Prime Air drone delivery is now live in Tallahassee, the first north Florida community to offer the service to eligible customers. - WTXL ABC 27 Tallahassee News",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORFgtTUJ1cjliSG9semV3VXJMNDJGTkQySGVMbXdyNFMwbDlSQ2ZMd3VCSFdEWjJYMmtVZm5WSVZ0TjVpTlZzQ2l2OVh3Z29VaUVJQkpsRFVoRThVWlUzLUJQTUYwTlNSUU4tTjU2WUl6Vm5QTkVwckJUNXAwOTBwQXNSUTQtLU5FTXJ3QzdaQ3B2aFloQ2phS1BVckpVN2xOUEdoeFFoMzRFRW9rdXRHOGtrQ25NN21NOXhPcF9IeVNpcE1nUlZHU1ZBenQwN2xmckhhU2ZjT2hPRUpIV0R6SktTNVNVRVYzTmkxbEJVZTdCbkVLUjZWVThicHFSVVRNSTFNbGp3OFAzdTlkSHUtWHRLdXA?oc=5",
+   "pubDate": "2026-12-30T20:33:53Z",
+   "description": "",
+   "source": "WTXL ABC 27 Tallahassee News",
+   "feedLabel": "Consumer use (Google News)",
+   "topics": [
+    "consumer"
    ],
    "local": false
   },
@@ -209,7 +566,8 @@
    "source": "The Jerusalem Post",
    "feedLabel": "Robotics (Google News)",
    "topics": [
-    "robotics"
+    "robotics",
+    "military"
    ],
    "local": false
   },
@@ -220,29 +578,9 @@
    "description": "Matternet's fiscal 2026 10-K shows $394,080 in revenue, operating costs that doubled, and a going-concern warning that its cash lasts less than a year.",
    "source": "DroneXL",
    "feedLabel": "DroneXL",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "SkyfireAI’s Annual Drone Industry Predictions: What’s Ahead for 2027? - Dronelife",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZlF0REtYcEpWbEpvYXNKMTlpUHpOanRra01ZZ3BteTJ1N2xiLXJoQmoxVjdPa1NyUF84N0VsbDZPRTQ1TUVtYW5fWTBZN1doWk5TYTh1c3ZTRjJ0QnlMeE9Pb21FRlZnOUgzcDJOSzNfaENrWVBtVmNHRUNuLTdNQg?oc=5",
-   "pubDate": "2026-12-30T20:18:24Z",
-   "description": "For the fourth year running, DRONELIFE is pleased to present SkyfireAI‘s Matt Sloane and his annual predictions for the drone industry. Looking back at his forecasts for 2024, 2025, and 2026, Matt has had a remarkably good track record. Now, after one of the most transformative years in the industry’s history, we’re asking him once […] The post SkyfireAI’s Annual Drone Industry Predictions: What’s Ahead for 2027?…",
-   "source": "Dronelife",
-   "feedLabel": "Drone headlines today (Google News)",
    "topics": [
-    "laws"
+    "consumer"
    ],
-   "local": false
-  },
-  {
-   "title": "2026 – The Year Everyone Became a Drone Expert (Apparently, owning a drone was optional) - sUAS News",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMUk2ckUwOUpwS2V3TXp1TDZPbVY0NTdlb3hIMy1LcllzTkZYZVBoR1ZiTW9YTW1iTlhIUXlhTFcya0I5dE5OSnlPMVBBSWphcWx4c1RnVGFkWTlYdTQxc3hCdzFSVHlmWlFhMjlIMGk3SWt0bFptbTBpSzY2R1Vaa1Yyam5KWVJCeHNJaWltZXlrMXh6WlNXN3M5ektDWkJ1MWxSQ1Y5Q2l3NThuWTBTVkJNMHA1cmc3?oc=5",
-   "pubDate": "2026-12-30T20:13:09Z",
-   "description": "",
-   "source": "sUAS News",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
    "local": false
   },
   {
@@ -251,43 +589,33 @@
    "pubDate": "2026-12-30T20:10:00Z",
    "description": "",
    "source": "Ohio's Country Journal",
-   "feedLabel": "Drone headlines today (Google News)",
+   "feedLabel": "Robotics (Google News)",
    "topics": [
     "robotics"
    ],
    "local": false
   },
   {
-   "title": "Netanyahu denies warning Trump about Cuba’s drone program, claims Israel didn’t know of threat - New York Post",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeWY2dVNfMlhPazBuWnd4YjdsaWZKalFGeE5Uck5NSk83T1R4ZEhlNlp0TkNHbEsxOEJYT0ZVNUVtNUdJYlNoZkJRTWFJLXdTN0c0WDJxYk44dVgzMWVUdXhheGRSQW9aZjI0X3gzNS1oVVljdU53bnFXYUNQbnVDandwMVdKMEVQOVBGMW9DRHVvVmwyWDg4ZU5TaHZiQ05RTnRyUy1mRnN6WnBPdlY4RGg3LXFxZml0UFh3dzc5YWZkWHhlZDd2WWpSYWdldw?oc=5",
-   "pubDate": "2026-12-30T20:00:00Z",
-   "description": "",
-   "source": "New York Post",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "Trump saw Israeli intelligence that Iran gave drones to Cuba to attack Mar-a-Lago: reports - The National Desk",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVzJWVkVHcThoa1BtcnhJLW5CVWFEYnNDNnpNY3Fxd3ljZVRpenBlYk9aYzhITUM5LTRUMEpWUnUzWU93WXVqNThscDJlMVRlR3dSZjFhdVp4VjlVd29zc0Z0WnlLdV9yWE9mQXNRN3JMcnlkMkZMcmV0eVp6T2tRUXZYMWJlXzBKeF9tVVo0VXpoanA0aF9LUzNPeXp2bjVGSVNZb25pOTlqdGJRZTRJanpldHFLNEVoWHBxRlZjN1EyLXdiT09OUDJHT2d2c0o4ZUl0Vm95aGxnUnNadm9PNU5GRUdsZ3U4dm4yVldvX3RtOFJHc241VEc0TWhxQ1Bp?oc=5",
-   "pubDate": "2026-12-30T19:59:49Z",
-   "description": "",
-   "source": "The National Desk",
-   "feedLabel": "Drone headlines today (Google News)",
+   "title": "SkyfireAI’s Annual Drone Industry Predictions: What’s Ahead for 2027?",
+   "link": "https://dronelife.com/2026/12/30/2027-drone-industry-predictions-skyfireai/",
+   "pubDate": "2026-12-30T20:00:43Z",
+   "description": "For the fourth year running, DRONELIFE is pleased to present SkyfireAI‘s Matt Sloane and his annual predictions for the drone industry. Looking back at his forecasts for 2024, 2025, and 2026, Matt has had a remarkably good track record. Now, after one of the most transformative years in the industry’s history, we’re asking him once […] The post SkyfireAI’s Annual Drone Industry Predictions: What’s Ahead for 2027?…",
+   "source": "DroneLife",
+   "feedLabel": "DroneLife",
    "topics": [
-    "military"
+    "laws"
    ],
    "local": false
   },
   {
-   "title": "Red Cat Is Down 7% Today and 72% This Year as Drone Stocks Slide After the Fed Minutes. What Will It Take to Get RCAT Stock Back to $3? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQT01yUkU3YUNpcHJmMElaZm13eWpzd0NubGl0b2Jud1hpSXFkaHN3cHNUMURvYzZMNG9KeDlNUzJndS1Pc2NuNEpFQ05BRl9CX2RVY2xaNWtGZGo1SzQ5a3cwa2lIVENaUmtBSFB0NVpfY0dqaXd2SXMyZmluMVd4WG5sdTU2amJMTjE4STRWU0ZRbloyYlpIVTZBbnlEVDV1R1BDRWtERkphTlJjdUh3VmI2S1FkTG5sSW05aEtQX0lPMGFPTDdjM1d5SXJKdUVQUXdxVjdRRzhGN1M0blp0YWNiUTgyaDBBdkJieDFMWnlLRGYzSVp5bXNKbkxwVGJ0azRKZw?oc=5",
-   "pubDate": "2026-12-30T19:58:00Z",
+   "title": "Kids' confetti countdowns, riverfront drone show, mushroom drop, wacky parade... ways to ring in 2027 - WDEL",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOazduakJhenZjTnV4bTd0VHQyNmlxUWZVbmFCeUQzN3UzTVZVUkM2aV9wQnFpWHRISnFJWEtNelVSb3ZFd0hmWTJwSEUxNUlLeGx4cmREX3Rjc3U3MEpHYTJ0R3pWQWRsV0FFRlhBOHhDRTdDOFBKYzBzcjVXbE9MSG5fRmxrTWc4OTdlUzc2VHhyWlhuUXBCZnVmWk5mTlZ6bVF6cnRpM3NqZjFJWXFNbkVKVkJPR3NyRlNyclJDUXdfUWVqNXBBS3hRTVU2WDhMTnFjWHdMM2lRM3pxQnJXdzg1ckVDMTU5OW05OTA3bDlLdVliUU1uNEZuUTRLYkU?oc=5",
+   "pubDate": "2026-12-30T20:00:00Z",
    "description": "",
-   "source": "24/7 Wall St.",
-   "feedLabel": "Military (Google News)",
+   "source": "WDEL",
+   "feedLabel": "Consumer use (Google News)",
    "topics": [
-    "military"
+    "consumer"
    ],
    "local": false
   },
@@ -297,10 +625,9 @@
    "pubDate": "2026-12-30T19:37:32Z",
    "description": "",
    "source": "NewsCord",
-   "feedLabel": "Drone headlines today (Google News)",
+   "feedLabel": "Robotics (Google News)",
    "topics": [
-    "robotics",
-    "military"
+    "robotics"
    ],
    "local": false
   },
@@ -310,21 +637,11 @@
    "pubDate": "2026-12-30T19:36:07Z",
    "description": "",
    "source": "Military Times",
-   "feedLabel": "Drone headlines today (Google News)",
+   "feedLabel": "Robotics (Google News)",
    "topics": [
     "robotics",
     "military"
    ],
-   "local": false
-  },
-  {
-   "title": "Reno Police use drones to track stolen car, arrest multiple juveniles - KTVN",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX0lUREFxWTNMamc0RS1hLXdrcXJ4MXM0WnhBZTN2V2ZUY3lqYzhmREdvTDRFN0JvcXdaUEZwV2xQT3FGV2RIcGVNelNjWXdYRmt6RDA5OE5pQXFCSWRhZC1PNUdiT0k3bzRxTm9KdXZhZlkyTlFjLVNIbEVzT3FKRWlqay1DS2hoM0pzV29HdHhJUGJmR21pRnJoT3FZVjhSazMzVkxIZjVWbTJ2Y1ZUWE5SNUZ1RFA1V3B6OXk0Mldoa2dZQkJicy1iZzRQMnAxNV9qajV6LW10RHpzazl4R1VKdHJIUQ?oc=5",
-   "pubDate": "2026-12-30T19:33:00Z",
-   "description": "",
-   "source": "KTVN",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
    "local": false
   },
   {
@@ -340,35 +657,15 @@
    "local": false
   },
   {
-   "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSXJvOGxyckY4QTNMQXdqZ0REUkpReFNMY25XWTJpZTNOQXBvRmJOUHk4LXBYZThtOFhSWkRpenU4Skt0elBfdEMzaG5MTVM4SnpMRHJ1WURtSjI1ZmY5SUYtUTNIem4tOHNvUktybTBHN1JvSjNDTTMzMzVqU2x5QjAxYUsycjB5a183b0tZeDhETC1wVlZsN0l4NkwxcHVJU29nNk5HMTdCdXBBVUdLX3NYV0J6d9IBuwFBVV95cUxPRkxpM0dPbzN0dHZDQlAtQndidy1iMzhONnhJaWpaSFRobHB0MUxMMEhfY1k2Y1BXcGJuQ0h0SG9JSFVKRG80NEc2dVlMVzJMSVBPMzNfd0xYVEhtSGREd2tSMElNVDN3QWg2MnZBNENocXJCWXBLb2wyNUZOc0tCQ0h1ZjBvai1xSXZWcVZVYzYtb1dhdnZMQ2JCZk1EZExQNWdVYTNhZGtXaGE1bjRBU29wdGZ0VVRXckpR?oc=5",
-   "pubDate": "2026-12-30T19:10:04Z",
-   "description": "",
-   "source": "Al Jazeera",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
    "title": "DJI says goodbye to four drones that changed commercial flying - DroneDJ",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDOG1CekRxZ3JBLVU2RWIwQm1idWt3aG5scUoyUllNRFAwYXUwLVFpZl9FdXhSaTROTzZwZXI4VHEzLWwxdmpCenBGYTI2d0hwVFFGaTA5M1ZhNWZKV1FFZWhnN2hleU1CRU8w?oc=5",
    "pubDate": "2026-12-30T19:09:00Z",
    "description": "Some DJI drones are remembered for changing the way people fly. Others are remembered for changing the way entire industries work. The Phantom 4 RTK, Phantom 4 Multispectral, and Mavic 2 Enterprise Advanced belong firmly in the second category. And if you still have one of them in your equipment case, there’s an important deadline approaching. more…",
    "source": "DroneDJ",
-   "feedLabel": "Drone headlines today (Google News)",
+   "feedLabel": "DJI (Google News)",
    "topics": [
     "consumer"
    ],
-   "local": false
-  },
-  {
-   "title": "Rpt: Israelis told Trump Iran delivered drones to Cuba, could target Mar-a-Lago - The Hill",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdjZPeE56ZnNYX3FxcGdod0tXbnJkeDNqaWpYNE9MYmFyYlZncnVJUkFsN1NQUXcwSi14OWRQUmlMVXk4UnF4eFRoSFM4OWgzc3FnblpFWnJ5MjVxMGhoalVnUHh4OXJ6bjc0d2pVd1NBcjlIbFdnMHlBaUYtS1lDeG1HWktiMWt1MkpVNkFkUTdzaVhhX1h6eEJNNE9BaERsYUYxdE1qUFY4WXJOcldkemhacjdENVdyblVjLWt6SdIBxAFBVV95cUxNdFZjS1lnS3hoUWNNNnQ2ZzZJc2dhZ3N5VHVkOWZwUVBCRW9DVXppdkNOSXVRUWhFWk55RkppeUJGMlB0SDZ5LUk0aFJlLXFWRWVGOW5qZ2JoZng5SXYxMFIyRFBoem5wenhGRUdNTno5R2ptT09FOUc5bG4xazdHM1ZDNkZyR3JNZ0N4cVVsckFSTzl0c3lDbTFkanNnaHZ6N3Fhdzd3am05d2o4YWM1ejNia282eFM5SjFIYW1pMzVGeG1n?oc=5",
-   "pubDate": "2026-12-30T19:00:00Z",
-   "description": "",
-   "source": "The Hill",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
    "local": false
   },
   {
@@ -381,16 +678,6 @@
    "topics": [
     "military"
    ],
-   "local": false
-  },
-  {
-   "title": "Debate mounts over claims that Cuban drones could have threatened U.S. territory - Washington Times",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdVVjVTNycW5yeDNiemVBaUQ0bHBPZ3hVaG1YM25IT21hbzZpeDhlbnJiZEVjSUxzdUpjU3lpOGFhb28ySTFHNk9ZOWxjVWVqSlpfdldBWGlrbEdpUTRKQmszOF9hak9FLWhYMlNNSEdDaS1BV0VoazJhVVpXQ2xjMzZ5RFk3dEdrR3FiSzBLbUxHQklTZjhCNHRnM3dNR1Rtckh1XzVKNDVYWTRmeWNseHNzWQ?oc=5",
-   "pubDate": "2026-12-30T18:42:29Z",
-   "description": "",
-   "source": "Washington Times",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
    "local": false
   },
   {
@@ -411,42 +698,10 @@
    "pubDate": "2026-12-30T18:41:54Z",
    "description": "",
    "source": "Eyes Only with Wes O'Donnell",
-   "feedLabel": "Drone headlines today (Google News)",
+   "feedLabel": "Robotics (Google News)",
    "topics": [
     "robotics"
    ],
-   "local": false
-  },
-  {
-   "title": "FAA restricts drone flights near Caldwell Potato Drop - KBOI",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc0RCTFo2MGpmbU1xSHY1TC1xZmoyVG1CSmIxMEVESGh0SWlCbTVqcXZSUlltV1lKY2I4c0I5LWhLSVN4d0FRb2xpY25ERzh6SnJheVFQZ3M5NVpPZ3lmWEpuay12WGg1YURTQW5KZ2ZCZG03TjRNN3RzdFU5OGo5ZTFDWmFiN1JkTmdZenpxcw?oc=5",
-   "pubDate": "2026-12-30T18:22:12Z",
-   "description": "",
-   "source": "KBOI",
-   "feedLabel": "Laws & politics (Google News)",
-   "topics": [
-    "laws"
-   ],
-   "local": false
-  },
-  {
-   "title": "Price rises, drones, petrol shortages defined 2026 in Russia - Levada - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFpCVjBGOERHYUxVZ3NyWkRFVElmREtaNmxmbU1MN0JHbURUVkl5OGExbnE4bXpWLVA3S0w2XzNwOEZyY1gzWUhnNTNFQklDTEduR1VTSldjNnRzNmhpcHM4NFlEWnFzZkJUOTlObUYtNUVUVGpJQzB2NjNSMlI4T3RYLWZTd3ZMUy1acTh0cWxmOUN1QTlV?oc=5",
-   "pubDate": "2026-12-30T18:21:18Z",
-   "description": "",
-   "source": "Yahoo",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "Waltz homes in on Cuba’s drone supply - The Hill",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVlJZeXlKdG9pQUJrZlpuRkhzRS1peE5XYTctd01BWHEwcS04VDZkRVhqc2ZVOFdXOGVwdHp2bW9reDFDeDFvSkl4MHN1QVJkS2wwQ044RC1PcU5BWWFzRGtFRWRBQW02OEt5OTBpQkpZTEp1RUxrTVJrSFJYVnAwdk5DS0MzekhEY2JFWNIBlgFBVV95cUxNNlZUSFhDQmR0TmpXd05YQlJzc3JPWlRGMXlFR1pkRjJSYjhVYlgwSDhTY1RuWWlzRXVwZ0ZObkd6M3hPaWZBZTJHUURCd3ZtT29qNVhOS0NYbjRucWk2Y2lxaThjQkU2SFVvOGtDOFQ1Z2U0NWlWTUQyaEpzUlRRcjlpajVCbWIyVXNkdElra1FGUUNMMEE?oc=5",
-   "pubDate": "2026-12-30T18:20:00Z",
-   "description": "",
-   "source": "The Hill",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
    "local": false
   },
   {
@@ -465,43 +720,21 @@
    "pubDate": "2026-12-30T18:16:58Z",
    "description": "",
    "source": "DailyVoice.com",
-   "feedLabel": "Drone headlines today (Google News)",
+   "feedLabel": "Laws & politics (Google News)",
    "topics": [
     "laws"
    ],
    "local": false
   },
   {
-   "title": "How Rare Earths Turbocharge the Sky-High Drone Industry - ETF Database",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2x5Smt6MWlHdERuZkpDcHRJNFdwZUFiN0tNdVV2RC16bjNOcXJYVUdhOWRHY05lUmZmdlFoY2QtU09CaDVHbFFkNGtJdkVjNHdzcV9ZQlN2VWZOaHU5N2tlQXk4R2xIdEFmdkVGeWduMDllaWU1ZUd4UmJZMVBsUEpxUGFUeWJpcF9Ibm1USV9fTlZ1UFNDdmRhQUpfeEJEM0E?oc=5",
-   "pubDate": "2026-12-30T18:09:25Z",
-   "description": "",
-   "source": "ETF Database",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "Police Drones Tracked Two Stolen Cars and Found Loot Thieves Hid - DroneXL",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS3lNcWhBdGlwNjExYlpLbEZIaXU5dmRpNGQ4UjFUYmltNklzeTlONTlSeTNtQTJVaGJPZklWUnlUYmUzZWxFLTk5T3ltVVF0empGa3hySWV3LW5lOHVydjk3RktpdXJuTVVacFRtb1cwamRkX2V6cWZZS0hSeDVkSWRBWjZZS2h1WGFocFl6WkJSRE5qSVNKdGgwb0pteHZl?oc=5",
+   "title": "Police Drones Tracked Two Stolen Cars and Found Loot Thieves Hid",
+   "link": "https://dronexl.co/2026/12/30/police-drones-stolen-cars-cincinnati-laredo-anne-arundel-hidden-loot/",
    "pubDate": "2026-12-30T18:00:00Z",
    "description": "Police drones in Cincinnati and Laredo followed stolen vehicles to arrests, and an Anne Arundel drone's thermal camera found three suspects and their loot.",
    "source": "DroneXL",
-   "feedLabel": "Drone headlines today (Google News)",
+   "feedLabel": "DroneXL",
    "topics": [
     "laws"
-   ],
-   "local": false
-  },
-  {
-   "title": "Fullerton Drone Lab secures $100,000 to integrate quantum AI into autonomous systems - Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTEowNTAtaFBUeFloV0JXWm9OVnM2MmhvU0xKNjUxS3docmVQcnVabW9LRkdjUjVBNU8tZ2JtZlJVbmRVNTFsNVQ5VlNaRm8zZXdGUHI3a1gtbnU4TF8yaVRkUkJCSHdhT1pRNDhtdC1tUGxpT0VGcFJXQzdiNW00SkktcUt2U3QwUW1VVjdKdnlLR00wSk1BN1hHN0g0Nk45RmZrNjRZRDdrem0wb3NfbmdTbTd2MU1pTVdweV9aaDJXbGotYW42Q2dPUjNVS2tzbzd3b3k1Yjh5bFk?oc=5",
-   "pubDate": "2026-12-30T17:56:00Z",
-   "description": "",
-   "source": "Morningstar",
-   "feedLabel": "Robotics (Google News)",
-   "topics": [
-    "robotics"
    ],
    "local": false
   },
@@ -515,16 +748,6 @@
    "topics": [
     "robotics"
    ],
-   "local": false
-  },
-  {
-   "title": "Trump: Cuba drones could have reached US in \"minutes\" - LiveNOW from FOX",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jdnpHM1ZtTlo1aEtuTzNYTExsLV9CUTVhcVpMMUpXNFhlRVhBa2JER3ZLNmd4NzZRbks5OTZFYXE1dmlrdWN1T3lHaC1JNWhZeThxSXZrdUMtNGtQOHdWbHREZ9IBaEFVX3lxTE1VMWd2b3BmdU40VXNscXVuTjFnQXBVM1pobUtDZzJqSTk4WGlrSWxFcUplMDJWR09fQklSSDdSaWNIdnZhLUxVaGwxYlFybS1pNXJjWUxVUjhnc29OZk5LRG5TamkwNGt0?oc=5",
-   "pubDate": "2026-12-30T17:40:31Z",
-   "description": "",
-   "source": "LiveNOW from FOX",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
    "local": false
   },
   {
@@ -611,18 +834,6 @@
    "local": false
   },
   {
-   "title": "Trump Plans Lavish NYE Bash at Mar-a-Lago as He Warns of Cuba Drone Risks - Newsweek",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUFk2VmZGdkpQelAxbWhzSlRJWmNpLTV2b2dZbzYxaWFyNlZobDFBTHNlbU81RndDR1d2ejE2UVFDME1NTXpuZ0t2bVZQd2FPOTRxdEhVQWd2OVdZNnNuLWhnS2FQUXowTFBodW1oNkNYZUpQVjVTNGhlbzU4Q2xCNWs5YnhFRWxyNHMtaXVHbEphd0xkdXN3OFZGQ2p1cFpIVy1XVFIxOUNUdFk?oc=5",
-   "pubDate": "2026-12-30T16:18:00Z",
-   "description": "",
-   "source": "Newsweek",
-   "feedLabel": "Military (Google News)",
-   "topics": [
-    "military"
-   ],
-   "local": false
-  },
-  {
    "title": "Predator AI turret has destroyed $3m worth of Russian drones this year - Defender Media",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QVUZFM0VObTlEM29sZVpjU3lPaVpxNEZLdGNXZ183MkJrZ0dlQ0VXcTlzRmxsWXBuaS1XWEo0RHkwYWNoTGZCdmZPc1pwY0FWNW9namcyWjdNTENkdlY0UlI5cHNtZEFaTXdn?oc=5",
    "pubDate": "2026-12-30T16:16:20Z",
@@ -630,8 +841,7 @@
    "source": "Defender Media",
    "feedLabel": "Robotics (Google News)",
    "topics": [
-    "robotics",
-    "military"
+    "robotics"
    ],
    "local": false
   },
@@ -645,6 +855,30 @@
    "topics": [
     "military",
     "laws"
+   ],
+   "local": false
+  },
+  {
+   "title": "A1 Minute! December 30, 2026: Slack Tide review; Abi’s Books and Brews; Amazon cleared for drone delivery - Richmond Times-Dispatch",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MLWM0SGF2UEFHaUVObDctQktxemRvcVNGcjY0cGotN0dlVzUwb3JiZGJtOE5zWUt2WGhYU1ZOeVE3VThwaDNpOEh0MDV0YW10QjVScENJemNGLUZwdFMzX0xYbDhaaldMTlp1b3pYUkJ1LWstUzBvTlN5Y05IZw?oc=5",
+   "pubDate": "2026-12-30T15:56:00Z",
+   "description": "",
+   "source": "Richmond Times-Dispatch",
+   "feedLabel": "Consumer use (Google News)",
+   "topics": [
+    "consumer"
+   ],
+   "local": false
+  },
+  {
+   "title": "Hong Kong stages largest-ever drone show at Hung Hom waterfront - China Labour Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc005eDBqMDVZQjJQam56MlRhNUtOUjhGcW5aWDRLZ0JBOHlIb2ZsYnpEM1dIWklFMHdWU056Z0dUMTZoejh3SG5FU2Fyb3pXd1J6ckRpN2F3cEllbHZYRXppbzVtMF9DalZXM1NsaE9FSmFKa3hTU1pJVTNIWkdfTVRWLWstQVlnc3NFdm8zaEVMLXpXNldsdnFZOHp2eXVj?oc=5",
+   "pubDate": "2026-12-30T15:41:08Z",
+   "description": "",
+   "source": "China Labour Bulletin",
+   "feedLabel": "Consumer use (Google News)",
+   "topics": [
+    "consumer"
    ],
    "local": false
   },
@@ -666,8 +900,9 @@
    "pubDate": "2026-12-30T15:40:00Z",
    "description": "",
    "source": "Newsweek",
-   "feedLabel": "Military (Google News)",
+   "feedLabel": "Robotics (Google News)",
    "topics": [
+    "robotics",
     "military"
    ],
    "local": false
@@ -690,7 +925,6 @@
    "source": "DroneXL",
    "feedLabel": "DroneXL",
    "topics": [
-    "military",
     "consumer",
     "laws"
    ],
@@ -733,6 +967,18 @@
    "local": false
   },
   {
+   "title": "FLIGHT OF THE DRONES | Inc. - business - Magzter",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5odVR4MUdLVzd4R205Szg2Q04wc0hicTVKd1p3emQyOFJGaXY5MG90SnZBRjJzYWhiRWd6VHY2bDE0dXc2SUJ4d3JCX25FWTFNbkZoVm1KdkJ3UmEyT1N6TEUzQjJzZTBEbUttQXphZ2tFbzg?oc=5",
+   "pubDate": "2026-12-30T14:56:02Z",
+   "description": "",
+   "source": "Magzter",
+   "feedLabel": "Consumer use (Google News)",
+   "topics": [
+    "consumer"
+   ],
+   "local": false
+  },
+  {
    "title": "ACUA Wins Defense Funding To Deploy Counter-Drone System On Pioneer USV - Ocean News & Technology",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbGtBWUlNcWVucjB0aVpFUDgtOTZwVnBxMi1rcWNxQ0x1ZjZnZ0xnZ0dUTXlmU1JtS2V4aTB2bjRRdHl2ak91V255b0hIWkE4RXQ2eHFidjk3VTlVWF91dDl6c3JtVUNMeDFkWW1IY2FTcjhybWJzR1JMdEc1V2ZPZUVJbDEyOFlJQU92Tmk4M3htcG5wazFVeTB6WmVmNFF5RmJkSDJUX2ZDV0k?oc=5",
    "pubDate": "2026-12-30T14:54:34Z",
@@ -752,18 +998,6 @@
    "source": "DroneLife",
    "feedLabel": "DroneLife",
    "topics": [],
-   "local": false
-  },
-  {
-   "title": "The arrival of underwater drones is paving the way for naval battlefield transparency - Meta-Defense",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUFdPdFctRDdfSTBjVTFIUU9PSHRQZW5OeDRuSl9hTGdGRHpYLXBLSUlBNzlGV3BBUzZwSC1Sb1BGcFFTd1JTajFEUlFoUkJ0WWNHRkhVNUhnbjUxZEYwUXRwbDRjdFdTNk15M0ZsVXF4Rl9qOXRuN2hBaEltbGtyaGVFeWc0OWJGV2RUUWFGb2I?oc=5",
-   "pubDate": "2026-12-30T14:41:12Z",
-   "description": "",
-   "source": "Meta-Defense",
-   "feedLabel": "Military (Google News)",
-   "topics": [
-    "military"
-   ],
    "local": false
   },
   {
@@ -789,6 +1023,18 @@
    "local": true
   },
   {
+   "title": "Trump's \"Evidence\" for Attacking Cuba Includes a Cheapo Drone You Can Buy on Amazon for $60 - Futurism",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hbXpPTWJhWnVFbDVsWkZVcS1xaDRpbUhTVTRvR3ZBU2U2aUtFQTJwWnBQRmVoSWV3N19aN1ZITm1ZdFd1UndBWEh1c2JRN3oyVjhtdUNzWkNwOEpYd0xIUmdiN1k0bTVFOTFGaC1EX2Z4eUJINDdTSGN4anRTUQ?oc=5",
+   "pubDate": "2026-12-30T14:25:17Z",
+   "description": "",
+   "source": "Futurism",
+   "feedLabel": "Consumer use (Google News)",
+   "topics": [
+    "consumer"
+   ],
+   "local": false
+  },
+  {
    "title": "Beyond Aerial Drones: Cuba’s Underwater Robotics and Emerging Maritime Security Challenges - Diálogo Américas",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT183STFseGZ4a1FtSUVUUGRSd1dvU0dRQ0ZQNWNfc3RlY1ZaM0lsdFBNQlRJTU03S1hJYkpEanM0Y25CaVRMWFJna1Bvekk1OUg4WHJIZzZ4U2VjcVA0eWMxSTlVa3ZUTmpIbGVGdkpReFNxN0lCem1ieFlyeHEyRlYxdjFLZXE1dDZ6U3RRQUJmX2Ewb1Zsbmg0ZXBPa3VUTkpVanBMN2I0bk9WV0FyLVNzdzVrRHRFR0ZJWF85WmJLb0pCaGc?oc=5",
    "pubDate": "2026-12-30T14:20:31Z",
@@ -796,8 +1042,7 @@
    "source": "Diálogo Américas",
    "feedLabel": "Robotics (Google News)",
    "topics": [
-    "robotics",
-    "military"
+    "robotics"
    ],
    "local": false
   },
@@ -810,30 +1055,6 @@
    "feedLabel": "DJI (Google News)",
    "topics": [
     "consumer"
-   ],
-   "local": false
-  },
-  {
-   "title": "Waltz says US knows who supplied Cuba with attack drones, declines to elaborate - The Hill",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGlhQXBaS3FlVklDMTltOTMxN0xKc01xLVpXZTNPX2dIXzNkQnE5eVV6UG16S0ZDVVRFbnhRTjBobkhXam1NTW1KazM2RkxNY2E3WjhyaDdkX3JHSm5UNjlMRXZZallLOXJIMDVVU3ZvMEQ4MEVZZzVIaHU5bUNTbXZVMV9BWGxWWkVSX2h4MnhDLTVMcVBtZndKYlVMN3g3NElnNlJmNEJwd9IBrwFBVV95cUxNNFNla2xXTkdWaGdXcllFRXEyY3JnOEpQZ2RaMTNCRFJOc3AyaFVzTjlmeU82ZlBCQUhnZERrNFQ1VkVFR2VTLWpuUTlaRFFkNWF6c1VNUGY1bDNrd181dGE3UWNWaDV5RFVJczhDTkFsRjRQbl9NcjFoWXk2STdaTXd5MTNYS1NXclhxckNyeDVoaEg1TUxZclQ3a3h6bklCMjVYN09YbmdwXzVMUTVj?oc=5",
-   "pubDate": "2026-12-30T14:11:00Z",
-   "description": "",
-   "source": "The Hill",
-   "feedLabel": "Military (Google News)",
-   "topics": [
-    "military"
-   ],
-   "local": false
-  },
-  {
-   "title": "Pentagon Wants Drones to X-Ray Suspect Warheads So Bomb Techs Can Stay Away - NextGen Defense",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2TEhPb0FYSHhtNkEwdk9MaW5YOTgydFgybzV3Rkk5c1h4NHVOQkIwMi1lT25GR2twOUhvOGFPcDBpUlVrQU5oRXhzdWtpOGVLR0xiTk1HZjgwUGpDQXc?oc=5",
-   "pubDate": "2026-12-30T14:05:18Z",
-   "description": "",
-   "source": "NextGen Defense",
-   "feedLabel": "Military (Google News)",
-   "topics": [
-    "military"
    ],
    "local": false
   },
@@ -862,16 +1083,28 @@
    "local": false
   },
   {
+   "title": "Drones are flying groceries and meals in Houston. Will they stick around? - The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb3pZNW9mbjZGb2pmazUwVkU0QzdKMG5sRnpWelJNUTZJbVlhRkZ6TWV1NXhKT0RoN0QtZVA4aVlPRnNuUkprRHI2anVJejFZZkRZMGR5aUdvVGItR3czZlFpTlNpeFUtVnBfYXRST1ZobHV5MlBTV0R4d2JiMVRJcEN3LWZFcWZmeEdGajY1R01WNzdPQXJLNE1rMG9KV2JSY0NqY0Rmdw?oc=5",
+   "pubDate": "2026-12-30T13:52:00Z",
+   "description": "",
+   "source": "The Business Journals",
+   "feedLabel": "Consumer use (Google News)",
+   "topics": [
+    "consumer"
+   ],
+   "local": false
+  },
+  {
    "title": "FAA Drone Bans Cover Four Bowl Games Thursday, From Tampa to Vegas - DroneXL",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdktTUUlVUzhENEhVMFhmbGZzU3dMUDlvb3BUMThCenE5cjNSTlY4QlpkWkhhVkc5QW84M2tDSjR2RUxtN0Mtb1VmV0g5QzVFQkRQSlI1Yk95RC1razd6WWVNbTJtRFFyVHM1YjEzd09uMFR0ZDRXcTVvRnktcHA1ZkNiYjFaUEU?oc=5",
    "pubDate": "2026-12-30T13:40:00Z",
-   "description": "",
+   "description": "... Atlanta and Pasadena. DJI drones won't necessarily keep an owner out of any of these circles, since the company ended hard geofencing in the US in ...",
    "source": "DroneXL",
    "feedLabel": "Laws & politics (Google News)",
    "topics": [
     "laws"
    ],
-   "local": false
+   "local": true
   },
   {
    "title": "Florida Bill Would Map Air Taxi Corridors Along Its Highways - DroneXL",
@@ -893,7 +1126,8 @@
    "source": "StateScoop",
    "feedLabel": "Robotics (Google News)",
    "topics": [
-    "robotics"
+    "robotics",
+    "consumer"
    ],
    "local": false
   },
@@ -928,8 +1162,9 @@
    "pubDate": "2026-12-30T12:40:00Z",
    "description": "",
    "source": "DroneXL",
-   "feedLabel": "Laws & politics (Google News)",
+   "feedLabel": "Consumer use (Google News)",
    "topics": [
+    "consumer",
     "laws"
    ],
    "local": false
@@ -967,6 +1202,18 @@
    "feedLabel": "Robotics (Google News)",
    "topics": [
     "robotics"
+   ],
+   "local": false
+  },
+  {
+   "title": "Israeli intelligence ‘warned Trump in 2025 about Iranian drone delivery to Cuba’ - The Jewish Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcUNKamN2NDhUMGg3eE9XNDAxX0FDVExyN1BfYzhvcUtGRFRHb0lIZ0hZeTN4eWJMOU9ydUVPY0xDUEJnTVJNTDBIYVNRYzZBcW5YSE95YU53SE5BSVFRbzdzRW1xWjBkVFJrX0E0cVhiU0JBbTc5RktuSzNUd3Z3LUpFX2M2Sl8xanNSWW1pRnc2TlJPRW0yTWg0enhSVmRSNnJKMThLZnplQlBtb1A4WlZPLTVsLUFUS2c?oc=5",
+   "pubDate": "2026-12-30T12:10:43Z",
+   "description": "",
+   "source": "The Jewish Chronicle",
+   "feedLabel": "Consumer use (Google News)",
+   "topics": [
+    "consumer"
    ],
    "local": false
   },
@@ -1076,18 +1323,6 @@
    "feedLabel": "Robotics (Google News)",
    "topics": [
     "robotics"
-   ],
-   "local": false
-  },
-  {
-   "title": "FAA Bans Drones Around Rose Bowl From Dec. 30, Two Days Before Rose Parade - Avi-Go",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0Rk5taW9QYkNNT0llSVo3XzRFVE85NnB4bS1KWlNOcFdrSjlWSnRKbXZTNlJrdVM2elA3OGxra0Z0RjllWW5wR1BzVkdaWkZsMExFdDVEYWlJNTI0N3RuVlAwZ0ZuTWQydS13ZWtyM3BwdUE?oc=5",
-   "pubDate": "2026-12-30T08:54:58Z",
-   "description": "",
-   "source": "Avi-Go",
-   "feedLabel": "Laws & politics (Google News)",
-   "topics": [
-    "laws"
    ],
    "local": false
   },
@@ -1232,34 +1467,12 @@
    "local": false
   },
   {
-   "title": "Ukraine’s drone chief is getting worried about AI use in warfare - The Japan Times",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOODVrNXdTcGdFRkxjRjdoUVFlUXowXzZWODZCdUliWHcwcFd2VklaTW1tZG9GZ2djYXVMandzYW5XZkFQajE3NXZ6Tm0tR2NRRmxHX2FQQnFDZkduOHBBbXd1aWVObkFVVWRpMWJCV01ZYWlhOUJBeS1VR1dOVjFhOTE1MF9taVMwQ0E?oc=5",
-   "pubDate": "2026-12-30T01:29:00Z",
-   "description": "",
-   "source": "The Japan Times",
-   "feedLabel": "Robotics (Google News)",
-   "topics": [
-    "robotics"
-   ],
-   "local": false
-  },
-  {
    "title": "Trump, officials give variety of reasons to justify Cuban airstrikes, from drones to Monroe Doctrine - Atlanta News First",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYUJqRjR5eFBXVk1FQ3EybmtSQUt0WjhicW1ET2dPUzhDT3g5ZlVNcWlpTlhFT21RRzBkb2RKTnJLOFhJT2x6UXpVU3QyU3VHQTFiZHRLQTJGZ2dvS0JoNnJuWVNObEJEZmZ6Q3FoS2xsRlo4X1prdXhuaU5JNTFTWDhBNEdfajMzbGRiMzVzbGh5NVF0TzBMQVdRWWtzMmRkLTFvTHN1SWViTUQydXVnVUhocUxSaFRqVUREcGJST3NySFBBVmROcFlsbDVzTE5XTVFHOFRQdXM5Y0tX0gHcAUFVX3lxTE1hQmpGNHl4UFdWTUVDcTJua1JBS3RaOGJxbURPZ09TOENPeDlmVU1xaWlOWEVPbVFHMGRvZEpOcks4WElPbHpRelVTdDJTdUdBMWJkdEtBMkZnZ29LQmg2cm5ZU05sQkRmZnpDcWhLbGxGWjhfWmt1eG5pTkk1MVNYOEE0R19qMzNsZGIzNXNsaHk1UXRPMExBV1FZa3MyZGQtMW9Mc3VJZWJNRDJ1dWdVSGhxTFJoVGpVRERwYlJPc3JIUEFWZE5wWWxsNXNMTldNUUc4VFB1czljS1c?oc=5",
    "pubDate": "2026-12-29T23:58:00Z",
    "description": "... drone and missile program that threatened the United States. But ... Sign up for Atlanta News First Newsletters · Podcasts · TV Schedule · Contact ...",
    "source": "Atlanta News First",
    "feedLabel": "Atlanta drone (Google News)",
-   "topics": [],
-   "local": true
-  },
-  {
-   "title": "Trump was briefed in 2025 on Israeli intel asserting Cuba got drones from Iran, sources say",
-   "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.timesofisrael.com/trump-was-briefed-in-2025-on-israeli-intel-asserting-cuba-got-drones-from-iran-sources-say/&ct=ga&cd=CAIyGmU0YjVhMGQ2YTA2MzhlZDU6Y29tOmVuOlVT&usg=AOvVaw2e1GEiXyX4TizfN5RV4XiD",
-   "pubDate": "2026-12-29T23:05:30Z",
-   "description": "... Atlanta Atlanta Jewish Times · North New Jersey The Jewish Standard ... drone delivery or that Iran planned to use those drones to attack the US.",
-   "source": "",
-   "feedLabel": "Alert: Atlanta Drone",
    "topics": [],
    "local": true
   },
@@ -1404,12 +1617,12 @@
    "local": false
   },
   {
-   "title": "Trump administration targets alleged drone installation in Cuba - Atlanta News First",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVVBfemxCUElSOXZKWnBRUjBhRmpVaVRFUk9QZ1hEd2xnU1BoRUxjU1RqTzZJc0ZIbmppTlh5bkxCYkVzM3ZOYktjemxIYjBSSE5BcGFmV0ZWUTNXRVdpa0VJLU5oU3NGQjlQR3QzdWFpU1QwRUgtT0JRNVhWYWoxcXpvQUNmdmMxckdIQ2dOQUl1ejUxQ0FIbWFfTzVJM0RQUDJheEtZYUduV3EwUVVFQQ?oc=5",
-   "pubDate": "2026-12-28T23:37:00Z",
+   "title": "Trump administration targets alleged drone installation in Cuba - WALB",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUm1sQlQwYlZUN2RUODlkMHYxSFVZT25ObThQYjFPeGNUUkhBX0t0VktSZllERzlkUWZmVWpaeWthU2hvYzV2a2N3UDN1SG0xSUdxMWJMUDNPR1p2b01nMWFYTU5yUldhSm5UZzE0REtFRWdOQjR0RWF6TUFxRVNXTEZWU3JGdGVScE11ckxxSmhkRGVrOGxZTERiaUdWeXdt?oc=5",
+   "pubDate": "2026-12-29T00:32:00Z",
    "description": "",
-   "source": "Atlanta News First",
-   "feedLabel": "Atlanta drone (Google News)",
+   "source": "WALB",
+   "feedLabel": "Georgia drone (Google News)",
    "topics": [],
    "local": true
   },
@@ -1482,16 +1695,6 @@
    "description": "",
    "source": "Atlanta News First",
    "feedLabel": "Atlanta drone (Google News)",
-   "topics": [],
-   "local": true
-  },
-  {
-   "title": "Rubicon drone center: how Russia’s elite unmanned unit is organized - Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGRlcHBDa1dmQTBKcElOLWZCbjVuRkw2ZGNDZHZWcktORFhTV3Y0b0FUeFd6TzdhVWl6a2VoTkJPQUx3bEhNcWw3Si1vNGZ3NUxIYWQ5WGFoaUktQkpCM004OVQ2VFdjX1gyWDFQM0V6cUl5dXBsdENGZ0JsQllBU3ZsbnZwdm5tdFR1Wlc3SmIzR1c3bFRteHlUR1I4OTd4ZUFTWDBiSmI5anhSYjZWYlJ3?oc=5",
-   "pubDate": "2026-12-28T00:30:56Z",
-   "description": "",
-   "source": "Around Prague",
-   "feedLabel": "Georgia drone (Google News)",
    "topics": [],
    "local": true
   },
@@ -1590,16 +1793,6 @@
    "local": true
   },
   {
-   "title": "LAST CALL: Mayor Andre Dickens Announces Return of Atlanta’s Iconic New Year’s Eve Festival and Drone Peach Drop to Underground Atlanta - City of Atlanta (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QUWV5al9FQzlwUkdLN3Byc0FDcUJSRkIwaW4zYm9Vdmw1Zk5qblMwVDJtUE1pMnUyamhtMFNKQms5QUVGSU8tenJaaWZjSGhtYTdzQkRtUGtlZkluTC1ueGRQeGgtbFBhRkg1eHR4VQ?oc=5",
-   "pubDate": "2026-12-23T21:32:02Z",
-   "description": "",
-   "source": "City of Atlanta (.gov)",
-   "feedLabel": "Atlanta drone (Google News)",
-   "topics": [],
-   "local": true
-  },
-  {
    "title": "Traffic stop uncovers drone, drugs, weapons intended for Georgia state prison drop - WSB-TV",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTkI4cmVjaEdybG95cFFrd3dTVXkyTkJRVTJnUUlESUZUcmMyVHhXV1BqSmZsQ2I3VHJmaDVLQlZieFBOWndRTEFQZnZTdDE2WWZhVWhRN3FrWlE5b0ZKRDBQRy1SbUxsVGt3OE93cEtrRFQ5ekJPUXc2T0lzMXJidDhUUWdSY2c1TWRKa04zTWJBYXlXOVNkcjM0RG04TThicVhyZkhrbXc2LUMxN1B5SmRyb08tekdRTHFoa0JUM0N6YUFFTHNjLUNVc2xodXRqSHZN0gHnAUFVX3lxTFA2azJxbGtKeVpIdFpXTUtTVVNENG5vWkpOUW81c1NxSjhTV01PdHRKMmZIcmJieVFCWnNyUmhJSktycjFMeERGX3FHa1ZXTm5hbnJKOWNHLWpPSF9PTDQ5R1Z3NEJWSVltTjFMX1p1NTdpTW13Qk0wVGF6c193bU5FR0YxQkg0VHJONTN5MlFqekdmMVQ5VHRhVGVvenJSZmpySV9OUUNCaURJWV9mdFRZTkQtOENGR3ZXY01KODBmM2U0X1NadUJCblBBR28yUU1aZUF0R1c0NVV1VmpnRHA0UDlka3dBbw?oc=5",
    "pubDate": "2026-12-23T16:19:09Z",
@@ -1610,11 +1803,11 @@
    "local": true
   },
   {
-   "title": "How a Warren police drone tracked down a man accused of stabbing his girlfriend - ClickOnDetroit | WDIV Local 4",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeWRBZF8tbmxDVElJWU5YU1ZzdU1LYURiUmRYOTFielZMVHFKVzdoYW5ISUlzZDBkM1NVdDJSaGktN1A5R3Z3OEh4QjJRNTZoeUM4aDg4bDlxcFFoTWxjdDhkTEduOXFlZDBVOFNkTElsSlhjZFhZdkRQMGRZb1ZiSjl4SVFhNEN2Y04xTWpXNEV3UThmQ2hjcUNaVjVwZHpLTTZpdWlWejFIRmhvQkxCZUJKcmZRTHhvRFJ6cjNpZ1RybW0zQnVKakhfZDhWdw?oc=5",
-   "pubDate": "2026-12-23T10:00:01Z",
+   "title": "Finnish fighter jets shoot down suspected drone or missile in country’s airspace - Audacy",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVVRaYV93Szdmcl9YQ2NaZ0JOUWFscEJRQnhOME1aemNMZFgzQ3RRNnd6YVFQeWt6czBVcTZLTFg2aWg0Uzc5V0E5NEZGMi1rNjlqQVg3YTVTZEMyZ3poMGNSX1NWT3dXSkRQTnlGZGlyWGxMUGVqQV9oUW1wQ2RvdFNESF9wbWkwbFpaaElRTGNRMXo3UmFLb1ZXNA?oc=5",
+   "pubDate": "2026-12-23T11:52:00Z",
    "description": "",
-   "source": "ClickOnDetroit | WDIV Local 4",
+   "source": "Audacy",
    "feedLabel": "Georgia drone (Google News)",
    "topics": [],
    "local": true
@@ -1916,6 +2109,16 @@
    "local": true
   },
   {
+   "title": "DoorDash plans drone deliveries in Kansas City in 2027 - KCTV",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2Q2UWI2dFMzUFJWaDl2OF9VWUxOZ3JoOTdxd05HOWpkRVE1TTk3bTI3cjBmZEhLamJzS3FaZEZqT3NvazBhQkJxMnpuQk5mTTlyNE9tbjAtMnEwU3AtM3NrNnhIUXJoYUo1WGYtYm5EMzMxeTc4ZkxMSDYySTJBOTZBNWd3QWplVUxoN09ZYUI2Zw?oc=5",
+   "pubDate": "2026-12-10T08:00:00Z",
+   "description": "",
+   "source": "KCTV",
+   "feedLabel": "Atlanta drone (Google News)",
+   "topics": [],
+   "local": true
+  },
+  {
    "title": "Drone video shows metro Atlanta building destroyed in fire started intentionally - WSB-TV",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQODcwWmtNcURUaERoRy16cFJELUZnVldaWDR6clJZaW1BOWhYUEgyb01ZSVNTQXpfRDRKOTI2eUozZDhoaTZMTkE4Z2lUbHdBZUlkMUgzRTlMU3Z2anFmQlRSMXh1UW1rSmVIQTJ3a05IeEg2Y1Ntel9NTHZZOGtZM3EwWVozNzV0Z25UbXI4aVFLTDlZdy1Gbm1BQVdwYk1fZUtnT3pEYlp2Rk5Kd2lveG4wZXBuc3JFbkt1RWpTV0RJWWZJM0JfTUYtUWJQaG9TUk9XblhrQzVKNm9uRDEtM1hWMkJPdWJz0gH8AUFVX3lxTE9oWWVvN3RNb0piVnItakRoRzBXcUVoRGdNUkxYb1FEUENrMlhzLV9xSmE2dlJrQ1lfemhBWS03S29UeDlGTWlhMmlBQXJIeXRTYXZ3elU2TXNQUHdDdGtOUmVkOFY3M1ZEejEzRHNKcW1ia3plZXRpcTBCY1ViclRnNVB0N094aEVlaWo1RjJ2NUt5ZnUxOFVIeGNjd2RGSjVWdk9TTHIyeFg5OFRCeDc2aksyNnl1MjRrSmRwcWVGUVBqNU1kalZIdjF6V2VDdFRSb2NGYXI1NVNEUjl1NlV5dVhrRTRkbVpGWFNUNW1JVWlVeWE5clRhQTBESQ?oc=5",
    "pubDate": "2026-12-09T08:00:00Z",
@@ -1971,6 +2174,16 @@
    "pubDate": "2026-12-07T08:00:00Z",
    "description": "",
    "source": "BigGo Finance",
+   "feedLabel": "Atlanta drone (Google News)",
+   "topics": [],
+   "local": true
+  },
+  {
+   "title": "Georgia air force complex to host new drone, robotics partnership - WSB-TV",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzJVYlJvLURMWkFBUkRlb1RKWG43eUNBdXdlWnJQOXpZcnVKNTdUSW02U0FUckplRzVLZkJIOVZYY0hSN0dSc0g0aXFCLVdWbzFoTWtNaHBFaEhYOUdtT1F1eGY0d0NyaDZDbUwwRUVEczcxM3owMXcwcG9jYUhKTlU3WGZBdzVGVlBaVF9wV3l6eW1RdHZxdDdCcXI5dHdMbDhYUC1fYnR6cDl0eE9UcFZXWFR5OUxZeTl3SE16WdIB0wFBVV95cUxOT2k5V3FxSnBTcEF2N081LU1vYlBxaUlMT2FUN2FQeXBuSElBSFdvZThuZXZscElsejRJQ2Q4NG02N3phaFNxbE96cnZFU25KNHVhRzZ5STk0dW1VSjVsejNmaVk1SlRBTWhOYWFnZ2QyZTIzSm9tMGFXYjQ5eWJ3QnAwaXhHNVdkeEVIQjl3ejJhcmJRdzVzQ2hoNi1jV2ZKVFMzam5aZkJaNFA4Q2tvUnoweGcyUlA1Tl9rUXYyYmszRnlXaGtmblNZaTBOSndfdE5R?oc=5",
+   "pubDate": "2026-12-06T08:00:00Z",
+   "description": "",
+   "source": "WSB-TV",
    "feedLabel": "Atlanta drone (Google News)",
    "topics": [],
    "local": true
