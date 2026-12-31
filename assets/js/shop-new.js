@@ -23,23 +23,23 @@
       stats: [['4K HDR', 'Video'], ['38 min', 'Per battery'], ['<249 g', 'Folds small'], ['10 km', 'Video link']],
       feats: [['Holds steady', 'Let go of the sticks and it hovers in place.'], ['Vertical video', 'The camera turns upright for Reels and TikTok.'],
               ['One-tap shots', 'QuickShots fly the camera moves for you.'], ['Easy to carry', 'Folds up to fit in a small bag.']],
-      need: 'A DJI RC-N1 or DJI RC controller.', pair: 'rc-n',
+      need: 'A Mini 3 battery, a USB-C wall charger, and a DJI RC-N1 or DJI RC controller.', pair: ['batt', 'rc-n'],
       opts: [['mini3-used', 'Mini 3, drone only (used)', null]] },
-    { id: 'mini4pro', anchor: 'item-mini4pro', cat: 'Drones', name: 'DJI Mini 4 Pro', sub: 'Drone only', price: null, cond: 'New', tag: 'New · Sealed',
-      img: 'assets/images/shop/new/mini4pro-flying.jpg', fits: ['Mini 4 Pro'], blurb: "The small drone that shoots like a big one. 4K HDR video, sensors on every side, and light enough that you don't have to register it for fun flying. Drone only, no controller.",
+    { id: 'mini4pro', anchor: 'item-mini4pro', cat: 'Drones', name: 'DJI Mini 4 Pro', sub: 'Drone body only', price: null, cond: 'New', tag: 'New · Sealed',
+      img: 'assets/images/shop/new/mini4pro-flying.jpg', fits: ['Mini 4 Pro'], blurb: "The small drone that shoots like a big one. 4K HDR video, sensors on every side, and light enough that you don't have to register it for fun flying. This is the body only: no battery, charger or controller.",
       stats: [['4K 60', 'HDR video'], ['34 min', 'Max flight time'], ['<249 g', 'No FAA registration for fun'], ['20 km', 'Video link']],
       feats: [['Senses every side', 'Spots obstacles in all directions and can steer around them.'], ['Follows you', 'ActiveTrack keeps you in the frame while you move.'],
               ['Vertical video', 'The camera turns upright for Reels and TikTok.'], ['48MP photos', 'Sharp enough to crop in and still print.']],
-      need: 'A DJI RC 2, RC-N2 or RC-N3 controller.', pair: 'rc2',
-      opts: [['mini4pro', 'Mini 4 Pro, drone only', null]] },
-    { id: 'mini3', anchor: 'item-mini3', cat: 'Drones', name: 'DJI Mini 3', sub: 'Drone only', price: null, cond: 'New', tag: 'New · Sealed', ship: true,
+      need: 'A Mini 4 Pro battery, a USB-C wall charger, and a DJI RC 2, RC-N2 or RC-N3 controller.', pair: ['batt', 'rc2'],
+      opts: [['mini4pro', 'Mini 4 Pro, drone body only', null]] },
+    { id: 'mini3', anchor: 'item-mini3', cat: 'Drones', name: 'DJI Mini 3', sub: 'Drone body only', price: null, cond: 'New', tag: 'New · Sealed', ship: true,
       img: 'assets/images/shop/new/mini3-drone.jpg',
-      fits: ['Mini 3'], blurb: 'A great first drone. Light, folds small and shoots sharp 4K video. Brand new and sealed. Drone only, no controller.',
+      fits: ['Mini 3'], blurb: 'A great first drone. Light, folds small and shoots sharp 4K video. Brand new and sealed. This is the body only: no battery, charger or controller.',
       stats: [['4K HDR', 'Video'], ['38 min', 'Per battery'], ['<249 g', 'Folds small'], ['10 km', 'Video link']],
       feats: [['Holds steady', 'Let go of the sticks and it hovers in place.'], ['Vertical video', 'The camera turns upright for Reels and TikTok.'],
               ['One-tap shots', 'QuickShots fly the camera moves for you.'], ['Easy to carry', 'Folds up to fit in a small bag.']],
-      need: 'A DJI RC-N1 or DJI RC controller.', pair: 'rc-n',
-      opts: [['mini3', 'Mini 3, drone only', null]] },
+      need: 'A Mini 3 battery, a USB-C wall charger, and a DJI RC-N1 or DJI RC controller.', pair: ['batt', 'rc-n'],
+      opts: [['mini3', 'Mini 3, drone body only', null]] },
     { id: 'neo', anchor: 'item-neo', cat: 'Drones', name: 'DJI Neo', sub: 'Fly More Combo, with RC-N3 and 3 batteries', price: null, cond: 'New', tag: 'New · Sealed', ship: true,
       img: 'assets/images/shop/new/neo.jpg', gallery: ['new/neo.jpg', 'new/neo-combo.jpg', 'new/neo-box.jpg'],
       fits: ['Neo'], blurb: "DJI's smallest drone, and the easiest one to start with. It takes off from your hand, follows you and lands back in your palm. Brand new and sealed, with the controller and three batteries.",
@@ -58,7 +58,7 @@
       // laid out like the big drone shops: short intro, quick numbers, a few bold features, what you need to fly it (owner, 2026-12-30)
       feats: [['Three cameras', 'Wide, 70 mm and 168 mm. Get close without flying close.'], ['360° gimbal', 'The camera rolls all the way around for tilted, vertical and spinning shots.'],
               ['Sees in low light', 'Senses obstacles on every side, even when it gets dark.'], ['64GB built in', 'Start shooting without a memory card.']],
-      need: 'A Mavic 4 Pro battery and charger, and a DJI RC 2 or RC Pro 2 controller.', pair: 'rc2',
+      need: 'A Mavic 4 Pro battery and charger, and a DJI RC 2 or RC Pro 2 controller.', pair: ['rc2'],
       opts: [['mavic4pro', 'Mavic 4 Pro 64GB, drone body only', 2699]],
       notes: ['Over 250 g, so register it with the FAA before you fly'] },
     { id: 'rc2', anchor: 'item-rc2', cat: 'Controllers', name: 'DJI RC 2 Controller', price: 399, cond: 'Used', img: IMG + 'used/rc2.jpg',
@@ -80,7 +80,7 @@
     { id: 'm3arms', anchor: 'item-mini3-arms', cat: 'Arms', name: 'DJI Mini 3 Pro Arms', price: 49, from: true, cond: 'Used', img: IMG + 'used/mini3-arms.jpg',
       fits: ['Mini 3 Pro'], blurb: 'Motor included. Mini 3 Pro only, not the plain Mini 3.',
       opts: [['mini3pro-arm-front-left', 'Front left', 69], ['mini3pro-arm-front-right', 'Front right', 69], ['mini3pro-arm-rear-left', 'Rear left', 49], ['mini3pro-arm-rear-right', 'Rear right', 49]] },
-    { id: 'batt', anchor: 'item-mini4pro-batteries', cat: 'Power & cases', name: 'DJI Mini 4 Pro / Mini 3 Batteries & Hub', price: 119, from: true, cond: 'Used', img: IMG + 'used/mini4pro-batteries.jpg',
+    { id: 'batt', anchor: 'item-mini4pro-batteries', cat: 'Power & cases', name: 'DJI Mini 4 Pro / Mini 3 Batteries & Hub', short: 'batteries', of: ['mini4pro-battery', 'battery-plus'], price: 119, from: true, cond: 'Used', img: IMG + 'used/mini4pro-batteries.jpg',
       gallery: ['used/mini4pro-batteries.jpg', 'new/battery-plus.jpg'],
       fits: ['Mini 3', 'Mini 3 Pro', 'Mini 4 Pro'],
       blurb: 'The standard Mini 4 Pro battery (BWX140, 2590 mAh) keeps a Mini 4 Pro under 249 g and also fits the Mini 3 Pro. The Plus (BWX162, 3850 mAh) flies longer and fits the Mini 3, Mini 3 Pro and Mini 4 Pro, but puts the drone over 249 g. The two-way hub charges three batteries one after another and comes with its cable (not for the Mini 5 Pro, which uses its own hub).',
@@ -235,11 +235,16 @@
       return '<figure><img src="' + IMG + 'box/' + b[0] + '.jpg' + V + '" alt="" loading="lazy"><figcaption>' + b[1] + '</figcaption></figure>';
     }).join('') + '</div>' : '';
     var inbox = p.inbox ? '<div class="d-lbl">In the box</div><ul class="d-inbox">' + p.inbox.map(function (b) { return '<li>' + esc(b) + '</li>'; }).join('') + '</ul>' : '';
-    var mate = p.pair && BY[p.pair] && state(BY[p.pair]) !== 'out' && BY[p.pair].price != null ? BY[p.pair] : null;   // something of ours that goes with it
+    var mates = (p.pair || []).map(function (id) { return BY[id]; }).filter(function (m) { return m && state(m) !== 'out' && m.price != null; });   // things of ours that go with it
     var more = p.feats || p.need ? '<div class="d-more">' +
       (p.feats ? '<div class="d-lbl">Why it stands out</div><div class="d-feats">' + p.feats.map(function (f) { return '<div><b>' + esc(f[0]) + '</b><span>' + esc(f[1]) + '</span></div>'; }).join('') + '</div>' : '') +
       (p.need ? '<div class="d-lbl">What you need to fly it</div><p class="d-need">' + esc(p.need) +
-        (mate ? ' <button type="button" class="d-mate" data-open="' + mate.id + '">We have the ' + esc(mate.name.replace(/ Controller$/, '')) + ', ' + priceLabel(mate) + ' &rsaquo;</button>' : '') + '</p>' : '') + '</div>' : '';
+        mates.map(function (m) {
+          var ps = m.opts.filter(function (o) { return (!m.of || m.of.indexOf(o[0]) >= 0) && optState(o[0]) !== 'out' && o[2] != null; }).map(function (o) { return o[2]; });   // batteries: the battery prices, not the hub's
+          if (!ps.length) return '';
+          var low = Math.min.apply(null, ps);
+          return ' <button type="button" class="d-mate" data-open="' + m.id + '">We have ' + esc(m.short || 'the ' + m.name.replace(/ Controller$/, '')) + ', ' + (ps.some(function (n) { return n !== low; }) ? 'from ' : '') + money(low) + ' &rsaquo;</button>';
+        }).join('') + '</p>' : '') + '</div>' : '';
     var notes = p.notes ? '<ul class="d-notes">' + p.notes.map(function (n) { return '<li>' + n + '</li>'; }).join('') + '</ul>' : '';
     return '<div class="d-wrap" data-id="' + p.id + '">' +
       '<button type="button" class="d-x" aria-label="Close">&times;</button>' +

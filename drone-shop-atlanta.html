@@ -159,7 +159,7 @@ s{color:#8a93a6;font-weight:500}
 .d-feats{display:grid;grid-template-columns:1fr 1fr;gap:16px 40px}
 .d-feats b{display:block;font-size:19px;color:var(--navy)}
 .d-feats span,.d-need{font-size:17px;color:var(--sub);line-height:1.45}
-.d-mate{all:unset;cursor:pointer;font-weight:700;color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+.d-mate{all:unset;cursor:pointer;display:block;width:fit-content;margin-top:8px;font-weight:700;color:var(--navy);text-decoration:underline;text-underline-offset:3px}
 .d-mate:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
 @media (max-width:700px){.d-feats{grid-template-columns:1fr;gap:12px}.d-more{margin-top:0}}
 /* why buy from us, help card, reviews (owner, 2026-12-30: ideas from the big drone shops) */
@@ -505,8 +505,8 @@ nav .mnav-btn span{background:#e8eaf0!important}
           <optgroup label="New">
             <option value="a1" data-price="1450">Antigravity A1 Essential Bundle · $1,450</option>
             <option value="mini3-used" data-price="399">DJI Mini 3, drone only (used) · $399</option>
-            <option value="mini4pro" data-price="599">DJI Mini 4 Pro, drone only (new, sealed) · $599</option>
-            <option value="mini3" data-price="475">DJI Mini 3, drone only (new, sealed) · $475</option>
+            <option value="mini4pro" data-price="599">DJI Mini 4 Pro, drone body only (new, sealed) · $599</option>
+            <option value="mini3" data-price="475">DJI Mini 3, drone body only (new, sealed) · $475</option>
             <option value="neo" data-price="449">DJI Neo Fly More Combo with RC-N3 (new, sealed) · $449</option>
             <option value="mavic4pro" data-price="2699">DJI Mavic 4 Pro 64GB, drone body only (new) · $2,699</option>
             <option value="gimbal-dampers" data-price="15">Gimbal rubber dampers, pair · $15</option>
@@ -676,8 +676,8 @@ nav .mnav-btn span{background:#e8eaf0!important}
     },
     {
       "@type": "Product",
-      "name": "DJI Mini 4 Pro Drone Only (new)",
-      "description": "Brand new, sealed DJI Mini 4 Pro. Drone only, no controller. In stock at our Atlanta shop. Reserve online and pick up at 6059 Boylston Dr NE, Suite 010.",
+      "name": "DJI Mini 4 Pro Drone Body Only (new)",
+      "description": "Brand new, sealed DJI Mini 4 Pro, drone body only: no battery, charger or controller. In stock at our Atlanta shop. Reserve online and pick up at 6059 Boylston Dr NE, Suite 010.",
       "image": [
         "https://pq-robotics.com/assets/images/shop/new/mini4pro-flying.jpg"
       ],
@@ -705,8 +705,8 @@ nav .mnav-btn span{background:#e8eaf0!important}
     },
     {
       "@type": "Product",
-      "name": "DJI Mini 3 Drone Only (new)",
-      "description": "Brand new, sealed DJI Mini 3. Drone only, no controller. 4K HDR video, under 249 g, up to 38 minutes per battery, vertical shooting. In stock at our Atlanta shop. Reserve online and pick up at 6059 Boylston Dr NE, Suite 010.",
+      "name": "DJI Mini 3 Drone Body Only (new)",
+      "description": "Brand new, sealed DJI Mini 3, drone body only: no battery, charger or controller. 4K HDR video, under 249 g, up to 38 minutes per battery, vertical shooting. In stock at our Atlanta shop. Reserve online and pick up at 6059 Boylston Dr NE, Suite 010.",
       "image": [
         "https://pq-robotics.com/assets/images/shop/new/mini3-drone.jpg"
       ],
@@ -1601,7 +1601,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
    then the shop script. All three in this order. */
 (function () {
   var m = Math.floor(Date.now() / 60000);
-  ['assets/js/shop-stock.js?m=' + m, 'assets/js/shop-listings.js?m=' + m, 'assets/js/shop-new.js?v=20261230b'].forEach(function (src) {
+  ['assets/js/shop-stock.js?m=' + m, 'assets/js/shop-listings.js?m=' + m, 'assets/js/shop-new.js?v=20261231a'].forEach(function (src) {
     var t = document.createElement('script'); t.src = src; t.async = false; document.body.appendChild(t);
   });
 })();
